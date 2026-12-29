@@ -62,7 +62,7 @@ Doze frases originais no idioma. Trabalhe *uma por semana*: cante, toque em dó,
 @@p c18e bpl=2 key=C tempo="Swing" h="Dm7 G7 | Cmaj7 | Dm7 G7 | Cmaj7 | Dm7 G7 | Cmaj7 | Dm7 G7(b9) | Cmaj7"
 c: Frases 1 a 4: ii–V em um compasso. Dedilhado possível para a direita.
 t: d5/8-4 c#5-3 c5-2 a4-1 b4-4 g4-3 f4-2 d4-1 | e4/4.-2 g4/8-4~ g4/2 | f5/8-4 e5-3 d5-2 c5-1 b4-4 a4-3 g4-2 f4-1 | e4-2 g4-1 b4-2 d5-4 c5/4-3 r | a4/8-1 c5-2 e5-4 c5-2 d5-5 b4-4 g4-2 f4-1 | f#4-2 g4-3 e4/4-1 r/2 | f4/8-3 e4-2 f4-3 a4-5 ab4-4 f4-3 d4-2 b3-1 | c4-1 e4-2 g4-3 b4-5 a4/4-4^ r
-b: f3+c4+e4/2 f3+b3+e4 | e3+b3+d4/1 | f3+c4+e4/2 f3+b3+e4 | e3+b3+d4/1 | f3+c4+e4/2 f3+b3+e4 | e3+b3+d4/1 | d3+c4/2 g2+f3 | e3+b3+d4/1
+b: f3+c4+e4/2 f3+b3+e4/4 r | e3+b3+d4/1 | f3+c4+e4/2 f3+b3+e4 | e3+b3+d4/1 | f3+c4+e4/2 f3+b3+e4 | e3+b3+d4/1 | d3+c4/2 g2+f3 | e3+b3+d4/1
 @@
 
 @@p c18f bpl=4 key=C tempo="Swing" h="Dm7 | G7 | Cmaj7 | % | Dm7 | G7(b9) | Cmaj7 | % | Dm7 | G7alt | Cmaj7 | % | Dm7 | G7 | Cmaj7 | %"
@@ -79,7 +79,7 @@ b: d3+c4/2 g2+f3 | eb3+g3+a3+d4/1 | f3+ab3+c4+d4/2 f3+ab3+b3+d4 | eb3+g3+a3+d4/1
 
 A frase 1 nos 12 tons, para começar já:
 
-@@g linha c18h "Frase 1 nos 12 tons, com rootless de três notas." "Dm7 G7 | Cmaj7" "d5/8 c#5 c5 a4 b4 g4 f4 d4 | e4/4. g4/8~ g4/2" "f3+c4+e4/2 f3+b3+e4 | e3+b3+d4/1" "" 1 0 "57,82" "47,66"
+@@g linha c18h "Frase 1 nos 12 tons, com rootless de três notas." "Dm7 G7 | Cmaj7" "d5/8 c#5 c5 a4 b4 g4 f4 d4 | e4/4. g4/8~ g4/2" "f3+c4+e4/2 f3+b3+e4/4 r | e3+b3+d4/1" "" 1 0 "57,82" "47,66"
 
 == Ligar frases
 

@@ -59,7 +59,7 @@ b: f2/2 c3 | d3 a2 | g2 d3 | c3 g2 | f2 c3 | d3 a2 | g2 c3 | f2/2. r/4
 
 @@p c13d bpl=4 key=F tempo="Swing médio" h="F6 | D7 | Gm7 | C7 | F6 | D7 | Gm7 C7 | F6"
 c: Versão 3. A melodia foi deslocada no tempo; as alturas são as mesmas.
-t: r/8 c5/4. a4/8 f4 r f#4~ | f#4/8 a4/4 a4/8 r/2 | r/8 bb4/4 g4/8 r d4/4 e4/8~ | e4/8 g4/4. r/2 | c5/8 c5 r a4 r f4/4. | f#4/8 a4 c5 d5 r/4 c5/8 bb4~ | bb4/8 a4 g4 f4 e4 g4 r f4~ | f4/4 r r/2
+t: r/8 c5/4. a4/8 f4 r f#4~ | f#4/8 a4/4 a4/8 r/2 | r/8 bb4/4 g4/8 r d4/4 e4/8~ | e4/8 g4/4. r/2 | c5/8 c5 r a4 r f4/4. | f#4/8 a4 c5 d5 r/4 r/8 bb4~ | bb4/8 a4 g4 f4 e4 g4 r f4~ | f4/4 r r/2
 b: f2+d3/2 r | r/4 d3+c4 r/8 d3+c4 r/4 | g2+f3/2 r | r/4. c3+bb3/8 r c3+bb3/4. | f2+d3/2 r | r/2 d3+c4/4 r | g2+f3/2 c3+bb3 | r/4 f2+d3/8 c3+a3 f3+d4/2
 @@
 
@@ -107,6 +107,10 @@ Estes temas aparecem em quase toda lista para iniciantes e em toda _jam_. A maio
   [All the Things You Are], [AABA de 36], [cinco tonalidades])
 
 #pratica[
+  *Rotina do mês 6 (15 min).*
+  + O tema do mês, no passo da semana (veja abaixo): 8 min.
+  + Uma lead sheet nova, versão 1, uma vez só: 4 min.
+  + Dizer os graus de oito compassos e tocá-los em outro tom: 3 min.
   *Um tema por mês.* Semana 1: passos 1 a 4. Semana 2: passos 5 e 6. Semana 3: improviso. Semana 4: gravar, tocar para alguém, transpor oito compassos. Guarde a lista na parede e revise os antigos: um por dia, em rodízio.
 ]
 #pronto[

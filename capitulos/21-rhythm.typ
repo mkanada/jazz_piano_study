@@ -80,6 +80,13 @@ t: bb4/8 d5 r f5> r d5 bb4 g4 | c5/4^ r/8 a4> r/2 | f4/8 a4 c5 d5> r b4 g4 f4 | 
 A partitura traz só melodia e cifras, como um _fake book_. Monte a esquerda com {{c21a}} e {{c21b}}.
 
 #ouca[*Sonny Rollins com Miles Davis*, "Oleo" (_Bags' Groove_, 1954), com Horace Silver. *Bud Powell*, "Bud's Bubble". *Duke Ellington*, "Cotton Tail" (1940). Localize a ponte em cada chorus.]
+#pratica[
+  *Rotina dos meses 13 e 14 (15 min).*
+  + {{c21a}} e {{c21b}}, só a esquerda, clique no 2 e 4: 4 min.
+  + Dois turnarounds do {{c21d}}, em dó e em si♭: 3 min.
+  + "Ritmo Eu Tenho", oito compassos por dia: 4 min.
+  + Improviso na forma inteira com a faixa {{ff}}: 4 min.
+]
 #pronto[
   - Toco a forma completa a 120 com shells, três choruses, sem me perder.
   - Sei cinco turnarounds em dó, fá e si♭.

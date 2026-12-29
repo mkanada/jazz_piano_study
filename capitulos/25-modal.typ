@@ -26,7 +26,7 @@ b: e3+a3+d4/4. d3+g3+c4/8~ d3+g3+c4/2 | d2+a2/1
 Empilhe quartas *usando só notas do modo* e suba por grau. Algumas quartas saem aumentadas; faz parte.
 
 @@p c25b bpl=4 key=C h="Dm7 | % | % | %"
-c: Ré dórico em pilhas de três quartas, m.e., subindo pelo modo.
+c: Ré dórico em pilhas de três notas (duas quartas), m.e., subindo pelo modo.
 b: d3+g3+c4/2 e3+a3+d4 | f3+b3+e4 g3+c4+f4 | a3+d4+g4 g3+c4+f4 | e3+a3+d4 d3+g3+c4
 @@
 

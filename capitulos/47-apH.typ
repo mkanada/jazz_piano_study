@@ -9,7 +9,7 @@ Os anos são aproximados quando gravação e lançamento caem em datas diferente
 == Primeiro trimestre: o som
 
 #d([1],[Miles Davis],[_Kind of Blue_],[1959],[espaço; Evans e Kelly],
-[2],[Oscar Peterson],[_Night Train_],[1962],[swing, blues],
+[2],[Oscar Peterson],[_Night Train_],[1963],[swing, blues],
 [3],[Count Basie],[_The Atomic Mr. Basie_],[1958],[tocar pouco],
 [4],[Ahmad Jamal],[_At the Pershing: But Not for Me_],[1958],[silêncio e forma],
 [5],[Red Garland],[_Groovy_],[1957],[esquerda no contratempo; blocos],

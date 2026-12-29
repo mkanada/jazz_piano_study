@@ -11,8 +11,8 @@
 <sound tempo="100"></sound>
 <harmony><root><root-step>D</root-step><root-alter>-1</root-alter></root><kind text="7(#9,b13)">dominant</kind><degree print-object="no"><degree-value>9</degree-value><degree-alter>1</degree-alter><degree-type>add</degree-type></degree><degree print-object="no"><degree-value>13</degree-value><degree-alter>-1</degree-alter><degree-type>add</degree-type></degree><staff>1</staff></harmony>
 <note><pitch><step>A</step><octave>4</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><staff>1</staff></note>
-<note><chord/><pitch><step>D</step><alter>-1</alter><octave>5</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><accidental>flat</accidental><staff>1</staff></note>
-<note><chord/><pitch><step>F</step><alter>-1</alter><octave>5</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><accidental>flat</accidental><staff>1</staff></note>
+<note><chord/><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><accidental>sharp</accidental><staff>1</staff></note>
+<note><chord/><pitch><step>E</step><octave>5</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><staff>1</staff></note>
 <backup><duration>48</duration></backup>
 <note><pitch><step>C</step><alter>-1</alter><octave>4</octave></pitch><duration>48</duration><voice>5</voice><type>whole</type><accidental>flat</accidental><staff>2</staff></note>
 <note><chord/><pitch><step>F</step><octave>4</octave></pitch><duration>48</duration><voice>5</voice><type>whole</type><staff>2</staff></note>

@@ -22,10 +22,10 @@ Intervalo é a distância entre duas notas. O nome tem duas partes: o *número* 
   [11], [7ª maior (7)], [si], [quase a oitava; brilho],
   [12], [8ª justa], [dó], [a mesma nota, outra altura])
 
-@@p c4a bpl=4
-c: Intervalos a partir do dó. Toque, cante a nota de cima, confira.
-t: c4+d4/2 c4+eb4 | c4+e4 c4+f4 | c4+f#4 c4+g4 | c4+a4 c4+bb4
-l: 2 b3 3 4 #4 5 6 b7
+@@p c4a bpl=6
+c: Os doze intervalos a partir do dó. Toque, cante a nota de cima, confira.
+t: c4+db4/2 c4+d4 | c4+eb4 c4+e4 | c4+f4 c4+f#4 | c4+g4 c4+ab4 | c4+a4 c4+bb4 | c4+b4 c4+c5
+l: b2 2 b3 3 4 #4 5 b6 6 b7 7 8
 @@
 
 #dica[Treine ouvido junto com dedo. Cinco minutos por dia num aplicativo de percepção, começando só com 3ª menor, 3ª maior e 5ª, mudam a forma como você escuta discos em um mês.]

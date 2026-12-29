@@ -39,6 +39,35 @@ C,2 C,,2 z C, C,,2 | C,2 C,,2 z C, C,,2 | C,2 C,,2 z C, C,,2 | C,2 C,,2 z2 C,2 |
 
 X:480
 T:Ex. 28.3
+N:Introdução em vamp: ii–V em círculo. Repita até o solista entrar.
+N:id c28f
+M:4/4
+L:1/8
+Q:"Bossa, 120, colcheias iguais" 1/4=120
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+|: "Gm7"!p![B,DFA]3 [B,-D-F-A-] [B,DFA]4 | "C7"z [B,DEA]3 [B,DEA]4 | "Gm7"[B,DFA]3 [B,-D-F-A-] [B,DFA]4 | "C7"z [B,DEA]3 [B,DEA]2 z2 :|
+V:2 clef=bass name="Mão esquerda"
+|: G,,3 D, D,3 G,, | C,3 G,, G,,3 C, | G,,3 D, D,3 G,, | C,3 G,, G,,3 C, :|
+
+X:481
+T:Ex. 28.4
+N:Introdução em rubato. Espere no último acorde; o tempo começa no compasso seguinte.
+N:id c28g
+N:Pedal direito: um por acorde, trocado a cada cifra.
+M:4/4
+L:1/8
+Q:"Rubato" 1/4=60
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"Fmaj7"!p!A3 c e4 | "Dm7"!<(!f3 e c4 | "Gm7"!<)!d3 B A2 F2 | "C7sus4"!mp![FBd]4 "C7(b9)"[EB_d]4 |]
+V:2 clef=bass name="Mão esquerda"
+F,,C,A,C- C4 | D,,A,,F,C- C4 | G,,D,B,D- D4 | [C,G,]4 [C,G,]4 |]
+
+X:482
+T:Ex. 28.5
 N:Final à Basie: três notinhas no agudo depois do silêncio (compassos 1 e 2) e final seco (3 e 4).
 N:id c28c
 N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
@@ -52,8 +81,8 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [F,B,D]4 [E,B,D]4 | !^![A,D]2 z2 z4 | [F,B,D]4 [E,B,D]4 | !arpeggio!!^![F,,D,A,]2 z2 z4 |]
 
-X:481
-T:Ex. 28.4
+X:483
+T:Ex. 28.6
 N:Tag: repita os quatro últimos compassos trocando I por iii–VI. É o final mais usado do jazz.
 N:id c28d
 N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
@@ -71,8 +100,8 @@ V:1
 V:2
 [G,,F,]8 | [C,B,]8 | [F,,D,]8 | [F,,C,]8 |]
 
-X:482
-T:Ex. 28.5
+X:484
+T:Ex. 28.7
 N:Final de balada: desvio para ♭II e acorde lídio arpejado.
 N:id c28e
 M:4/4
@@ -84,3 +113,33 @@ V:1 clef=treble name="Mão direita"
 "F6"!p![DAc]8 | "Gbmaj7"!>(![_DFB]8 | "Fmaj7#11"!>)!!pp!z A =Be ga =b2 | [EA=B]8 |]
 V:2 clef=bass name="Mão esquerda"
 [F,,C,]8 | [_G,,_D,]8 | [F,,C,]8 | [F,,C,]8 |]
+
+X:485
+T:Ex. 28.8
+N:Final à Ellington: a escada que sobe da fundamental até a oitava, em uníssono das duas mãos.
+N:id c28h
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"Gm7"B4 G2 D2 | "C7"E3 G- G4 | "F6"F2 AB =B2 c2 | d2 e2 !^!f2 z2 |]
+V:2 clef=bass name="Mão esquerda"
+[G,,F,]8 | [C,B,]8 | F,,2 A,,B,, =B,,2 C,2 | D,2 E,2 !^!F,2 z2 |]
+
+X:486
+T:Ex. 28.9
+N:Final cromático: V de V, subV e I. A mesma forma de mão desce por semitom e pousa.
+N:id c28i
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"G13"[A=Be]3 [A=Be] z4 | "Gb13"[_AB_e]3 [_AB_e] z4 | "F6"[G-A-d-]8 | [GAd]8 |]
+V:2 clef=bass name="Mão esquerda"
+[G,,F,]3 [G,,F,] z4 | [_G,,E,]3 [_G,,E,] z4 | [F,,-C,-]8 | [F,,C,]8 |]

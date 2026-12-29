@@ -85,7 +85,7 @@ t: g4/4 e4 g4 a4 | c5/1 | g4/4 e4 g4 a4/8 c5~ | c5/1
 == Um tema para o swing
 
 @@p c6g bpl=4 key=C tempo="Swing médio, 112" h="C6 | % | F6 | C6 | Am7 | Dm7 | G7 | C6" rpt=1-8
-c: "Dois e Quatro", estudo original. Toda a melodia sai das células do {{c6e}}.
+c: "Dois e Quatro", estudo original. A melodia parte das células do {{c6e}} e as emenda em linhas mais longas.
 t: g4/8 e4> g4 a4> r c5 a4/4^ | r/8 g4> e4 g4> r/2 | a4/8 f4> a4 c5> r d5 c5/4^ | r/8 a4> g4 e4> r/2 | c5/4 a4/8 c5> r a4 g4 e4> | f4/4 d4/8 f4>~ f4/2 | r/8 g4 b4 d5> c5 b4 a4 g4> | e4/4^ r c4^ r
 b: c3+e3+a3/2 r | c3+e3+a3 r | c3+f3+a3 r | c3+e3+a3 r | c3+e3+g3 r | c3+d3+f3 r | b2+d3+f3 r | c3+e3+a3/4 r c3+e3+a3 r
 @@

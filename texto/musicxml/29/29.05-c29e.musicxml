@@ -162,16 +162,16 @@
 <note><chord/><pitch><step>B</step><octave>3</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
 </measure>
 <measure number="14">
-<harmony><root><root-step>B</root-step></root><kind text="7(b9)">dominant</kind><degree print-object="no"><degree-value>9</degree-value><degree-alter>-1</degree-alter><degree-type>add</degree-type></degree><staff>1</staff></harmony>
+<harmony><root><root-step>B</root-step></root><kind text="7">dominant</kind><staff>1</staff></harmony>
 <note><pitch><step>D</step><alter>1</alter><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/><accidental>sharp</accidental><staff>1</staff><notations><technical><fingering>3</fingering></technical></notations></note>
 <note><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><accidental>sharp</accidental><staff>1</staff></note>
 <note><pitch><step>D</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff><notations><technical><fingering>3</fingering></technical></notations></note>
 <backup><duration>36</duration></backup>
 <note><pitch><step>B</step><octave>2</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
-<note><pitch><step>A</step><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff><notations><articulations><staccato/></articulations></notations></note>
-<note><chord/><pitch><step>C</step><octave>4</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
-<note><pitch><step>A</step><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff><notations><articulations><staccato/></articulations></notations></note>
-<note><chord/><pitch><step>C</step><octave>4</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff><notations><articulations><staccato/></articulations></notations></note>
+<note><chord/><pitch><step>A</step><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff><notations><articulations><staccato/></articulations></notations></note>
+<note><chord/><pitch><step>A</step><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
 </measure>
 <measure number="15">
 <harmony><root><root-step>E</root-step></root><kind text="m7">minor-seventh</kind><staff>1</staff></harmony>
@@ -342,15 +342,15 @@
 <note><chord/><pitch><step>B</step><octave>3</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
 </measure>
 <measure number="30">
-<harmony><root><root-step>B</root-step></root><kind text="7(b9)">dominant</kind><degree print-object="no"><degree-value>9</degree-value><degree-alter>-1</degree-alter><degree-type>add</degree-type></degree><staff>1</staff></harmony>
+<harmony><root><root-step>B</root-step></root><kind text="7">dominant</kind><staff>1</staff></harmony>
 <note><pitch><step>D</step><alter>1</alter><octave>4</octave></pitch><duration>18</duration><voice>1</voice><type>quarter</type><dot/><accidental>sharp</accidental><staff>1</staff></note>
 <note><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><accidental>sharp</accidental><staff>1</staff></note>
 <note><pitch><step>D</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
 <backup><duration>36</duration></backup>
 <note><pitch><step>B</step><octave>2</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
 <note><rest/><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
-<note><pitch><step>A</step><octave>3</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
-<note><chord/><pitch><step>C</step><octave>4</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note><chord/><pitch><step>A</step><octave>3</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
 </measure>
 <measure number="31">
 <harmony><root><root-step>E</root-step></root><kind text="m7">minor-seventh</kind><staff>1</staff></harmony>

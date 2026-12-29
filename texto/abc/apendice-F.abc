@@ -7,7 +7,7 @@
 % !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
 % Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
 
-X:958
+X:962
 T:Ex. F.1
 N:Item 1: shells do blues em si♭.
 N:id tr1
@@ -19,7 +19,7 @@ K:Bb
 "Eb7"[E,G,]8 | [E,G,]8 | "Bb7"[B,,_A,]8 | "G7"[G,,F,]8 |
 "Cm7"[C,B,]8 | "F7"[F,,E,]8 | "Bb7"[B,,_A,]4 "G7"[G,,F,]4 | "Cm7"[C,B,]4 "F7"[F,,E,]4 |]
 
-X:959
+X:963
 T:Ex. F.2
 N:Item 2: forma A, forma B, forma A. Só descem as vozes que precisam.
 N:id tr2
@@ -29,7 +29,7 @@ Q:1/4=100
 K:Eb
 "Fm7"[A,CEG]8 | "Bb7"[A,CDG]8 | "Ebmaj7"[G,B,DF]8 | [G,B,DF]8 |]
 
-X:960
+X:964
 T:Ex. F.3
 N:Item 3: walking com aproximação no tempo 4.
 N:id tr3
@@ -39,7 +39,7 @@ Q:1/4=100
 K:F
 "Gm7"G,,2 B,,2 D,2 _D,2 | "C7"C,2 E,2 G,2 _G,2 | "Fmaj7"F,2 E,2 C,2 ^C,2 | "D7"D,2 C,2 A,,2 _A,,2 |]
 
-X:961
+X:965
 T:Ex. F.4
 N:Item 4: o cerco do mi (fá, ré♯) atravessa a barra.
 N:id tr4
@@ -50,7 +50,7 @@ Q:"Swing" 1/4=92
 K:C
 "Dm7"DFAc edcA | "G7"BAGB AGF^D | "Cmaj7"E6 z2 | z8 |]
 
-X:962
+X:966
 T:Ex. F.5
 N:Item 5: a escala em blocos, com a nota de passagem ré♯ (oito notas).
 N:id tr5

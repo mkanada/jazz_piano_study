@@ -36,7 +36,7 @@ t: r/4 x/4. x/8 r/4 | r/2 x/4. x/8 | x/8 x r/4 r/2 | r/4. x/8 r x r/4 | r/2 r/4.
 Quando não está solando, use as duas mãos. Fórmula: *notas-guia na esquerda, duas ou três cores na direita*.
 
 @@p c19c bpl=4 key=C h="Dm7 | G7 | Cmaj7 | A7alt"
-c: Quatro e cinco vozes. O espaço entre as mãos deixa o som aberto.
+c: Cinco vozes. O espaço entre as mãos deixa o som aberto.
 t: e4+a4+d5/1 | e4+a4+d5 | d4+g4+c5 | f4+c5+f5
 b: f3+c4/1 | f3+b3 | e3+b3 | g3+c#4
 l: 9–5–1 13–9–5 9–5–1 b13–#9–b13
@@ -84,7 +84,7 @@ b: r/2 r/8 f3+a3+c4+e4/4. | f3+a3+b3+e4/4^ r r/2 | r/8 e3+g3+b3+d4 r/4 r/2 | r/8
 
 #ouca[*Wynton Kelly* atrás de Miles e Coltrane em "Freddie Freeloader". *Red Garland* em "If I Were a Bell". *Herbie Hancock* no quinteto de Miles dos anos 1960, para ver até onde a conversa pode ir. Exercício: acompanhe o disco tocando *apenas* os ataques do pianista, numa nota só.]
 #pratica[
-  *Rotina (12 min, meses 8 a 12).*
+  *Rotina (12 min, meses 10 a 12).*
   + Um ritmo por dia, ii–V–I em quatro tons: 4 min.
   + Charleston nas oito posições: 3 min.
   + Acompanhar uma gravação sem piano (Apêndice K, Aebersold ou iReal Pro) por dois choruses: 5 min.

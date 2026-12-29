@@ -55,7 +55,7 @@ def tabela(m):
     cab = linhas[0].replace('<td', '<th').replace('</td>', '</th>'); cl = 'stack' if n in (4, 5) else 'larga' if n > 5 else 'peq'
     return f'<div class="scroll"><table class="{cl}"><thead>{cab}</thead><tbody>{"".join(linhas[1:])}</tbody></table></div>'
 def tempo(s): return f'{int(s + .5) // 60}:{int(s + .5) % 60:02d}'
-def nat(t): return html.escape(re.sub(r'[*_]', '', re.sub(r'\{\{(\w+)\}\}', lambda m: REFS.get(m.group(1), ''), t)))
+def nat(t): return re.sub(r'[*_]', '', re.sub(r'\{\{(\w+)\}\}', lambda m: REFS.get(m.group(1), ''), t))      # texto puro: a página escapa ao mostrar
 REFS = {}
 def main():
     saidas, _, refs, total = montar.carregar(); REFS.update(refs)
@@ -103,7 +103,7 @@ def main():
             a = A[p.id]; d = open(f"{RAIZ}/{a['mp3']}", 'rb').read()
             if pac and len(pac) + len(d) > PACOTE: fecha()
             mapa[p.id] = len(lista)
-            lista.append(dict(id=p.id, cap=c['cod'], ref=a['ref'], nome=a['nome'], leg=c['leg'][p.id][:110], dur=a['dur'], bpm=a['bpm'], sw=int(a['swing']), pac=npac, ini=len(pac), tam=len(d))); pac += d
+            lista.append(dict(id=p.id, cap=c['cod'], ref=a['ref'], nome=a['nome'], leg=c['leg'][p.id], tom=p.key, compasso=None if p.livre or p.notime else p.meter, dur=a['dur'], bpm=a['bpm'], sw=int(a['swing']), pac=npac, ini=len(pac), tam=len(d))); pac += d
             tm[p.id] = [[x, y, ','.join(i[1:] for i in ids)] for x, y, ids in a['t']]
         def sc(m):
             i = m.group(1); a = A[i]; p = por[i]; ri = f"{a['ref']}{', ' + a['nome'] if a['nome'] else ''}"

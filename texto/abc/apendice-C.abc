@@ -7,7 +7,7 @@
 % !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
 % Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
 
-X:658
+X:662
 T:Ex. C.1, Dó
 N:Notas-guia no ciclo I–VI–ii–V.
 N:id s_cda_C
@@ -21,7 +21,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 C,4 A,,4 | D,4 G,,4 | C,8 | C,4 z4 |]
 
-X:659
+X:663
 T:Ex. C.1, Fá
 N:Notas-guia no ciclo I–VI–ii–V.
 N:id s_cda_F
@@ -35,7 +35,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 F,,4 D,,4 | G,,4 C,,4 | F,,8 | F,,4 z4 |]
 
-X:660
+X:664
 T:Ex. C.1, Si♭
 N:Notas-guia no ciclo I–VI–ii–V.
 N:id s_cda_Bb
@@ -49,7 +49,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 B,,4 G,,4 | C,4 F,,4 | B,,8 | B,,4 z4 |]
 
-X:661
+X:665
 T:Ex. C.1, Mi♭
 N:Notas-guia no ciclo I–VI–ii–V.
 N:id s_cda_Eb
@@ -63,7 +63,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 E,4 C,4 | F,4 B,,4 | E,8 | E,4 z4 |]
 
-X:662
+X:666
 T:Ex. C.1, Lá♭
 N:Notas-guia no ciclo I–VI–ii–V.
 N:id s_cda_Ab
@@ -77,7 +77,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 A,,4 F,,4 | B,,4 E,,4 | A,,8 | A,,4 z4 |]
 
-X:663
+X:667
 T:Ex. C.1, Ré♭
 N:Notas-guia no ciclo I–VI–ii–V.
 N:id s_cda_Db
@@ -91,7 +91,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 D,4 B,,4 | E,4 A,,4 | D,8 | D,4 z4 |]
 
-X:664
+X:668
 T:Ex. C.1, Sol♭
 N:Notas-guia no ciclo I–VI–ii–V.
 N:id s_cda_Gb
@@ -105,7 +105,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 G,,4 E,,4 | A,,4 D,,4 | G,,8 | G,,4 z4 |]
 
-X:665
+X:669
 T:Ex. C.1, Si
 N:Notas-guia no ciclo I–VI–ii–V.
 N:id s_cda_B
@@ -119,7 +119,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 B,,4 G,,4 | C,4 F,,4 | B,,8 | B,,4 z4 |]
 
-X:666
+X:670
 T:Ex. C.1, Mi
 N:Notas-guia no ciclo I–VI–ii–V.
 N:id s_cda_E
@@ -133,7 +133,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 E,4 C,4 | F,4 B,,4 | E,8 | E,4 z4 |]
 
-X:667
+X:671
 T:Ex. C.1, Lá
 N:Notas-guia no ciclo I–VI–ii–V.
 N:id s_cda_A
@@ -147,7 +147,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 A,,4 F,,4 | B,,4 E,,4 | A,,8 | A,,4 z4 |]
 
-X:668
+X:672
 T:Ex. C.1, Ré
 N:Notas-guia no ciclo I–VI–ii–V.
 N:id s_cda_D
@@ -161,7 +161,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 D,4 B,,4 | E,4 A,,4 | D,8 | D,4 z4 |]
 
-X:669
+X:673
 T:Ex. C.1, Sol
 N:Notas-guia no ciclo I–VI–ii–V.
 N:id s_cda_G
@@ -175,7 +175,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 G,,4 E,,4 | A,,4 D,,4 | G,,8 | G,,4 z4 |]
 
-X:670
+X:674
 T:Ex. C.2, Dó
 N:I–VI–ii–V rootless: a esquerda quase não anda.
 N:id s_cdb_C
@@ -185,7 +185,7 @@ Q:1/4=100
 K:C
 "Em7"[D,^F,G,B,]4 "A7alt"[^C,=F,G,=C]4 | "Dm7"[C,E,F,A,]4 "G7"[B,,E,F,A,]4 | "Cmaj7"[B,,D,E,G,]4 "A7alt"[^C,F,G,=C]4 | "Dm7"[C,E,F,A,]4 "G7alt"[B,,_E,F,_A,]4 |]
 
-X:671
+X:675
 T:Ex. C.2, Fá
 N:I–VI–ii–V rootless: a esquerda quase não anda.
 N:id s_cdb_F
@@ -195,7 +195,7 @@ Q:1/4=100
 K:F
 "Am7"[G,=B,CE]4 "D7alt"[^F,_B,C=F]4 | "Gm7"[F,A,B,D]4 "C7"[E,A,B,D]4 | "Fmaj7"[E,G,A,C]4 "D7alt"[^F,B,C=F]4 | "Gm7"[F,A,B,D]4 "C7alt"[E,_A,B,_D]4 |]
 
-X:672
+X:676
 T:Ex. C.2, Si♭
 N:I–VI–ii–V rootless: a esquerda quase não anda.
 N:id s_cdb_Bb
@@ -205,7 +205,7 @@ Q:1/4=100
 K:Bb
 "Dm7"[C=EFA]4 "G7alt"[=B,_EF_B]4 | "Cm7"[B,DEG]4 "F7"[A,DEG]4 | "Bbmaj7"[A,CDF]4 "G7alt"[=B,EF_B]4 | "Cm7"[B,DEG]4 "F7alt"[A,_DE_G]4 |]
 
-X:673
+X:677
 T:Ex. C.2, Mi♭
 N:I–VI–ii–V rootless: a esquerda quase não anda.
 N:id s_cdb_Eb
@@ -215,7 +215,7 @@ Q:1/4=100
 K:Eb
 "Gm7"[F,=A,B,D]4 "C7alt"[=E,_A,B,_E]4 | "Fm7"[E,G,A,C]4 "Bb7"[D,G,A,C]4 | "Ebmaj7"[D,F,G,B,]4 "C7alt"[=E,A,B,_E]4 | "Fm7"[E,G,A,C]4 "Bb7alt"[D,_G,A,_C]4 |]
 
-X:674
+X:678
 T:Ex. C.2, Lá♭
 N:I–VI–ii–V rootless: a esquerda quase não anda.
 N:id s_cdb_Ab
@@ -225,7 +225,7 @@ Q:1/4=100
 K:Ab
 "Cm7"[B,=DEG]4 "F7alt"[=A,_DE_A]4 | "Bbm7"[A,CDF]4 "Eb7"[G,CDF]4 | "Abmaj7"[G,B,CE]4 "F7alt"[=A,DE_A]4 | "Bbm7"[A,CDF]4 "Eb7alt"[G,_CD_F]4 |]
 
-X:675
+X:679
 T:Ex. C.2, Ré♭
 N:I–VI–ii–V rootless: a esquerda quase não anda.
 N:id s_cdb_Db
@@ -235,7 +235,7 @@ Q:1/4=100
 K:Db
 "Fm7"[E,=G,A,C]4 "Bb7alt"[=D,_G,A,_D]4 | "Ebm7"[D,F,G,B,]4 "Ab7"[C,F,G,B,]4 | "Dbmaj7"[C,E,F,A,]4 "Bb7alt"[=D,G,A,_D]4 | "Ebm7"[D,F,G,B,]4 "Ab7alt"[C,_F,G,=A,]4 |]
 
-X:676
+X:680
 T:Ex. C.2, Sol♭
 N:I–VI–ii–V rootless: a esquerda quase não anda.
 N:id s_cdb_Gb
@@ -245,7 +245,7 @@ Q:1/4=100
 K:Gb
 "Bbm7"[A,=CDF]4 "Eb7alt"[=G,_CD_G]4 | "Abm7"[G,B,CE]4 "Db7"[F,B,CE]4 | "Gbmaj7"[F,A,B,D]4 "Eb7alt"[=G,CD_G]4 | "Abm7"[G,B,CE]4 "Db7alt"[F,=A,C=D]4 |]
 
-X:677
+X:681
 T:Ex. C.2, Si
 N:I–VI–ii–V rootless: a esquerda quase não anda.
 N:id s_cdb_B
@@ -255,7 +255,7 @@ Q:1/4=100
 K:B
 "D#m7"[C,^E,F,A,]4 "G#7alt"[^B,,=E,F,=B,]4 | "C#m7"[B,,D,E,G,]4 "F#7"[A,,D,E,G,]4 | "Bmaj7"[A,,C,D,F,]4 "G#7alt"[^B,,E,F,=B,]4 | "C#m7"[B,,D,E,G,]4 "F#7alt"[A,,=D,E,=G,]4 |]
 
-X:678
+X:682
 T:Ex. C.2, Mi
 N:I–VI–ii–V rootless: a esquerda quase não anda.
 N:id s_cdb_E
@@ -265,7 +265,7 @@ Q:1/4=100
 K:E
 "G#m7"[F,^A,B,D]4 "C#7alt"[^E,=A,B,=E]4 | "F#m7"[E,G,A,C]4 "B7"[D,G,A,C]4 | "Emaj7"[D,F,G,B,]4 "C#7alt"[^E,A,B,=E]4 | "F#m7"[E,G,A,C]4 "B7alt"[D,=G,A,=C]4 |]
 
-X:679
+X:683
 T:Ex. C.2, Lá
 N:I–VI–ii–V rootless: a esquerda quase não anda.
 N:id s_cdb_A
@@ -275,7 +275,7 @@ Q:1/4=100
 K:A
 "C#m7"[B,^DEG]4 "F#7alt"[^A,=DE=A]4 | "Bm7"[A,CDF]4 "E7"[G,CDF]4 | "Amaj7"[G,B,CE]4 "F#7alt"[^A,DE=A]4 | "Bm7"[A,CDF]4 "E7alt"[G,=CD=F]4 |]
 
-X:680
+X:684
 T:Ex. C.2, Ré
 N:I–VI–ii–V rootless: a esquerda quase não anda.
 N:id s_cdb_D
@@ -285,7 +285,7 @@ Q:1/4=100
 K:D
 "F#m7"[E,^G,A,C]4 "B7alt"[^D,=G,A,=D]4 | "Em7"[D,F,G,B,]4 "A7"[C,F,G,B,]4 | "Dmaj7"[C,E,F,A,]4 "B7alt"[^D,G,A,=D]4 | "Em7"[D,F,G,B,]4 "A7alt"[C,=F,G,_B,]4 |]
 
-X:681
+X:685
 T:Ex. C.2, Sol
 N:I–VI–ii–V rootless: a esquerda quase não anda.
 N:id s_cdb_G
@@ -295,7 +295,7 @@ Q:1/4=100
 K:G
 "Bm7"[A,^CDF]4 "E7alt"[^G,=CD=G]4 | "Am7"[G,B,CE]4 "D7"[F,B,CE]4 | "Gmaj7"[F,A,B,D]4 "E7alt"[^G,CD=G]4 | "Am7"[G,B,CE]4 "D7alt"[F,_B,C_E]4 |]
 
-X:682
+X:686
 T:Ex. C.3, Dó
 N:Walking sobre I–VI–ii–V.
 N:id s_cdc_C
@@ -305,7 +305,7 @@ Q:1/4=100
 K:C
 "Cmaj7"C,2 B,,2 G,,2 ^G,,2 | "A7"A,,2 ^C,2 E,2 _E,2 | "Dm7"D,2 F,2 A,2 _A,2 | "G7"G,2 F,2 D,2 _D,2 |]
 
-X:683
+X:687
 T:Ex. C.3, Fá
 N:Walking sobre I–VI–ii–V.
 N:id s_cdc_F
@@ -315,7 +315,7 @@ Q:1/4=100
 K:F
 "Fmaj7"F,,2 E,,2 C,,2 ^C,,2 | "D7"D,,2 ^F,,2 A,,2 _A,,2 | "Gm7"G,,2 B,,2 D,2 _D,2 | "C7"C,2 B,,2 G,,2 _G,,2 |]
 
-X:684
+X:688
 T:Ex. C.3, Si♭
 N:Walking sobre I–VI–ii–V.
 N:id s_cdc_Bb
@@ -325,7 +325,7 @@ Q:1/4=100
 K:Bb
 "Bbmaj7"B,,2 A,,2 F,,2 ^F,,2 | "G7"G,,2 =B,,2 D,2 _D,2 | "Cm7"C,2 E,2 G,2 _G,2 | "F7"F,2 E,2 C,2 _C,2 |]
 
-X:685
+X:689
 T:Ex. C.3, Mi♭
 N:Walking sobre I–VI–ii–V.
 N:id s_cdc_Eb
@@ -335,7 +335,7 @@ Q:1/4=100
 K:Eb
 "Ebmaj7"E,,2 D,,2 B,,,2 =B,,,2 | "C7"C,,2 =E,,2 G,,2 _G,,2 | "Fm7"F,,2 A,,2 C,2 _C,2 | "Bb7"B,,2 A,,2 F,,2 _F,,2 |]
 
-X:686
+X:690
 T:Ex. C.3, Lá♭
 N:Walking sobre I–VI–ii–V.
 N:id s_cdc_Ab
@@ -345,7 +345,7 @@ Q:1/4=100
 K:Ab
 "Abmaj7"A,,2 G,,2 E,,2 =E,,2 | "F7"F,,2 =A,,2 C,2 _C,2 | "Bbm7"B,,2 D,2 F,2 _F,2 | "Eb7"E,2 D,2 B,,2 =A,,2 |]
 
-X:687
+X:691
 T:Ex. C.3, Ré♭
 N:Walking sobre I–VI–ii–V.
 N:id s_cdc_Db
@@ -355,7 +355,7 @@ Q:1/4=100
 K:Db
 "Dbmaj7"D,2 C,2 A,,2 =A,,2 | "Bb7"B,,2 =D,2 F,2 _F,2 | "Ebm7"E,2 G,2 B,2 =A,2 | "Ab7"A,2 G,2 E,2 =D,2 |]
 
-X:688
+X:692
 T:Ex. C.3, Sol♭
 N:Walking sobre I–VI–ii–V.
 N:id s_cdc_Gb
@@ -365,7 +365,7 @@ Q:1/4=100
 K:Gb
 "Gbmaj7"G,,2 F,,2 D,,2 =D,,2 | "Eb7"E,,2 =G,,2 B,,2 =A,,2 | "Abm7"A,,2 C,2 E,2 =D,2 | "Db7"D,2 C,2 A,,2 =G,,2 |]
 
-X:689
+X:693
 T:Ex. C.3, Si
 N:Walking sobre I–VI–ii–V.
 N:id s_cdc_B
@@ -375,7 +375,7 @@ Q:1/4=100
 K:B
 "Bmaj7"B,,2 A,,2 F,,2 =G,,2 | "G#7"G,,2 ^B,,2 D,2 =D,2 | "C#m7"C,2 E,2 G,2 =G,2 | "F#7"F,2 E,2 C,2 =C,2 |]
 
-X:690
+X:694
 T:Ex. C.3, Mi
 N:Walking sobre I–VI–ii–V.
 N:id s_cdc_E
@@ -385,7 +385,7 @@ Q:1/4=100
 K:E
 "Emaj7"E,,2 D,,2 B,,,2 ^B,,,2 | "C#7"C,,2 ^E,,2 G,,2 =G,,2 | "F#m7"F,,2 A,,2 C,2 =C,2 | "B7"B,,2 A,,2 F,,2 =F,,2 |]
 
-X:691
+X:695
 T:Ex. C.3, Lá
 N:Walking sobre I–VI–ii–V.
 N:id s_cdc_A
@@ -395,7 +395,7 @@ Q:1/4=100
 K:A
 "Amaj7"A,,2 G,,2 E,,2 ^E,,2 | "F#7"F,,2 ^A,,2 C,2 =C,2 | "Bm7"B,,2 D,2 F,2 =F,2 | "E7"E,2 D,2 B,,2 _B,,2 |]
 
-X:692
+X:696
 T:Ex. C.3, Ré
 N:Walking sobre I–VI–ii–V.
 N:id s_cdc_D
@@ -405,7 +405,7 @@ Q:1/4=100
 K:D
 "Dmaj7"D,2 C,2 A,,2 ^A,,2 | "B7"B,,2 ^D,2 F,2 =F,2 | "Em7"E,2 G,2 B,2 _B,2 | "A7"A,2 G,2 E,2 _E,2 |]
 
-X:693
+X:697
 T:Ex. C.3, Sol
 N:Walking sobre I–VI–ii–V.
 N:id s_cdc_G
@@ -415,7 +415,7 @@ Q:1/4=100
 K:G
 "Gmaj7"G,,2 F,,2 D,,2 ^D,,2 | "E7"E,,2 ^G,,2 B,,2 _B,,2 | "Am7"A,,2 C,2 E,2 _E,2 | "D7"D,2 C,2 A,,2 _A,,2 |]
 
-X:694
+X:698
 T:Ex. C.4, Dó
 N:Stride sobre I–VI–ii–V.
 N:id s_cdd_C
@@ -425,7 +425,7 @@ Q:1/4=100
 K:C
 "C6"C,2 [E,G,A,]2 G,,2 [E,G,A,]2 | "A7"A,,2 [E,G,^C]2 E,,2 [E,G,^C]2 | "Dm7"D,2 [F,A,C]2 A,,2 [F,A,C]2 | "G7"G,,2 [F,G,B,]2 D,2 [F,G,B,]2 |]
 
-X:695
+X:699
 T:Ex. C.4, Fá
 N:Stride sobre I–VI–ii–V.
 N:id s_cdd_F
@@ -435,7 +435,7 @@ Q:1/4=100
 K:F
 "F6"F,,2 [A,,C,D,]2 C,,2 [A,,C,D,]2 | "D7"D,,2 [A,,C,^F,]2 A,,,2 [A,,C,^F,]2 | "Gm7"G,,2 [B,,D,F,]2 D,,2 [B,,D,F,]2 | "C7"C,,2 [B,,C,E,]2 G,,2 [B,,C,E,]2 |]
 
-X:696
+X:700
 T:Ex. C.4, Si♭
 N:Stride sobre I–VI–ii–V.
 N:id s_cdd_Bb
@@ -445,7 +445,7 @@ Q:1/4=100
 K:Bb
 "Bb6"B,,2 [D,F,G,]2 F,,2 [D,F,G,]2 | "G7"G,,2 [D,F,=B,]2 D,,2 [D,F,=B,]2 | "Cm7"C,2 [E,G,B,]2 G,,2 [E,G,B,]2 | "F7"F,,2 [E,F,A,]2 C,2 [E,F,A,]2 |]
 
-X:697
+X:701
 T:Ex. C.4, Mi♭
 N:Stride sobre I–VI–ii–V.
 N:id s_cdd_Eb
@@ -455,7 +455,7 @@ Q:1/4=100
 K:Eb
 "Eb6"E,2 [G,B,C]2 B,,2 [G,B,C]2 | "C7"C,2 [G,B,=E]2 G,,2 [G,B,=E]2 | "Fm7"F,2 [A,CE]2 C,2 [A,CE]2 | "Bb7"B,,2 [A,B,D]2 F,2 [A,B,D]2 |]
 
-X:698
+X:702
 T:Ex. C.4, Lá♭
 N:Stride sobre I–VI–ii–V.
 N:id s_cdd_Ab
@@ -465,7 +465,7 @@ Q:1/4=100
 K:Ab
 "Ab6"A,,2 [C,E,F,]2 E,,2 [C,E,F,]2 | "F7"F,,2 [C,E,=A,]2 C,,2 [C,E,=A,]2 | "Bbm7"B,,2 [D,F,A,]2 F,,2 [D,F,A,]2 | "Eb7"E,,2 [D,E,G,]2 B,,2 [D,E,G,]2 |]
 
-X:699
+X:703
 T:Ex. C.4, Ré♭
 N:Stride sobre I–VI–ii–V.
 N:id s_cdd_Db
@@ -475,7 +475,7 @@ Q:1/4=100
 K:Db
 "Db6"D,2 [F,A,B,]2 A,,2 [F,A,B,]2 | "Bb7"B,,2 [F,A,=D]2 F,,2 [F,A,=D]2 | "Ebm7"E,2 [G,B,D]2 B,,2 [G,B,D]2 | "Ab7"A,,2 [G,A,C]2 E,2 [G,A,C]2 |]
 
-X:700
+X:704
 T:Ex. C.4, Sol♭
 N:Stride sobre I–VI–ii–V.
 N:id s_cdd_Gb
@@ -485,7 +485,7 @@ Q:1/4=100
 K:Gb
 "Gb6"G,,2 [B,,D,E,]2 D,,2 [B,,D,E,]2 | "Eb7"E,,2 [B,,D,=G,]2 B,,,2 [B,,D,=G,]2 | "Abm7"A,,2 [C,E,G,]2 E,,2 [C,E,G,]2 | "Db7"D,,2 [C,D,F,]2 A,,2 [C,D,F,]2 |]
 
-X:701
+X:705
 T:Ex. C.4, Si
 N:Stride sobre I–VI–ii–V.
 N:id s_cdd_B
@@ -495,7 +495,7 @@ Q:1/4=100
 K:B
 "B6"B,,2 [D,F,G,]2 F,,2 [D,F,G,]2 | "G#7"G,,2 [D,F,^B,]2 D,,2 [D,F,^B,]2 | "C#m7"C,2 [E,G,B,]2 G,,2 [E,G,B,]2 | "F#7"F,,2 [E,F,A,]2 C,2 [E,F,A,]2 |]
 
-X:702
+X:706
 T:Ex. C.4, Mi
 N:Stride sobre I–VI–ii–V.
 N:id s_cdd_E
@@ -505,7 +505,7 @@ Q:1/4=100
 K:E
 "E6"E,,2 [G,,B,,C,]2 B,,,2 [G,,B,,C,]2 | "C#7"C,,2 [G,,B,,^E,]2 G,,,2 [G,,B,,^E,]2 | "F#m7"F,,2 [A,,C,E,]2 C,,2 [A,,C,E,]2 | "B7"B,,,2 [A,,B,,D,]2 F,,2 [A,,B,,D,]2 |]
 
-X:703
+X:707
 T:Ex. C.4, Lá
 N:Stride sobre I–VI–ii–V.
 N:id s_cdd_A
@@ -515,7 +515,7 @@ Q:1/4=100
 K:A
 "A6"A,,2 [C,E,F,]2 E,,2 [C,E,F,]2 | "F#7"F,,2 [C,E,^A,]2 C,,2 [C,E,^A,]2 | "Bm7"B,,2 [D,F,A,]2 F,,2 [D,F,A,]2 | "E7"E,,2 [D,E,G,]2 B,,2 [D,E,G,]2 |]
 
-X:704
+X:708
 T:Ex. C.4, Ré
 N:Stride sobre I–VI–ii–V.
 N:id s_cdd_D
@@ -525,7 +525,7 @@ Q:1/4=100
 K:D
 "D6"D,2 [F,A,B,]2 A,,2 [F,A,B,]2 | "B7"B,,2 [F,A,^D]2 F,,2 [F,A,^D]2 | "Em7"E,2 [G,B,D]2 B,,2 [G,B,D]2 | "A7"A,,2 [G,A,C]2 E,2 [G,A,C]2 |]
 
-X:705
+X:709
 T:Ex. C.4, Sol
 N:Stride sobre I–VI–ii–V.
 N:id s_cdd_G
@@ -535,7 +535,7 @@ Q:1/4=100
 K:G
 "G6"G,,2 [B,,D,E,]2 D,,2 [B,,D,E,]2 | "E7"E,,2 [B,,D,^G,]2 B,,,2 [B,,D,^G,]2 | "Am7"A,,2 [C,E,G,]2 E,,2 [C,E,G,]2 | "D7"D,,2 [C,D,F,]2 A,,2 [C,D,F,]2 |]
 
-X:706
+X:710
 T:Ex. C.5, Dó
 N:Frase A: arpejo da 3ª e descida.
 N:id s_cde_C
@@ -550,7 +550,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [D,C]8 | [G,B,]8 | [C,B,]8 | [C,B,]8 |]
 
-X:707
+X:711
 T:Ex. C.5, Fá
 N:Frase A: arpejo da 3ª e descida.
 N:id s_cde_F
@@ -565,7 +565,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [G,,F,]8 | [C,E,]8 | [F,,E,]8 | [F,,E,]8 |]
 
-X:708
+X:712
 T:Ex. C.5, Si♭
 N:Frase A: arpejo da 3ª e descida.
 N:id s_cde_Bb
@@ -580,7 +580,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [C,B,]8 | [F,A,]8 | [B,,A,]8 | [B,,A,]8 |]
 
-X:709
+X:713
 T:Ex. C.5, Mi♭
 N:Frase A: arpejo da 3ª e descida.
 N:id s_cde_Eb
@@ -595,7 +595,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [F,,E,]8 | [B,,D,]8 | [E,,D,]8 | [E,,D,]8 |]
 
-X:710
+X:714
 T:Ex. C.5, Lá♭
 N:Frase A: arpejo da 3ª e descida.
 N:id s_cde_Ab
@@ -610,7 +610,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [B,,A,]8 | [E,G,]8 | [A,,G,]8 | [A,,G,]8 |]
 
-X:711
+X:715
 T:Ex. C.5, Ré♭
 N:Frase A: arpejo da 3ª e descida.
 N:id s_cde_Db
@@ -625,7 +625,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [E,D]8 | [A,C]8 | [D,C]8 | [D,C]8 |]
 
-X:712
+X:716
 T:Ex. C.5, Sol♭
 N:Frase A: arpejo da 3ª e descida.
 N:id s_cde_Gb
@@ -640,7 +640,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [A,,G,]8 | [D,F,]8 | [G,,F,]8 | [G,,F,]8 |]
 
-X:713
+X:717
 T:Ex. C.5, Si
 N:Frase A: arpejo da 3ª e descida.
 N:id s_cde_B
@@ -655,7 +655,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [C,B,]8 | [F,A,]8 | [B,,A,]8 | [B,,A,]8 |]
 
-X:714
+X:718
 T:Ex. C.5, Mi
 N:Frase A: arpejo da 3ª e descida.
 N:id s_cde_E
@@ -670,7 +670,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [F,,E,]8 | [B,,D,]8 | [E,,D,]8 | [E,,D,]8 |]
 
-X:715
+X:719
 T:Ex. C.5, Lá
 N:Frase A: arpejo da 3ª e descida.
 N:id s_cde_A
@@ -685,7 +685,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [B,,A,]8 | [E,G,]8 | [A,,G,]8 | [A,,G,]8 |]
 
-X:716
+X:720
 T:Ex. C.5, Ré
 N:Frase A: arpejo da 3ª e descida.
 N:id s_cde_D
@@ -700,7 +700,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [E,,D,]8 | [A,,C,]8 | [D,,C,]8 | [D,,C,]8 |]
 
-X:717
+X:721
 T:Ex. C.5, Sol
 N:Frase A: arpejo da 3ª e descida.
 N:id s_cde_G
@@ -715,7 +715,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [A,,G,]8 | [D,F,]8 | [G,,F,]8 | [G,,F,]8 |]
 
-X:718
+X:722
 T:Ex. C.6, Dó
 N:Frase B: cerco e nota longa.
 N:id s_cdf_C
@@ -730,7 +730,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [D,C]8 | [G,,F,]8 | [C,B,]8 | [C,B,]8 |]
 
-X:719
+X:723
 T:Ex. C.6, Fá
 N:Frase B: cerco e nota longa.
 N:id s_cdf_F
@@ -745,7 +745,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [G,,F,]8 | [C,,B,,]8 | [F,,E,]8 | [F,,E,]8 |]
 
-X:720
+X:724
 T:Ex. C.6, Si♭
 N:Frase B: cerco e nota longa.
 N:id s_cdf_Bb
@@ -760,7 +760,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [C,B,]8 | [F,,E,]8 | [B,,A,]8 | [B,,A,]8 |]
 
-X:721
+X:725
 T:Ex. C.6, Mi♭
 N:Frase B: cerco e nota longa.
 N:id s_cdf_Eb
@@ -775,7 +775,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [F,E]8 | [B,,A,]8 | [E,D]8 | [E,D]8 |]
 
-X:722
+X:726
 T:Ex. C.6, Lá♭
 N:Frase B: cerco e nota longa.
 N:id s_cdf_Ab
@@ -790,7 +790,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [B,,A,]8 | [E,,D,]8 | [A,,G,]8 | [A,,G,]8 |]
 
-X:723
+X:727
 T:Ex. C.6, Ré♭
 N:Frase B: cerco e nota longa.
 N:id s_cdf_Db
@@ -805,7 +805,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [E,D]8 | [A,,G,]8 | [D,C]8 | [D,C]8 |]
 
-X:724
+X:728
 T:Ex. C.6, Sol♭
 N:Frase B: cerco e nota longa.
 N:id s_cdf_Gb
@@ -820,7 +820,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [A,,G,]8 | [D,,C,]8 | [G,,F,]8 | [G,,F,]8 |]
 
-X:725
+X:729
 T:Ex. C.6, Si
 N:Frase B: cerco e nota longa.
 N:id s_cdf_B
@@ -835,7 +835,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [C,B,]8 | [F,,E,]8 | [B,,A,]8 | [B,,A,]8 |]
 
-X:726
+X:730
 T:Ex. C.6, Mi
 N:Frase B: cerco e nota longa.
 N:id s_cdf_E
@@ -850,7 +850,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [F,,E,]8 | [B,,,A,,]8 | [E,,D,]8 | [E,,D,]8 |]
 
-X:727
+X:731
 T:Ex. C.6, Lá
 N:Frase B: cerco e nota longa.
 N:id s_cdf_A
@@ -865,7 +865,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [B,,A,]8 | [E,,D,]8 | [A,,G,]8 | [A,,G,]8 |]
 
-X:728
+X:732
 T:Ex. C.6, Ré
 N:Frase B: cerco e nota longa.
 N:id s_cdf_D
@@ -880,7 +880,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [E,D]8 | [A,,G,]8 | [D,C]8 | [D,C]8 |]
 
-X:729
+X:733
 T:Ex. C.6, Sol
 N:Frase B: cerco e nota longa.
 N:id s_cdf_G
@@ -895,7 +895,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [A,,G,]8 | [D,,C,]8 | [G,,F,]8 | [G,,F,]8 |]
 
-X:730
+X:734
 T:Ex. C.7, Dó
 N:Frase C: alterada.
 N:id s_cdg_C
@@ -910,7 +910,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [F,A,CE]4 [F,_A,B,_E]4 | [E,G,B,D]8 |]
 
-X:731
+X:735
 T:Ex. C.7, Fá
 N:Frase C: alterada.
 N:id s_cdg_F
@@ -925,7 +925,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [B,DFA]4 [B,_DE_A]4 | [A,CEG]8 |]
 
-X:732
+X:736
 T:Ex. C.7, Si♭
 N:Frase C: alterada.
 N:id s_cdg_Bb
@@ -940,7 +940,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [E,G,B,D]4 [E,_G,A,_D]4 | [D,F,A,C]8 |]
 
-X:733
+X:737
 T:Ex. C.7, Mi♭
 N:Frase C: alterada.
 N:id s_cdg_Eb
@@ -955,7 +955,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [A,CEG]4 [A,_CD_G]4 | [G,B,DF]8 |]
 
-X:734
+X:738
 T:Ex. C.7, Lá♭
 N:Frase C: alterada.
 N:id s_cdg_Ab
@@ -970,7 +970,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [D,F,A,C]4 [D,_F,G,_C]4 | [C,E,G,B,]8 |]
 
-X:735
+X:739
 T:Ex. C.7, Ré♭
 N:Frase C: alterada.
 N:id s_cdg_Db
@@ -985,7 +985,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [G,B,DF]4 [G,=A,C_F]4 | [F,A,CE]8 |]
 
-X:736
+X:740
 T:Ex. C.7, Sol♭
 N:Frase C: alterada.
 N:id s_cdg_Gb
@@ -1000,7 +1000,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [CEGB]4 [C=DF=A]4 | [B,DFA]8 |]
 
-X:737
+X:741
 T:Ex. C.7, Si
 N:Frase C: alterada.
 N:id s_cdg_B
@@ -1015,7 +1015,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [E,G,B,D]4 [E,=G,A,=D]4 | [D,F,A,C]8 |]
 
-X:738
+X:742
 T:Ex. C.7, Mi
 N:Frase C: alterada.
 N:id s_cdg_E
@@ -1030,7 +1030,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [A,CEG]4 [A,=CD=G]4 | [G,B,DF]8 |]
 
-X:739
+X:743
 T:Ex. C.7, Lá
 N:Frase C: alterada.
 N:id s_cdg_A
@@ -1045,7 +1045,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [D,F,A,C]4 [D,=F,G,=C]4 | [C,E,G,B,]8 |]
 
-X:740
+X:744
 T:Ex. C.7, Ré
 N:Frase C: alterada.
 N:id s_cdg_D
@@ -1060,7 +1060,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [G,B,DF]4 [G,_B,C=F]4 | [F,A,CE]8 |]
 
-X:741
+X:745
 T:Ex. C.7, Sol
 N:Frase C: alterada.
 N:id s_cdg_G
@@ -1075,7 +1075,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [C,E,G,B,]4 [C,_E,F,_B,]4 | [B,,D,F,A,]8 |]
 
-X:742
+X:746
 T:Ex. C.8, Dó
 N:Frase D: menor harmônica.
 N:id s_cdh_C
@@ -1090,7 +1090,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [D,C]8 | [G,=B,]8 | [C,=A,]8 | [C,=A,]8 |]
 
-X:743
+X:747
 T:Ex. C.8, Fá
 N:Frase D: menor harmônica.
 N:id s_cdh_F
@@ -1105,7 +1105,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [G,,F,]8 | [C,=E,]8 | [F,,=D,]8 | [F,,=D,]8 |]
 
-X:744
+X:748
 T:Ex. C.8, Si♭
 N:Frase D: menor harmônica.
 N:id s_cdh_Bb
@@ -1120,7 +1120,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [C,B,]8 | [F,=A,]8 | [B,,=G,]8 | [B,,=G,]8 |]
 
-X:745
+X:749
 T:Ex. C.8, Mi♭
 N:Frase D: menor harmônica.
 N:id s_cdh_Eb
@@ -1135,7 +1135,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [F,,E,]8 | [B,,=D,]8 | [E,,=C,]8 | [E,,=C,]8 |]
 
-X:746
+X:750
 T:Ex. C.8, Sol♯
 N:Frase D: menor harmônica.
 N:id s_cdh_Ab
@@ -1150,7 +1150,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [A,,G,]8 | [D,=G,]8 | [G,,^E,]8 | [G,,^E,]8 |]
 
-X:747
+X:751
 T:Ex. C.8, Dó♯
 N:Frase D: menor harmônica.
 N:id s_cdh_Db
@@ -1165,7 +1165,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [D,C]8 | [G,^B,]8 | [C,^A,]8 | [C,^A,]8 |]
 
-X:748
+X:752
 T:Ex. C.8, Fá♯
 N:Frase D: menor harmônica.
 N:id s_cdh_Gb
@@ -1180,7 +1180,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [G,,F,]8 | [C,^E,]8 | [F,,^D,]8 | [F,,^D,]8 |]
 
-X:749
+X:753
 T:Ex. C.8, Si
 N:Frase D: menor harmônica.
 N:id s_cdh_B
@@ -1195,7 +1195,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [C,B,]8 | [F,^A,]8 | [B,,^G,]8 | [B,,^G,]8 |]
 
-X:750
+X:754
 T:Ex. C.8, Mi
 N:Frase D: menor harmônica.
 N:id s_cdh_E
@@ -1210,7 +1210,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [F,,E,]8 | [B,,^D,]8 | [E,,^C,]8 | [E,,^C,]8 |]
 
-X:751
+X:755
 T:Ex. C.8, Lá
 N:Frase D: menor harmônica.
 N:id s_cdh_A
@@ -1225,7 +1225,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [B,,A,]8 | [E,^G,]8 | [A,,^F,]8 | [A,,^F,]8 |]
 
-X:752
+X:756
 T:Ex. C.8, Ré
 N:Frase D: menor harmônica.
 N:id s_cdh_D
@@ -1240,7 +1240,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [E,,D,]8 | [A,,^C,]8 | [D,,=B,,]8 | [D,,=B,,]8 |]
 
-X:753
+X:757
 T:Ex. C.8, Sol
 N:Frase D: menor harmônica.
 N:id s_cdh_G
@@ -1255,7 +1255,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [A,,G,]8 | [D,^F,]8 | [G,,=E,]8 | [G,,=E,]8 |]
 
-X:754
+X:758
 T:Ex. C.9, Dó
 N:Frase E: alterada resolvendo na 9ª.
 N:id s_cdi_C
@@ -1270,7 +1270,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [D,C]4 [G,=B,]4 | [C,=A,]8 |]
 
-X:755
+X:759
 T:Ex. C.9, Fá
 N:Frase E: alterada resolvendo na 9ª.
 N:id s_cdi_F
@@ -1285,7 +1285,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [G,,F,]4 [C,=E,]4 | [F,,=D,]8 |]
 
-X:756
+X:760
 T:Ex. C.9, Si♭
 N:Frase E: alterada resolvendo na 9ª.
 N:id s_cdi_Bb
@@ -1300,7 +1300,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [C,B,]4 [F,=A,]4 | [B,,=G,]8 |]
 
-X:757
+X:761
 T:Ex. C.9, Mi♭
 N:Frase E: alterada resolvendo na 9ª.
 N:id s_cdi_Eb
@@ -1315,7 +1315,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [F,,E,]4 [B,,=D,]4 | [E,,=C,]8 |]
 
-X:758
+X:762
 T:Ex. C.9, Sol♯
 N:Frase E: alterada resolvendo na 9ª.
 N:id s_cdi_Ab
@@ -1330,7 +1330,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [A,,G,]4 [D,=G,]4 | [G,,^E,]8 |]
 
-X:759
+X:763
 T:Ex. C.9, Dó♯
 N:Frase E: alterada resolvendo na 9ª.
 N:id s_cdi_Db
@@ -1345,7 +1345,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [D,C]4 [G,^B,]4 | [C,^A,]8 |]
 
-X:760
+X:764
 T:Ex. C.9, Fá♯
 N:Frase E: alterada resolvendo na 9ª.
 N:id s_cdi_Gb
@@ -1360,7 +1360,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [G,,F,]4 [C,^E,]4 | [F,,^D,]8 |]
 
-X:761
+X:765
 T:Ex. C.9, Si
 N:Frase E: alterada resolvendo na 9ª.
 N:id s_cdi_B
@@ -1375,7 +1375,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [C,B,]4 [F,^A,]4 | [B,,^G,]8 |]
 
-X:762
+X:766
 T:Ex. C.9, Mi
 N:Frase E: alterada resolvendo na 9ª.
 N:id s_cdi_E
@@ -1390,7 +1390,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [F,,E,]4 [B,,^D,]4 | [E,,^C,]8 |]
 
-X:763
+X:767
 T:Ex. C.9, Lá
 N:Frase E: alterada resolvendo na 9ª.
 N:id s_cdi_A
@@ -1405,7 +1405,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [B,,A,]4 [E,^G,]4 | [A,,^F,]8 |]
 
-X:764
+X:768
 T:Ex. C.9, Ré
 N:Frase E: alterada resolvendo na 9ª.
 N:id s_cdi_D
@@ -1420,7 +1420,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [E,,D,]4 [A,,^C,]4 | [D,,=B,,]8 |]
 
-X:765
+X:769
 T:Ex. C.9, Sol
 N:Frase E: alterada resolvendo na 9ª.
 N:id s_cdi_G
@@ -1435,7 +1435,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [A,,G,]4 [D,^F,]4 | [G,,=E,]8 |]
 
-X:766
+X:770
 T:Ex. C.10, Dó
 N:A fórmula do capítulo 16: 5º do ii, sobe, sobe.
 N:id s_cdj_C
@@ -1446,7 +1446,7 @@ Q:"Swing" 1/4=92
 K:C
 "Dm7"Acde gedc | "G7alt"_B_d_ef _af_e_d | "Cmaj7"Bde^f a^fed | B8 |]
 
-X:767
+X:771
 T:Ex. C.10, Fá
 N:A fórmula do capítulo 16: 5º do ii, sobe, sobe.
 N:id s_cdj_F
@@ -1457,7 +1457,7 @@ Q:"Swing" 1/4=92
 K:F
 "Gm7"DFGA cAGF | "C7alt"_E_G_AB _dB_A_G | "Fmaj7"EGA=B d=BAG | E8 |]
 
-X:768
+X:772
 T:Ex. C.10, Si♭
 N:A fórmula do capítulo 16: 5º do ii, sobe, sobe.
 N:id s_cdj_Bb
@@ -1468,7 +1468,7 @@ Q:"Swing" 1/4=92
 K:Bb
 "Cm7"GBcd fdcB | "F7alt"_A_c_de _ge_d_c | "Bbmaj7"Acd=e g=edc | A8 |]
 
-X:769
+X:773
 T:Ex. C.10, Mi♭
 N:A fórmula do capítulo 16: 5º do ii, sobe, sobe.
 N:id s_cdj_Eb
@@ -1479,7 +1479,7 @@ Q:"Swing" 1/4=92
 K:Eb
 "Fm7"cefg bgfe | "Bb7alt"_d_f_ga _c'a_g_f | "Ebmaj7"dfg=a c'=agf | d8 |]
 
-X:770
+X:774
 T:Ex. C.10, Lá♭
 N:A fórmula do capítulo 16: 5º do ii, sobe, sobe.
 N:id s_cdj_Ab
@@ -1490,7 +1490,7 @@ Q:"Swing" 1/4=92
 K:Ab
 "Bbm7"FABc ecBA | "Eb7alt"_G=A_cd _fd_c=A | "Abmaj7"GBc=d f=dcB | G8 |]
 
-X:771
+X:775
 T:Ex. C.10, Ré♭
 N:A fórmula do capítulo 16: 5º do ii, sobe, sobe.
 N:id s_cdj_Db
@@ -1501,7 +1501,7 @@ Q:"Swing" 1/4=92
 K:Db
 "Ebm7"Bdef afed | "Ab7alt"_c=d_fg =ag_f=d | "Dbmaj7"cef=g b=gfe | c8 |]
 
-X:772
+X:776
 T:Ex. C.10, Sol♭
 N:A fórmula do capítulo 16: 5º do ii, sobe, sobe.
 N:id s_cdj_Gb
@@ -1512,7 +1512,7 @@ Q:"Swing" 1/4=92
 K:Gb
 "Abm7"EGAB dBAG | "Db7alt"_F=G=Ac =dc=A=G | "Gbmaj7"FAB=c e=cBA | F8 |]
 
-X:773
+X:777
 T:Ex. C.10, Si
 N:A fórmula do capítulo 16: 5º do ii, sobe, sobe.
 N:id s_cdj_B
@@ -1523,7 +1523,7 @@ Q:"Swing" 1/4=92
 K:B
 "C#m7"GBcd fdcB | "F#7alt"=A=c=de =ge=d=c | "Bmaj7"Acd^e g^edc | A8 |]
 
-X:774
+X:778
 T:Ex. C.10, Mi
 N:A fórmula do capítulo 16: 5º do ii, sobe, sobe.
 N:id s_cdj_E
@@ -1534,7 +1534,7 @@ Q:"Swing" 1/4=92
 K:E
 "F#m7"CEFG BGFE | "B7alt"=D=F=GA =cA=G=F | "Emaj7"DFG^A c^AGF | D8 |]
 
-X:775
+X:779
 T:Ex. C.10, Lá
 N:A fórmula do capítulo 16: 5º do ii, sobe, sobe.
 N:id s_cdj_A
@@ -1545,7 +1545,7 @@ Q:"Swing" 1/4=92
 K:A
 "Bm7"FABc ecBA | "E7alt"=G_B=cd =fd=c_B | "Amaj7"GBc^d f^dcB | G8 |]
 
-X:776
+X:780
 T:Ex. C.10, Ré
 N:A fórmula do capítulo 16: 5º do ii, sobe, sobe.
 N:id s_cdj_D
@@ -1556,7 +1556,7 @@ Q:"Swing" 1/4=92
 K:D
 "Em7"Bdef afed | "A7alt"=c_e=fg _bg=f_e | "Dmaj7"cef^g b^gfe | c8 |]
 
-X:777
+X:781
 T:Ex. C.10, Sol
 N:A fórmula do capítulo 16: 5º do ii, sobe, sobe.
 N:id s_cdj_G
@@ -1567,9 +1567,9 @@ Q:"Swing" 1/4=92
 K:G
 "Am7"EGAB dBAG | "D7alt"=F_A_Bc _ec_B_A | "Gmaj7"FAB^c e^cBA | F8 |]
 
-X:778
+X:782
 T:Ex. C.11, Dó
-N:ii–V–I em drop 2 (posição da 5ª na melodia).
+N:ii–V–I em drop 2, começando com a fundamental do ii na melodia.
 N:id s_cdk_C
 M:4/4
 L:1/8
@@ -1581,9 +1581,9 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 C4 D4 | D4 B,4 | D4 B,4 | G,8 |]
 
-X:779
+X:783
 T:Ex. C.11, Fá
-N:ii–V–I em drop 2 (posição da 5ª na melodia).
+N:ii–V–I em drop 2, começando com a fundamental do ii na melodia.
 N:id s_cdk_F
 M:4/4
 L:1/8
@@ -1595,9 +1595,9 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 F4 G4 | G4 E4 | G4 E4 | C8 |]
 
-X:780
+X:784
 T:Ex. C.11, Si♭
-N:ii–V–I em drop 2 (posição da 5ª na melodia).
+N:ii–V–I em drop 2, começando com a fundamental do ii na melodia.
 N:id s_cdk_Bb
 M:4/4
 L:1/8
@@ -1609,9 +1609,9 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 B,4 C4 | C4 A,4 | C4 A,4 | F,8 |]
 
-X:781
+X:785
 T:Ex. C.11, Mi♭
-N:ii–V–I em drop 2 (posição da 5ª na melodia).
+N:ii–V–I em drop 2, começando com a fundamental do ii na melodia.
 N:id s_cdk_Eb
 M:4/4
 L:1/8
@@ -1623,9 +1623,9 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 E4 F4 | F4 D4 | F4 D4 | B,8 |]
 
-X:782
+X:786
 T:Ex. C.11, Lá♭
-N:ii–V–I em drop 2 (posição da 5ª na melodia).
+N:ii–V–I em drop 2, começando com a fundamental do ii na melodia.
 N:id s_cdk_Ab
 M:4/4
 L:1/8
@@ -1637,9 +1637,9 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 A,4 B,4 | B,4 G,4 | B,4 G,4 | E,8 |]
 
-X:783
+X:787
 T:Ex. C.11, Ré♭
-N:ii–V–I em drop 2 (posição da 5ª na melodia).
+N:ii–V–I em drop 2, começando com a fundamental do ii na melodia.
 N:id s_cdk_Db
 M:4/4
 L:1/8
@@ -1651,9 +1651,9 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 D4 E4 | E4 C4 | E4 C4 | A,8 |]
 
-X:784
+X:788
 T:Ex. C.11, Sol♭
-N:ii–V–I em drop 2 (posição da 5ª na melodia).
+N:ii–V–I em drop 2, começando com a fundamental do ii na melodia.
 N:id s_cdk_Gb
 M:4/4
 L:1/8
@@ -1665,9 +1665,9 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 G4 A4 | A4 F4 | A4 F4 | D8 |]
 
-X:785
+X:789
 T:Ex. C.11, Si
-N:ii–V–I em drop 2 (posição da 5ª na melodia).
+N:ii–V–I em drop 2, começando com a fundamental do ii na melodia.
 N:id s_cdk_B
 M:4/4
 L:1/8
@@ -1679,9 +1679,9 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 B,4 C4 | C4 A,4 | C4 A,4 | F,8 |]
 
-X:786
+X:790
 T:Ex. C.11, Mi
-N:ii–V–I em drop 2 (posição da 5ª na melodia).
+N:ii–V–I em drop 2, começando com a fundamental do ii na melodia.
 N:id s_cdk_E
 M:4/4
 L:1/8
@@ -1693,9 +1693,9 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 E4 F4 | F4 D4 | F4 D4 | B,8 |]
 
-X:787
+X:791
 T:Ex. C.11, Lá
-N:ii–V–I em drop 2 (posição da 5ª na melodia).
+N:ii–V–I em drop 2, começando com a fundamental do ii na melodia.
 N:id s_cdk_A
 M:4/4
 L:1/8
@@ -1707,9 +1707,9 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 A,4 B,4 | B,4 G,4 | B,4 G,4 | E,8 |]
 
-X:788
+X:792
 T:Ex. C.11, Ré
-N:ii–V–I em drop 2 (posição da 5ª na melodia).
+N:ii–V–I em drop 2, começando com a fundamental do ii na melodia.
 N:id s_cdk_D
 M:4/4
 L:1/8
@@ -1721,9 +1721,9 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 D4 E4 | E4 C4 | E4 C4 | A,8 |]
 
-X:789
+X:793
 T:Ex. C.11, Sol
-N:ii–V–I em drop 2 (posição da 5ª na melodia).
+N:ii–V–I em drop 2, começando com a fundamental do ii na melodia.
 N:id s_cdk_G
 M:4/4
 L:1/8
@@ -1735,7 +1735,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 G4 A4 | A4 F4 | A4 F4 | D8 |]
 
-X:790
+X:794
 T:Ex. C.12, Dó
 N:Pares de tríades superiores: II e ♭VI sobre o dominante, resolvendo uma quarta acima. A esquerda toca a 3ª e a ♭7; no acorde final, a 7ª e a 3ª.
 N:id s_cdl_C
@@ -1749,7 +1749,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [E,_B,]8 | [E,_B,]8 | [E,A,]8 | [E,A,]4 z4 |]
 
-X:791
+X:795
 T:Ex. C.12, Fá
 N:Pares de tríades superiores: II e ♭VI sobre o dominante, resolvendo uma quarta acima. A esquerda toca a 3ª e a ♭7; no acorde final, a 7ª e a 3ª.
 N:id s_cdl_F
@@ -1763,7 +1763,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [A,_E]8 | [A,_E]8 | [A,D]8 | [A,D]4 z4 |]
 
-X:792
+X:796
 T:Ex. C.12, Si♭
 N:Pares de tríades superiores: II e ♭VI sobre o dominante, resolvendo uma quarta acima. A esquerda toca a 3ª e a ♭7; no acorde final, a 7ª e a 3ª.
 N:id s_cdl_Bb
@@ -1777,7 +1777,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [D,_A,]8 | [D,_A,]8 | [D,G,]8 | [D,G,]4 z4 |]
 
-X:793
+X:797
 T:Ex. C.12, Mi♭
 N:Pares de tríades superiores: II e ♭VI sobre o dominante, resolvendo uma quarta acima. A esquerda toca a 3ª e a ♭7; no acorde final, a 7ª e a 3ª.
 N:id s_cdl_Eb
@@ -1791,7 +1791,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [G,_D]8 | [G,_D]8 | [G,C]8 | [G,C]4 z4 |]
 
-X:794
+X:798
 T:Ex. C.12, Lá♭
 N:Pares de tríades superiores: II e ♭VI sobre o dominante, resolvendo uma quarta acima. A esquerda toca a 3ª e a ♭7; no acorde final, a 7ª e a 3ª.
 N:id s_cdl_Ab
@@ -1805,7 +1805,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [C,_G,]8 | [C,_G,]8 | [C,F,]8 | [C,F,]4 z4 |]
 
-X:795
+X:799
 T:Ex. C.12, Ré♭
 N:Pares de tríades superiores: II e ♭VI sobre o dominante, resolvendo uma quarta acima. A esquerda toca a 3ª e a ♭7; no acorde final, a 7ª e a 3ª.
 N:id s_cdl_Db
@@ -1815,11 +1815,11 @@ Q:1/4=100
 %%score {1 | 2}
 K:C
 V:1 clef=treble name="Mão direita"
-"Db13(#11)"[_EG_B]8 | "Db7(#9,b13)"[_FA_d]8 | "Gbmaj7"[_E_A_d]8 | [_E_A_d]4 z4 |]
+"Db13(#11)"[_EG_B]8 | "Db7(#9,b13)"[EA^c]8 | "Gbmaj7"[_E_A_d]8 | [_E_A_d]4 z4 |]
 V:2 clef=bass name="Mão esquerda"
 [F,_C]8 | [F,_C]8 | [F,_B,]8 | [F,_B,]4 z4 |]
 
-X:796
+X:800
 T:Ex. C.12, Sol♭
 N:Pares de tríades superiores: II e ♭VI sobre o dominante, resolvendo uma quarta acima. A esquerda toca a 3ª e a ♭7; no acorde final, a 7ª e a 3ª.
 N:id s_cdl_Gb
@@ -1829,11 +1829,11 @@ Q:1/4=100
 %%score {1 | 2}
 K:C
 V:1 clef=treble name="Mão direita"
-"Gb13(#11)"[_Ac_e]8 | "Gb7(#9,b13)"[Ad_g]8 | "Bmaj7"[_A_d_g]8 | [_A_d_g]4 z4 |]
+"Gb13(#11)"[_Ac_e]8 | "Gb7(#9,b13)"[Ad^f]8 | "Bmaj7"[^G^c^f]8 | [^G^c^f]4 z4 |]
 V:2 clef=bass name="Mão esquerda"
-[_B,_F]8 | [_B,_F]8 | [_B,_E]8 | [_B,_E]4 z4 |]
+[_B,_F]8 | [_B,_F]8 | [^A,^D]8 | [^A,^D]4 z4 |]
 
-X:797
+X:801
 T:Ex. C.12, Si
 N:Pares de tríades superiores: II e ♭VI sobre o dominante, resolvendo uma quarta acima. A esquerda toca a 3ª e a ♭7; no acorde final, a 7ª e a 3ª.
 N:id s_cdl_B
@@ -1847,7 +1847,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [^D,A,]8 | [^D,A,]8 | [^D,^G,]8 | [^D,^G,]4 z4 |]
 
-X:798
+X:802
 T:Ex. C.12, Mi
 N:Pares de tríades superiores: II e ♭VI sobre o dominante, resolvendo uma quarta acima. A esquerda toca a 3ª e a ♭7; no acorde final, a 7ª e a 3ª.
 N:id s_cdl_E
@@ -1861,7 +1861,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [^G,D]8 | [^G,D]8 | [^G,^C]8 | [^G,^C]4 z4 |]
 
-X:799
+X:803
 T:Ex. C.12, Lá
 N:Pares de tríades superiores: II e ♭VI sobre o dominante, resolvendo uma quarta acima. A esquerda toca a 3ª e a ♭7; no acorde final, a 7ª e a 3ª.
 N:id s_cdl_A
@@ -1875,7 +1875,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [^C,G,]8 | [^C,G,]8 | [^C,^F,]8 | [^C,^F,]4 z4 |]
 
-X:800
+X:804
 T:Ex. C.12, Ré
 N:Pares de tríades superiores: II e ♭VI sobre o dominante, resolvendo uma quarta acima. A esquerda toca a 3ª e a ♭7; no acorde final, a 7ª e a 3ª.
 N:id s_cdl_D
@@ -1889,7 +1889,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [^F,C]8 | [^F,C]8 | [^F,B,]8 | [^F,B,]4 z4 |]
 
-X:801
+X:805
 T:Ex. C.12, Sol
 N:Pares de tríades superiores: II e ♭VI sobre o dominante, resolvendo uma quarta acima. A esquerda toca a 3ª e a ♭7; no acorde final, a 7ª e a 3ª.
 N:id s_cdl_G
@@ -1903,7 +1903,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [B,,F,]8 | [B,,F,]8 | [B,,E,]8 | [B,,E,]4 z4 |]
 
-X:802
+X:806
 T:Ex. C.13, Dó
 N:So What e quartas em cada dórico. O nome à esquerda é o tom maior; o dórico começa um tom acima.
 N:id s_cdm_C
@@ -1917,7 +1917,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [E,A,D]8 | [F,B,E]8 | [D,G,C]8 | [E,A,D]8 |]
 
-X:803
+X:807
 T:Ex. C.13, Fá
 N:So What e quartas em cada dórico. O nome à esquerda é o tom maior; o dórico começa um tom acima.
 N:id s_cdm_F
@@ -1931,7 +1931,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [A,DG]8 | [_B,EA]8 | [G,CF]8 | [A,DG]8 |]
 
-X:804
+X:808
 T:Ex. C.13, Si♭
 N:So What e quartas em cada dórico. O nome à esquerda é o tom maior; o dórico começa um tom acima.
 N:id s_cdm_Bb
@@ -1945,7 +1945,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [D,G,C]8 | [_E,A,D]8 | [C,F,_B,]8 | [D,G,C]8 |]
 
-X:805
+X:809
 T:Ex. C.13, Mi♭
 N:So What e quartas em cada dórico. O nome à esquerda é o tom maior; o dórico começa um tom acima.
 N:id s_cdm_Eb
@@ -1959,7 +1959,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [G,CF]8 | [_A,DG]8 | [F,_B,_E]8 | [G,CF]8 |]
 
-X:806
+X:810
 T:Ex. C.13, Lá♭
 N:So What e quartas em cada dórico. O nome à esquerda é o tom maior; o dórico começa um tom acima.
 N:id s_cdm_Ab
@@ -1973,7 +1973,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [C,F,_B,]8 | [_D,G,C]8 | [_B,,_E,_A,]8 | [C,F,_B,]8 |]
 
-X:807
+X:811
 T:Ex. C.13, Ré♭
 N:So What e quartas em cada dórico. O nome à esquerda é o tom maior; o dórico começa um tom acima.
 N:id s_cdm_Db
@@ -1987,7 +1987,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [F,_B,_E]8 | [_G,CF]8 | [_E,_A,_D]8 | [F,_B,_E]8 |]
 
-X:808
+X:812
 T:Ex. C.13, Sol♭
 N:So What e quartas em cada dórico. O nome à esquerda é o tom maior; o dórico começa um tom acima.
 N:id s_cdm_Gb
@@ -2001,7 +2001,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [_B,_E_A]8 | [_CF_B]8 | [_A,_D_G]8 | [_B,_E_A]8 |]
 
-X:809
+X:813
 T:Ex. C.13, Si
 N:So What e quartas em cada dórico. O nome à esquerda é o tom maior; o dórico começa um tom acima.
 N:id s_cdm_B
@@ -2015,7 +2015,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [^D,^G,^C]8 | [E,^A,^D]8 | [^C,^F,B,]8 | [^D,^G,^C]8 |]
 
-X:810
+X:814
 T:Ex. C.13, Mi
 N:So What e quartas em cada dórico. O nome à esquerda é o tom maior; o dórico começa um tom acima.
 N:id s_cdm_E
@@ -2029,7 +2029,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [^G,^C^F]8 | [A,^D^G]8 | [^F,B,E]8 | [^G,^C^F]8 |]
 
-X:811
+X:815
 T:Ex. C.13, Lá
 N:So What e quartas em cada dórico. O nome à esquerda é o tom maior; o dórico começa um tom acima.
 N:id s_cdm_A
@@ -2043,7 +2043,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [^C,^F,B,]8 | [D,^G,^C]8 | [B,,E,A,]8 | [^C,^F,B,]8 |]
 
-X:812
+X:816
 T:Ex. C.13, Ré
 N:So What e quartas em cada dórico. O nome à esquerda é o tom maior; o dórico começa um tom acima.
 N:id s_cdm_D
@@ -2057,7 +2057,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [^F,B,E]8 | [G,^C^F]8 | [E,A,D]8 | [^F,B,E]8 |]
 
-X:813
+X:817
 T:Ex. C.13, Sol
 N:So What e quartas em cada dórico. O nome à esquerda é o tom maior; o dórico começa um tom acima.
 N:id s_cdm_G
@@ -2071,7 +2071,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [B,,E,A,]8 | [C,^F,B,]8 | [A,,D,G,]8 | [B,,E,A,]8 |]
 
-X:814
+X:818
 T:Ex. C.14, Dó
 N:Levada de bossa em ii–V.
 N:id s_cdn_C
@@ -2085,7 +2085,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 D,3 A,, A,,3 D, | G,,3 D, D,3 G,, |]
 
-X:815
+X:819
 T:Ex. C.14, Fá
 N:Levada de bossa em ii–V.
 N:id s_cdn_F
@@ -2099,7 +2099,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 G,,3 D,, D,,3 G,, | C,,3 G,, G,,3 C,, |]
 
-X:816
+X:820
 T:Ex. C.14, Si♭
 N:Levada de bossa em ii–V.
 N:id s_cdn_Bb
@@ -2113,7 +2113,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 C,3 G,, G,,3 C, | F,,3 C, C,3 F,, |]
 
-X:817
+X:821
 T:Ex. C.14, Mi♭
 N:Levada de bossa em ii–V.
 N:id s_cdn_Eb
@@ -2127,7 +2127,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 F,3 C, C,3 F, | B,,3 F, F,3 B,, |]
 
-X:818
+X:822
 T:Ex. C.14, Lá♭
 N:Levada de bossa em ii–V.
 N:id s_cdn_Ab
@@ -2141,7 +2141,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 B,,3 F,, F,,3 B,, | E,,3 B,, B,,3 E,, |]
 
-X:819
+X:823
 T:Ex. C.14, Ré♭
 N:Levada de bossa em ii–V.
 N:id s_cdn_Db
@@ -2155,7 +2155,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 E,3 B,, B,,3 E, | A,,3 E, E,3 A,, |]
 
-X:820
+X:824
 T:Ex. C.14, Sol♭
 N:Levada de bossa em ii–V.
 N:id s_cdn_Gb
@@ -2169,7 +2169,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 A,,3 E,, E,,3 A,, | D,,3 A,, A,,3 D,, |]
 
-X:821
+X:825
 T:Ex. C.14, Si
 N:Levada de bossa em ii–V.
 N:id s_cdn_B
@@ -2183,7 +2183,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 C,3 G,, G,,3 C, | F,,3 C, C,3 F,, |]
 
-X:822
+X:826
 T:Ex. C.14, Mi
 N:Levada de bossa em ii–V.
 N:id s_cdn_E
@@ -2197,7 +2197,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 F,3 C, C,3 F, | B,,3 F, F,3 B,, |]
 
-X:823
+X:827
 T:Ex. C.14, Lá
 N:Levada de bossa em ii–V.
 N:id s_cdn_A
@@ -2211,7 +2211,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 B,,3 F,, F,,3 B,, | E,,3 B,, B,,3 E,, |]
 
-X:824
+X:828
 T:Ex. C.14, Ré
 N:Levada de bossa em ii–V.
 N:id s_cdn_D
@@ -2225,7 +2225,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 E,3 B,, B,,3 E, | A,,3 E, E,3 A,, |]
 
-X:825
+X:829
 T:Ex. C.14, Sol
 N:Levada de bossa em ii–V.
 N:id s_cdn_G
@@ -2239,9 +2239,9 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 A,,3 E,, E,,3 A,, | D,,3 A,, A,,3 D,, |]
 
-X:826
+X:830
 T:Ex. C.15, Dó
-N:Blues de jazz com rootless.
+N:Blues de jazz com rootless. O m7♭5 do compasso 8 guarda a fundamental, como no capítulo 14.
 N:id s_cdo_C
 M:4/4
 L:1/8
@@ -2250,9 +2250,9 @@ K:C
 "C7"[_B,DEA]8 | "F7"[A,D_EG]8 | "C7"[_B,DEA]8 | "Gm7"[_B,DFA]4 "C7"[_B,DEA]4 | "F7"[A,D_EG]8 | "F#dim7"[A,C_E_G]8 |
 "C7"[_B,DEA]8 | "Em7b5"[_B,DEG]4 "A7alt"[G,_B,^CF]4 | "Dm7"[F,A,CE]8 | "G7"[F,A,B,E]8 | "C7"[E,A,_B,D]4 "A7alt"[G,_B,^CF]4 | "Dm7"[F,A,CE]4 "G7"[F,A,B,E]4 |]
 
-X:827
+X:831
 T:Ex. C.15, Fá
-N:Blues de jazz com rootless.
+N:Blues de jazz com rootless. O m7♭5 do compasso 8 guarda a fundamental, como no capítulo 14.
 N:id s_cdo_F
 M:4/4
 L:1/8
@@ -2261,9 +2261,9 @@ K:C
 "F7"[_E,G,A,D]8 | "Bb7"[D,G,_A,C]8 | "F7"[_E,G,A,D]8 | "Cm7"[_E,G,_B,D]4 "F7"[_E,G,A,D]4 | "Bb7"[D,G,_A,C]8 | "Bdim7"[D,F,_A,_C]8 |
 "F7"[_E,G,A,D]8 | "Am7b5"[_E,G,A,C]4 "D7alt"[C,_E,^F,_B,]4 | "Gm7"[_B,,D,F,A,]8 | "C7"[_B,,D,E,A,]8 | "F7"[A,,D,_E,G,]4 "D7alt"[C,_E,^F,_B,]4 | "Gm7"[_B,,D,F,A,]4 "C7"[_B,,D,E,A,]4 |]
 
-X:828
+X:832
 T:Ex. C.15, Si♭
-N:Blues de jazz com rootless.
+N:Blues de jazz com rootless. O m7♭5 do compasso 8 guarda a fundamental, como no capítulo 14.
 N:id s_cdo_Bb
 M:4/4
 L:1/8
@@ -2272,9 +2272,9 @@ K:C
 "Bb7"[_A,CDG]8 | "Eb7"[G,C_DF]8 | "Bb7"[_A,CDG]8 | "Fm7"[_A,C_EG]4 "Bb7"[_A,CDG]4 | "Eb7"[G,C_DF]8 | "Edim7"[G,_B,_D_F]8 |
 "Bb7"[_A,CDG]8 | "Dm7b5"[_A,CDF]4 "G7alt"[F,_A,B,_E]4 | "Cm7"[_E,G,_B,D]8 | "F7"[_E,G,A,D]8 | "Bb7"[D,G,_A,C]4 "G7alt"[F,_A,B,_E]4 | "Cm7"[_E,G,_B,D]4 "F7"[_E,G,A,D]4 |]
 
-X:829
+X:833
 T:Ex. C.15, Mi♭
-N:Blues de jazz com rootless.
+N:Blues de jazz com rootless. O m7♭5 do compasso 8 guarda a fundamental, como no capítulo 14.
 N:id s_cdo_Eb
 M:4/4
 L:1/8
@@ -2283,9 +2283,9 @@ K:C
 "Eb7"[_DFGc]8 | "Ab7"[CF_G_B]8 | "Eb7"[_DFGc]8 | "Bbm7"[_DF_Ac]4 "Eb7"[_DFGc]4 | "Ab7"[CF_G_B]8 | "Adim7"[C_E_GA]8 |
 "Eb7"[_DFGc]8 | "Gm7b5"[_DFG_B]4 "C7alt"[_B,_DE_A]4 | "Fm7"[_A,C_EG]8 | "Bb7"[_A,CDG]8 | "Eb7"[G,C_DF]4 "C7alt"[_B,_DE_A]4 | "Fm7"[_A,C_EG]4 "Bb7"[_A,CDG]4 |]
 
-X:830
+X:834
 T:Ex. C.15, Lá♭
-N:Blues de jazz com rootless.
+N:Blues de jazz com rootless. O m7♭5 do compasso 8 guarda a fundamental, como no capítulo 14.
 N:id s_cdo_Ab
 M:4/4
 L:1/8
@@ -2294,9 +2294,9 @@ K:C
 "Ab7"[_G,_B,CF]8 | "Db7"[F,_B,_C_E]8 | "Ab7"[_G,_B,CF]8 | "Ebm7"[_G,_B,_DF]4 "Ab7"[_G,_B,CF]4 | "Db7"[F,_B,_C_E]8 | "Ddim7"[F,_A,_CD]8 |
 "Ab7"[_G,_B,CF]8 | "Cm7b5"[_G,_B,C_E]4 "F7alt"[_E,_G,A,_D]4 | "Bbm7"[_D,F,_A,C]8 | "Eb7"[_D,F,G,C]8 | "Ab7"[C,F,_G,_B,]4 "F7alt"[_E,_G,A,_D]4 | "Bbm7"[_D,F,_A,C]4 "Eb7"[_D,F,G,C]4 |]
 
-X:831
+X:835
 T:Ex. C.15, Ré♭
-N:Blues de jazz com rootless.
+N:Blues de jazz com rootless. O m7♭5 do compasso 8 guarda a fundamental, como no capítulo 14.
 N:id s_cdo_Db
 M:4/4
 L:1/8
@@ -2305,31 +2305,31 @@ K:C
 "Db7"[_C_EF_B]8 | "Gb7"[_B,_E_F_A]8 | "Db7"[_C_EF_B]8 | "Abm7"[_C_E_G_B]4 "Db7"[_C_EF_B]4 | "Gb7"[_B,_E_F_A]8 | "Gdim7"[_B,_D_FG]8 |
 "Db7"[_C_EF_B]8 | "Fm7b5"[_C_EF_A]4 "Bb7alt"[_A,_CD_G]4 | "Ebm7"[_G,_B,_DF]8 | "Ab7"[_G,_B,CF]8 | "Db7"[F,_B,_C_E]4 "Bb7alt"[_A,_CD_G]4 | "Ebm7"[_G,_B,_DF]4 "Ab7"[_G,_B,CF]4 |]
 
-X:832
+X:836
 T:Ex. C.15, Sol♭
-N:Blues de jazz com rootless.
+N:Blues de jazz com rootless. O m7♭5 do compasso 8 guarda a fundamental, como no capítulo 14.
 N:id s_cdo_Gb
 M:4/4
 L:1/8
 Q:1/4=100
 K:C
-"Gb7"[_F,_A,_B,_E]8 | "B7"[_E,_A,=A,_D]8 | "Gb7"[_F,_A,_B,_E]8 | "Dbm7"[_F,_A,_C_E]4 "Gb7"[_F,_A,_B,_E]4 | "B7"[_E,_A,=A,_D]8 | "Cdim7"[_E,_G,A,C]8 |
+"Gb7"[_F,_A,_B,_E]8 | "B7"[^D,^G,A,^C]8 | "Gb7"[_F,_A,_B,_E]8 | "Dbm7"[_F,_A,_C_E]4 "Gb7"[_F,_A,_B,_E]4 | "B7"[^D,^G,A,^C]8 | "Cdim7"[_E,_G,A,C]8 |
 "Gb7"[_F,_A,_B,_E]8 | "Bbm7b5"[_F,_A,_B,_D]4 "Eb7alt"[_D,_F,G,_C]4 | "Abm7"[_C,_E,_G,_B,]8 | "Db7"[_C,_E,F,_B,]8 | "Gb7"[_B,,_E,_F,_A,]4 "Eb7alt"[_D,_F,G,_C]4 | "Abm7"[_C,_E,_G,_B,]4 "Db7"[_C,_E,F,_B,]4 |]
 
-X:833
+X:837
 T:Ex. C.15, Si
-N:Blues de jazz com rootless.
+N:Blues de jazz com rootless. O m7♭5 do compasso 8 guarda a fundamental, como no capítulo 14.
 N:id s_cdo_B
 M:4/4
 L:1/8
 Q:1/4=100
 K:C
-"B7"[A,^C^D^G]8 | "E7"[^G,^CD^F]8 | "B7"[A,^C^D^G]8 | "F#m7"[A,^CE^G]4 "B7"[A,^C^D^G]4 | "E7"[^G,^CD^F]8 | "Fdim7"[^G,B,DF]8 |
+"B7"[A,^C^D^G]8 | "E7"[^G,^CD^F]8 | "B7"[A,^C^D^G]8 | "F#m7"[A,^CE^G]4 "B7"[A,^C^D^G]4 | "E7"[^G,^CD^F]8 | "Fdim7"[_A,_CDF]8 |
 "B7"[A,^C^D^G]8 | "D#m7b5"[A,^C^D^F]4 "G#7alt"[^F,A,^B,E]4 | "C#m7"[E,^G,B,^D]8 | "F#7"[E,^G,^A,^D]8 | "B7"[^D,^G,A,^C]4 "G#7alt"[^F,A,^B,E]4 | "C#m7"[E,^G,B,^D]4 "F#7"[E,^G,^A,^D]4 |]
 
-X:834
+X:838
 T:Ex. C.15, Mi
-N:Blues de jazz com rootless.
+N:Blues de jazz com rootless. O m7♭5 do compasso 8 guarda a fundamental, como no capítulo 14.
 N:id s_cdo_E
 M:4/4
 L:1/8
@@ -2338,9 +2338,9 @@ K:C
 "E7"[D,^F,^G,^C]8 | "A7"[^C,^F,G,B,]8 | "E7"[D,^F,^G,^C]8 | "Bm7"[D,^F,A,^C]4 "E7"[D,^F,^G,^C]4 | "A7"[^C,^F,G,B,]8 | "A#dim7"[^C,E,G,_B,]8 |
 "E7"[D,^F,^G,^C]8 | "G#m7b5"[D,^F,^G,B,]4 "C#7alt"[B,,D,^E,A,]4 | "F#m7"[A,,^C,E,^G,]8 | "B7"[A,,^C,^D,^G,]8 | "E7"[^G,,^C,D,^F,]4 "C#7alt"[B,,D,^E,A,]4 | "F#m7"[A,,^C,E,^G,]4 "B7"[A,,^C,^D,^G,]4 |]
 
-X:835
+X:839
 T:Ex. C.15, Lá
-N:Blues de jazz com rootless.
+N:Blues de jazz com rootless. O m7♭5 do compasso 8 guarda a fundamental, como no capítulo 14.
 N:id s_cdo_A
 M:4/4
 L:1/8
@@ -2349,9 +2349,9 @@ K:C
 "A7"[G,B,^C^F]8 | "D7"[^F,B,CE]8 | "A7"[G,B,^C^F]8 | "Em7"[G,B,D^F]4 "A7"[G,B,^C^F]4 | "D7"[^F,B,CE]8 | "D#dim7"[^F,A,C_E]8 |
 "A7"[G,B,^C^F]8 | "C#m7b5"[G,B,^CE]4 "F#7alt"[E,G,^A,D]4 | "Bm7"[D,^F,A,^C]8 | "E7"[D,^F,^G,^C]8 | "A7"[^C,^F,G,B,]4 "F#7alt"[E,G,^A,D]4 | "Bm7"[D,^F,A,^C]4 "E7"[D,^F,^G,^C]4 |]
 
-X:836
+X:840
 T:Ex. C.15, Ré
-N:Blues de jazz com rootless.
+N:Blues de jazz com rootless. O m7♭5 do compasso 8 guarda a fundamental, como no capítulo 14.
 N:id s_cdo_D
 M:4/4
 L:1/8
@@ -2360,9 +2360,9 @@ K:C
 "D7"[CE^FB]8 | "G7"[B,EFA]8 | "D7"[CE^FB]8 | "Am7"[CEGB]4 "D7"[CE^FB]4 | "G7"[B,EFA]8 | "G#dim7"[B,DF_A]8 |
 "D7"[CE^FB]8 | "F#m7b5"[CE^FA]4 "B7alt"[A,C^DG]4 | "Em7"[G,B,D^F]8 | "A7"[G,B,^C^F]8 | "D7"[^F,B,CE]4 "B7alt"[A,C^DG]4 | "Em7"[G,B,D^F]4 "A7"[G,B,^C^F]4 |]
 
-X:837
+X:841
 T:Ex. C.15, Sol
-N:Blues de jazz com rootless.
+N:Blues de jazz com rootless. O m7♭5 do compasso 8 guarda a fundamental, como no capítulo 14.
 N:id s_cdo_G
 M:4/4
 L:1/8

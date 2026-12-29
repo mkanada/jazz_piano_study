@@ -2,7 +2,7 @@
 <!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
 <score-partwise version="4.0">
 <work><work-title>Ex. C.11, Fá</work-title></work>
-<movement-title>ii–V–I em drop 2 (posição da 5ª na melodia).</movement-title>
+<movement-title>ii–V–I em drop 2, começando com a fundamental do ii na melodia.</movement-title>
 <identification><source>Piano Jazz do Zero, Ex. C.11</source><miscellaneous><miscellaneous-field name="id">s_cdk_F</miscellaneous-field></miscellaneous></identification>
 <part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list>
 <part id="P1">

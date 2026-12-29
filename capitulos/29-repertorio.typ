@@ -13,10 +13,10 @@ Os *dedos* estão marcados onde a mão muda: passagem do polegar, salto, posiç�
 #table(columns: (auto, 1fr, auto, auto, 1fr),
   [Nº], [Peça], [Onde], [Mês], [Estilo],
   [1], [When the Saints Go Marching In], [aqui], [5 e 14], [swing; letra B com walking],
-  [2], [Folhas no Bolso], [cap. 9], [6], [ciclo diatônico, menor],
+  [2], [Folhas no Bolso], [cap. 9], [4], [ciclo diatônico, menor],
   [3], [Blues do Fim da Tarde], [aqui], [6 e 14], [blues em dó; solo com walking],
   [4], [Amazing Grace], [aqui], [8], [valsa gospel],
-  [5], [Pão na Chapa], [cap. 12], [9], [blues em riff],
+  [5], [Pão na Chapa], [cap. 12], [6], [blues em riff],
   [6], [The Entertainer], [aqui], [11], [ragtime em swing],
   [7], [Greensleeves], [aqui], [13], [jazz waltz],
   [8], [Ritmo Eu Tenho], [cap. 21], [14], [rhythm changes],
@@ -75,10 +75,10 @@ b: r/4 | c3/4-5 e3+g3-21 bb2-5 e3+g3 | a2-5 f3+a3-21 e3-3 g3+a3-21 | g2-5 e3+g3 
 
 Melodia inglesa do século XVI, em valsa. O dó♯ da melodia é *dórico*: por isso ela combina tão bem com jazz modal. John Coltrane a gravou em 1961. Comece com uma introdução de quatro ou oito compassos alternando Em7 e A7.
 
-@@p c29e pick=1 meter=3/4 bpl=4 key=Em tempo="Jazz waltz, 144" marks="1:A;17:B" h=". | Em7 | A7 | Dmaj7 | Bm7 | Cmaj7 | Am7 | B7(b9) | % | Em7 | A7 | Dmaj7 | Bm7 | Cmaj7 | B7(b9) | Em7 | A7 | Gmaj7 | % | Dmaj7 | Bm7 | Cmaj7 | Am7 | B7sus4 | B7(b9) | Gmaj7 | Em7 | Dmaj7 | Bm7 | Cmaj7 | B7(b9) | Em7 | A7" dyn="1:p;9:mp;17:mf;25:p;29-32:>"
+@@p c29e pick=1 meter=3/4 bpl=4 key=Em tempo="Jazz waltz, 144" marks="1:A;17:B" h=". | Em7 | A7 | Dmaj7 | Bm7 | Cmaj7 | Am7 | B7(b9) | % | Em7 | A7 | Dmaj7 | Bm7 | Cmaj7 | B7 | Em7 | A7 | Gmaj7 | % | Dmaj7 | Bm7 | Cmaj7 | Am7 | B7sus4 | B7(b9) | Gmaj7 | Em7 | Dmaj7 | Bm7 | Cmaj7 | B7 | Em7 | A7" dyn="1:p;9:mp;17:mf;25:p;29-32:>"
 c: "Greensleeves" (tradicional inglesa), jazz waltz em mi menor.
 t: e4/4-1 | g4/2-2 a4/4 | b4/4. c#5/8 b4/4 | a4/2 f#4/4-2 | d4/4.-1 e4/8 f#4/4 | g4/2-5 e4/4 | e4/4. d#4/8 e4/4 | f#4/2 d#4/4 | b3/2-1 e4/4-1 | g4/2-2 a4/4 | b4/4. c#5/8 b4/4 | a4/2 f#4/4 | d4/4. e4/8 f#4/4 | g4/4.-4 f#4/8 e4/4-1 | d#4/4.-3 c#4/8 d#4/4-3 | e4/2.-1 | e4/2 r/4 | g4+b4+d5/2.-125 | d5/4.-5 c#5/8 b4/4 | f#4+a4/2-24 f#4/4-2 | d4/4. e4/8 f#4/4 | e4+g4/2-35 e4/4-3 | e4/4. d#4/8 e4/4 | e4+f#4/2-34 d#4/4-2 | b3/2. | g4+b4+d5/2.-125 | d5/4. c#5/8 b4/4 | f#4+a4/2 f#4/4 | d4/4. e4/8 f#4/4 | g4/4.-4 f#4/8 e4/4 | d#4/4. c#4/8 d#4/4 | e4/2. | b3+e4/2-14 r/4
-b: r/4 | e2/4-5 r/8 g3+b3+d4/4.-531 | a2/4-5 r/8 g3+b3+c#4/4.-421 | d2/4-5 r/8 f#3+a3+c#4/4.-531 | b2/4-5 r/8 f#3+a3+d4/4.-531 | c3/4-5 r/8 g3+b3/4.-21 | a2/4 r/8 g3+c4/4.-21 | b2/4 a3+c4'-21 a3+c4' | b2-1 f#2-3 d#2 | e2/4-5 r/8 g3+b3+d4/4. | a2/4 r/8 g3+b3+c#4/4. | d2/4 r/8 f#3+a3+c#4/4. | b2/4 r/8 f#3+a3/4.-21 | c3/4 r/8 g3+b3/4. | b2/4 a3+c4' a3+c4' | e2/4 r/8 d3+g3+b3/4.-521 | a2/4-5 r/8 c#3+g3+b3/4.-521 | g2/4-5 f#3+b3'-21 f#3+b3' | g2/4 r/8 f#3+b3/4. | d3/4-5 c#4'-1 c#4' | b2/4-5 r/8 f#3+a3/4. | c3/4 g3+b3' g3+b3'-21 | a2/4 r/8 g3+c4/4. | b2/4 a3'-1 a3' | b2-1 a2 f#2-5 | g2/4-5 f#3+b3' f#3+b3' | e2/4-5 r/8 g3+d4/4.-31 | d3/4 c#4' c#4' | b2/4 r/8 f#3+a3/4. | c3/4 r/8 g3+b3/4. | b2/4 r/8 a3+c4/4. | e2/4 r/8 d3+g3/4.-21 | a2/4-5 c#3+g3/2-31
+b: r/4 | e2/4-5 r/8 g3+b3+d4/4.-531 | a2/4-5 r/8 g3+b3+c#4/4.-421 | d2/4-5 r/8 f#3+a3+c#4/4.-531 | b2/4-5 r/8 f#3+a3+d4/4.-531 | c3/4-5 r/8 g3+b3/4.-21 | a2/4 r/8 g3+c4/4.-21 | b2/4 a3+c4'-21 a3+c4' | b2-1 f#2-3 d#2 | e2/4-5 r/8 g3+b3+d4/4. | a2/4 r/8 g3+b3+c#4/4. | d2/4 r/8 f#3+a3+c#4/4. | b2/4 r/8 f#3+a3/4.-21 | c3/4 r/8 g3+b3/4. | b2/4 f#3+a3' f#3+a3' | e2/4 r/8 d3+g3+b3/4.-521 | a2/4-5 r/8 c#3+g3+b3/4.-521 | g2/4-5 f#3+b3'-21 f#3+b3' | g2/4 r/8 f#3+b3/4. | d3/4-5 c#4'-1 c#4' | b2/4-5 r/8 f#3+a3/4. | c3/4 g3+b3' g3+b3'-21 | a2/4 r/8 g3+c4/4. | b2/4 a3'-1 a3' | b2-1 a2 f#2-5 | g2/4-5 f#3+b3' f#3+b3' | e2/4-5 r/8 g3+d4/4.-31 | d3/4 c#4' c#4' | b2/4 r/8 f#3+a3/4. | c3/4 r/8 g3+b3/4. | b2/4 r/8 f#3+a3/4. | e2/4 r/8 d3+g3/4.-21 | a2/4-5 c#3+g3/2-31
 @@
 
 Para solar, fique no _vamp_ Em7–A7 pelo tempo que quiser: mi dórico do começo ao fim. Volte ao tema pela letra B.

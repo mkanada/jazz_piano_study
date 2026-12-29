@@ -21,7 +21,7 @@ A segunda é a que mais falta na vida de quem estuda. Reserve dez minutos por di
 
 == O mesmo trecho em seis épocas
 
-Os exemplos abaixo usam sempre a mesma harmonia, C–A7–D7–G7, para que só o estilo mude. São caricaturas, escritas para mostrar o traço principal de cada época.
+Os cinco primeiros exemplos usam a mesma harmonia, C–A7–D7–G7, para que só o estilo mude (no quinto, o D7 vira Dm7, como o gosto da época pedia). O sexto fica num acorde só, porque é isso que define o estilo modal. São caricaturas, escritas para mostrar o traço principal de cada época.
 
 === Ragtime (c. 1895–1915)
 

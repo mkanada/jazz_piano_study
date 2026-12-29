@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
 <score-partwise version="4.0">
-<work><work-title>Ex. 28.4</work-title></work>
+<work><work-title>Ex. 28.6</work-title></work>
 <movement-title>Tag: repita os quatro últimos compassos trocando I por iii–VI. É o final mais usado do jazz.</movement-title>
-<identification><source>Piano Jazz do Zero, Ex. 28.4</source><miscellaneous><miscellaneous-field name="id">c28d</miscellaneous-field><miscellaneous-field name="aviso-1">No áudio as colcheias soam com swing; aqui estão escritas iguais.</miscellaneous-field></miscellaneous></identification>
+<identification><source>Piano Jazz do Zero, Ex. 28.6</source><miscellaneous><miscellaneous-field name="id">c28d</miscellaneous-field><miscellaneous-field name="aviso-1">No áudio as colcheias soam com swing; aqui estão escritas iguais.</miscellaneous-field></miscellaneous></identification>
 <part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list>
 <part id="P1">
 <measure number="1">

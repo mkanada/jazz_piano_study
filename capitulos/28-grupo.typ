@@ -23,11 +23,23 @@ t: bb3+d4+f4/4 r/8 bb3+d4+f4 r/2 | a3+c4+f4/4 r/8 a3+c4+f4 r/2 | bb3+d4+g4/4 r/8
 b: c3/4 c2 r/8 c3 c2/4 | c3/4 c2 r/8 c3 c2/4 | c3/4 c2 r/8 c3 c2/4 | c3/4 c2 r c3
 @@
 
-*3. Os últimos oito compassos do tema.* O jeito mais comum numa jam: o grupo inteiro sabe onde está.
+*3. Os últimos oito compassos do tema.* O jeito mais comum numa jam: o grupo inteiro sabe onde está. Experimente com "Uma Página": toque os compassos 5 a 8 do {{c13b}} e entre no tema.
 
 *4. Vamp.* Dois acordes em círculo até alguém entrar. Bom para bossa e modal.
 
+@@p c28f bpl=4 key=F tempo="Bossa, 120, colcheias iguais" h="Gm7 | C7 | Gm7 | C7" rpt=1-4 dyn=1:p
+c: Introdução em vamp: ii–V em círculo. Repita até o solista entrar.
+t: bb3+d4+f4+a4/4. bb3+d4+f4+a4/8~ bb3+d4+f4+a4/2 | r/8 bb3+d4+e4+a4/4. bb3+d4+e4+a4/2 | bb3+d4+f4+a4/4. bb3+d4+f4+a4/8~ bb3+d4+f4+a4/2 | r/8 bb3+d4+e4+a4/4. bb3+d4+e4+a4/4 r
+b: g2/4. d3/8 d3/4. g2/8 | c3/4. g2/8 g2/4. c3/8 | g2/4. d3/8 d3/4. g2/8 | c3/4. g2/8 g2/4. c3/8
+@@
+
 *5. Rubato solo.* Balada: quatro compassos livres e então o tempo.
+
+@@p c28g bpl=4 key=F tempo="Rubato" h="Fmaj7 | Dm7 | Gm7 | C7sus4 C7(b9)" dyn="1:p;2-3:<;4:mp" ped=1
+c: Introdução em _rubato_. Espere no último acorde; o tempo começa no compasso seguinte.
+t: a4/4. c5/8 e5/2 | f5/4. e5/8 c5/2 | d5/4. bb4/8 a4/4 f4 | f4+bb4+d5/2 e4+bb4+db5
+b: f2/8 c3 a3 c4~ c4/2 | d2/8 a2 f3 c4~ c4/2 | g2/8 d3 bb3 d4~ d4/2 | c3+g3/2 c3+g3
+@@
 
 == Finais
 
@@ -49,7 +61,19 @@ t: d4+a4+c5/1 | db4+f4+bb4 | r/8 a4 b4 e5 g5 a5 b5/4 | e4+a4+b4/1
 b: f2+c3/1 | gb2+db3 | f2+c3 | f2+c3
 @@
 
-*Final de Ellington* (a frase de "Take the A Train") e *final cromático* (V de V, subV, I) completam o repertório de bolso. Combine com o grupo *antes* ou siga quem levanta a mão.
+@@p c28h bpl=4 key=F tempo="Swing" h="Gm7 | C7 | F6 | %"
+c: Final à Ellington: a escada que sobe da fundamental até a oitava, em uníssono das duas mãos.
+t: bb4/2 g4/4 d4 | e4/4. g4/8~ g4/2 | f4/4 a4/8 bb4 b4/4 c5 | d5/4 e5 f5/4^ r
+b: g2+f3/1 | c3+bb3 | f2/4 a2/8 bb2 b2/4 c3 | d3/4 e3 f3/4^ r
+@@
+
+@@p c28i bpl=4 key=F tempo="Swing" h="G13 | Gb13 | F6 | %"
+c: Final cromático: V de V, subV e I. A mesma forma de mão desce por semitom e pousa.
+t: a4+b4+e5/4. a4+b4+e5/8 r/2 | ab4+bb4+eb5/4. ab4+bb4+eb5/8 r/2 | g4+a4+d5/1~ | g4+a4+d5
+b: g2+f3/4. g2+f3/8 r/2 | gb2+e3/4. gb2+e3/8 r/2 | f2+c3/1~ | f2+c3
+@@
+
+São os cinco finais do repertório de bolso: Basie, _tag_, balada, Ellington e cromático. Combine com o grupo *antes* ou siga quem levanta a mão.
 
 == A jam session
 

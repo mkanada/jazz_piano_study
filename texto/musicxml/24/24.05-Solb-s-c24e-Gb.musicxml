@@ -18,8 +18,8 @@
 <note><chord/><pitch><step>D</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><accidental>natural</accidental><staff>1</staff></note>
 <note><chord/><pitch><step>A</step><alter>-1</alter><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
 <backup><duration>48</duration></backup>
-<note><pitch><step>E</step><alter>-1</alter><octave>4</octave></pitch><duration>24</duration><voice>5</voice><type>half</type><staff>2</staff></note>
-<note><pitch><step>F</step><octave>4</octave></pitch><duration>24</duration><voice>5</voice><type>half</type><staff>2</staff></note>
+<note><pitch><step>E</step><alter>-1</alter><octave>3</octave></pitch><duration>24</duration><voice>5</voice><type>half</type><staff>2</staff></note>
+<note><pitch><step>F</step><octave>3</octave></pitch><duration>24</duration><voice>5</voice><type>half</type><staff>2</staff></note>
 </measure>
 <measure number="2">
 <harmony><root><root-step>G</root-step><root-alter>-1</root-alter></root><kind text="6">major-sixth</kind><staff>1</staff></harmony>
@@ -31,8 +31,8 @@
 <note><chord/><pitch><step>F</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
 <note><chord/><pitch><step>C</step><alter>-1</alter><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
 <backup><duration>48</duration></backup>
-<note><pitch><step>G</step><alter>-1</alter><octave>4</octave></pitch><duration>24</duration><voice>5</voice><type>half</type><staff>2</staff></note>
-<note><pitch><step>A</step><alter>-1</alter><octave>4</octave></pitch><duration>24</duration><voice>5</voice><type>half</type><staff>2</staff></note>
+<note><pitch><step>G</step><alter>-1</alter><octave>3</octave></pitch><duration>24</duration><voice>5</voice><type>half</type><staff>2</staff></note>
+<note><pitch><step>A</step><alter>-1</alter><octave>3</octave></pitch><duration>24</duration><voice>5</voice><type>half</type><staff>2</staff></note>
 </measure>
 <measure number="3">
 <harmony><root><root-step>G</root-step><root-alter>-1</root-alter></root><kind text="6">major-sixth</kind><staff>1</staff></harmony>
@@ -40,7 +40,7 @@
 <note><chord/><pitch><step>G</step><alter>-1</alter><octave>4</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><staff>1</staff></note>
 <note><chord/><pitch><step>D</step><alter>-1</alter><octave>5</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><staff>1</staff></note>
 <backup><duration>48</duration></backup>
-<note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>48</duration><voice>5</voice><type>whole</type><staff>2</staff></note>
+<note><pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch><duration>48</duration><voice>5</voice><type>whole</type><staff>2</staff></note>
 </measure>
 <measure number="4">
 <note><pitch><step>E</step><alter>-1</alter><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
@@ -48,7 +48,7 @@
 <note><chord/><pitch><step>D</step><alter>-1</alter><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
 <note><rest/><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
 <backup><duration>48</duration></backup>
-<note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>24</duration><voice>5</voice><type>half</type><staff>2</staff></note>
+<note><pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch><duration>24</duration><voice>5</voice><type>half</type><staff>2</staff></note>
 <note><rest/><duration>24</duration><voice>5</voice><type>half</type><staff>2</staff></note>
 <barline location="right"><bar-style>light-heavy</bar-style></barline>
 </measure>

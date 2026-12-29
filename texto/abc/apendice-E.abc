@@ -7,7 +7,7 @@
 % !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
 % Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
 
-X:942
+X:946
 T:Ex. E.1
 N:Cante o grau, depois toque. Faça em três tons por semana.
 N:id ea
@@ -20,7 +20,7 @@ w: 1 2 | 1 3 | 1 4 | 1 5
 C4 A4 | C4 B4 | c4 G4 | E4 C4 |]
 w: 1 6 | 1 7 | 1 5 | 3 1
 
-X:943
+X:947
 T:Ex. E.2
 N:Intervalos ascendentes a partir de dó: 2ªm, 2ªM, 3ªm, 3ªM, 4ªJ, trítono, 5ªJ, 6ªm, 6ªM, 7ªm, 7ªM, 8ªJ.
 N:id eb
@@ -32,7 +32,7 @@ C4 _D4 | C4 D4 | C4 _E4 | C4 E4 |
 C4 F4 | C4 ^F4 | C4 G4 | C4 _A4 |
 C4 A4 | C4 _B4 | C4 B4 | C4 c4 |]
 
-X:944
+X:948
 T:Ex. E.3
 N:Os cinco acordes de sétima a partir de dó. De um para o seguinte, muda no máximo uma coisa de cada vez.
 N:id ec
@@ -46,7 +46,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [C,E,G,B,]8 | [C,E,G,_B,]8 | [C,_E,G,_B,]8 | [C,_E,_G,_B,]8 | [C,_E,_G,A,]8 |]
 
-X:945
+X:949
 T:Ex. E.4
 N:Cante a melodia (só 3ªs, 7ªs e uma 6ª) com o baixo no piano.
 N:id ed
@@ -66,7 +66,7 @@ w: b7 | 3 | 6 | 6
 V:2
 D,8 | G,,8 | C,8 | C,8 |]
 
-X:946
+X:950
 T:Ex. E.5
 N:Ditado 1. Só notas da escala de dó.
 N:id ee
@@ -76,7 +76,7 @@ Q:1/4=100
 K:C
 E2 G2 A2 G2 | F2 D2 E4 | G2 c2 B2 A2 | G8 |]
 
-X:947
+X:951
 T:Ex. E.6
 N:Ditado 2. Contratempos, em fá.
 N:id ef
@@ -87,7 +87,7 @@ Q:"Swing" 1/4=116
 K:F
 A2 z c z A F2 | z G A2 z4 | B2 z d z B G2 | z E F2 z4 |]
 
-X:948
+X:952
 T:Ex. E.7
 N:Ditado 3. Escala blues.
 N:id eg
@@ -98,7 +98,7 @@ Q:"Swing" 1/4=116
 K:C
 "C7"c_BG_G F_E C2 | z _E F_G =G2 _B2 | "F7"Ac_ec A2 F2 | "C7"G_E C2 z4 |]
 
-X:949
+X:953
 T:Ex. E.8
 N:Ditado 4. ii–V–I com um cerco.
 N:id eh
@@ -109,7 +109,7 @@ Q:"Swing" 1/4=116
 K:Bb
 "Cm7"EGBd cBAG | "F7"Acec BGE^C | "Bbmaj7"D3 F A4 | z8 |]
 
-X:950
+X:954
 T:Ex. E.9
 N:Ditado 5. Arpejos de tríade, em sol.
 N:id ei
@@ -119,7 +119,7 @@ Q:1/4=100
 K:G
 G2 B2 d2 B2 | c2 A2 F4 | G2 d2 B2 G2 | A4 G4 |]
 
-X:951
+X:955
 T:Ex. E.10
 N:Ditado 6. Três tempos, com colcheias.
 N:id ej
@@ -130,7 +130,7 @@ Q:"Swing" 1/4=92
 K:F
 F2 A2 c2 | dc B2 A2 | GA B2 E2 | F6 |]
 
-X:952
+X:956
 T:Ex. E.11
 N:Ditado 7. Menor harmônica: ache a sensível.
 N:id ek
@@ -141,7 +141,7 @@ Q:"Swing" 1/4=92
 K:Cm
 G2 E2 D2 C2 | F2 A2 G4 | c2 =B2 A2 G2 | FD =B,2 C4 |]
 
-X:953
+X:957
 T:Ex. E.12
 N:Ditado 8. Só o baixo e a cifra. Escreva a fundamental e diga se o acorde é maj7, m7 ou 7.
 N:id el
@@ -151,7 +151,7 @@ Q:1/4=100
 K:C
 "Cmaj7"[C,E,G,B,]8 | "Fmaj7"[F,A,CE]8 | "Dm7"[D,F,A,C]8 | "G7"[G,B,DF]8 |]
 
-X:954
+X:958
 T:Ex. E.13
 N:Ditado 9. Um riff que se repete e muda no fim.
 N:id em
@@ -162,7 +162,7 @@ Q:"Swing" 1/4=116
 K:F
 "F7"z C FG _A=A F2 | z C FG _A=A F2 | "Bb7"z D FG _AG F2 | "F7"cAFD F2 z2 |]
 
-X:955
+X:959
 T:Ex. E.14
 N:Ditado 10. ii–V–I que começa fora do tempo.
 N:id en
@@ -173,7 +173,7 @@ Q:"Swing" 1/4=116
 K:Eb
 "Fm7"z c AF GAce | "Bb7"dcBA GFDF | "Ebmaj7"G3 B d4 | z8 |]
 
-X:956
+X:960
 T:Ex. E.15
 N:Ditado 11. ii–V–i menor, com a ♭9 descendo para a 5ª.
 N:id eo
@@ -184,7 +184,7 @@ Q:"Swing" 1/4=116
 K:Cm
 "Dm7b5"DFAc =B2 A2 | "G7(b9)"AGFD =B,2 D2 | "Cm6"EDEG =A4 | z8 |]
 
-X:957
+X:961
 T:Ex. E.16
 N:Ditado 12. Antecipações em colcheias iguais.
 N:id ep

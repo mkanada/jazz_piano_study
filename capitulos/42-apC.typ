@@ -40,7 +40,7 @@ Os dobrados sustenidos e bemóis aparecem com o nome simples. O caso mais comum 
 
 == Voicings avançados
 
-@@g linha cdk "ii–V–I em drop 2 (posição da 5ª na melodia)." "Dm7 | G7 | Cmaj7 | %" "f4+a4+d5/2 a4+c5+f5 | a4+b4+f5 f4+a4+d5 | g4+b4+e5 e4+g4+d5 | d4+e4+b4/1" "c4/2 d4 | d4 b3 | d4 b3 | g3/1" "" 1 0 "58,84" "50,70"
+@@g linha cdk "ii–V–I em drop 2, começando com a fundamental do ii na melodia." "Dm7 | G7 | Cmaj7 | %" "f4+a4+d5/2 a4+c5+f5 | a4+b4+f5 f4+a4+d5 | g4+b4+e5 e4+g4+d5 | d4+e4+b4/1" "c4/2 d4 | d4 b3 | d4 b3 | g3/1" "" 1 0 "58,84" "50,70"
 
 @@g linha cdl "Pares de tríades superiores: II e ♭VI sobre o dominante, resolvendo uma quarta acima. A esquerda toca a 3ª e a ♭7; no acorde final, a 7ª e a 3ª." "C13(#11) | C7(#9,b13) | Fmaj7 | %" "d4+f#4+a4/1 | eb4+ab4+c5 | d4+g4+c5 | d4+g4+c5/2 r" "e3+bb3/1 | e3+bb3 | e3+a3 | e3+a3/2 r" "" 0 0 "58,82" "45,66"
 
@@ -54,4 +54,4 @@ Os dobrados sustenidos e bemóis aparecem com o nome simples. O caso mais comum 
 
 O mesmo chorus, com rootless na esquerda, para improvisar por cima. É a série mais útil do livro: um tom por dia, dez minutos.
 
-@@g linhas cdo "Blues de jazz com rootless." "C7 | F7 | C7 | Gm7 C7 | F7 | F#dim7 | C7 | Em7b5 A7alt | Dm7 | G7 | C7 A7alt | Dm7 G7" "" "bb3+d4+e4+a4/1 | a3+d4+eb4+g4 | bb3+d4+e4+a4 | bb3+d4+f4+a4/2 bb3+d4+e4+a4 | a3+d4+eb4+g4/1 | a3+c4+eb4+gb4 | bb3+d4+e4+a4 | bb3+d4+e4+g4/2 g3+bb3+c#4+f4 | f3+a3+c4+e4/1 | f3+a3+b3+e4 | e3+a3+bb3+d4/2 g3+bb3+c#4+f4 | f3+a3+c4+e4 f3+a3+b3+e4" 6 0 0 "" "48,68"
+@@g linhas cdo "Blues de jazz com rootless. O m7♭5 do compasso 8 guarda a fundamental, como no capítulo 14." "C7 | F7 | C7 | Gm7 C7 | F7 | F#dim7 | C7 | Em7b5 A7alt | Dm7 | G7 | C7 A7alt | Dm7 G7" "" "bb3+d4+e4+a4/1 | a3+d4+eb4+g4 | bb3+d4+e4+a4 | bb3+d4+f4+a4/2 bb3+d4+e4+a4 | a3+d4+eb4+g4/1 | a3+c4+eb4+gb4 | bb3+d4+e4+a4 | bb3+d4+e4+g4/2 g3+bb3+c#4+f4 | f3+a3+c4+e4/1 | f3+a3+b3+e4 | e3+a3+bb3+d4/2 g3+bb3+c#4+f4 | f3+a3+c4+e4 f3+a3+b3+e4" 6 0 0 "" "48,68"

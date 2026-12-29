@@ -2,7 +2,7 @@
 <!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
 <score-partwise version="4.0">
 <work><work-title>Ex. 6.7</work-title></work>
-<movement-title>&quot;Dois e Quatro&quot;, estudo original. Toda a melodia sai das células do Ex. 6.5.</movement-title>
+<movement-title>&quot;Dois e Quatro&quot;, estudo original. A melodia parte das células do Ex. 6.5 e as emenda em linhas mais longas.</movement-title>
 <identification><source>Piano Jazz do Zero, Ex. 6.7</source><miscellaneous><miscellaneous-field name="id">c6g</miscellaneous-field><miscellaneous-field name="aviso-1">No áudio as colcheias soam com swing; aqui estão escritas iguais.</miscellaneous-field></miscellaneous></identification>
 <part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list>
 <part id="P1">

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
 <score-partwise version="4.0">
-<work><work-title>Ex. 28.5</work-title></work>
+<work><work-title>Ex. 28.7</work-title></work>
 <movement-title>Final de balada: desvio para ♭II e acorde lídio arpejado.</movement-title>
-<identification><source>Piano Jazz do Zero, Ex. 28.5</source><miscellaneous><miscellaneous-field name="id">c28e</miscellaneous-field></miscellaneous></identification>
+<identification><source>Piano Jazz do Zero, Ex. 28.7</source><miscellaneous><miscellaneous-field name="id">c28e</miscellaneous-field></miscellaneous></identification>
 <part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list>
 <part id="P1">
 <measure number="1">

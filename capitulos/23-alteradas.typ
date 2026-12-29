@@ -90,7 +90,7 @@ Vários acordes abaixo abrem uma *décima* na esquerda, com uma nota no meio. A 
 @@p c23g bpl=4 key=Cm h="Dm7b5 | G7alt | Cm6 | % | Fm7 | Bb7(b9) | Eb6 | %"
 c: Resoluções completas, menor e maior.
 t: f4+ab4+c5+e5/1 | f4+bb4+eb5 | d4+g4+c5 | d4+g4+c5 | g4+c5+eb5 | f4+cb5+d5 | g4+c5+f5 | g4+c5+f5
-b: d3+c4/1 | g2+f3+b3w | c3+eb3+a3 | c3+eb3+a3 | f3+eb4+ab4w | bb2+ab3+d4w | eb3+bb3 | eb3+bb3
+b: d3+c4/1 | g2+f3+b3w | c3+eb3+a3 | c3+eb3+a3 | f3+ab3+eb4 | bb2+ab3+d4w | eb3+bb3 | eb3+bb3
 @@
 
 @@p c23h bpl=4 key=Cm tempo="Balada, 60" h="Cm6 | Ab13(#11) | Dm7b5 | G7(#9,b13) | Cm6 | F13(#11) | Dm7b5 G7alt | Cm6" dyn="1:p;3-5:<;5:mf;7-8:>" ped=1

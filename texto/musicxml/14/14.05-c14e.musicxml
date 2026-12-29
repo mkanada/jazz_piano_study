@@ -2,7 +2,7 @@
 <!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
 <score-partwise version="4.0">
 <work><work-title>Ex. 14.5</work-title></work>
-<movement-title>ii–V–i menor sem fundamental. No V, ♭9 e ♭13; no i, 6ª e 9ª.</movement-title>
+<movement-title>ii–V–i menor. No ii, a fundamental ocupa o lugar da 9ª; no V, ♭9 e ♭13; no i, 6ª e 9ª.</movement-title>
 <identification><source>Piano Jazz do Zero, Ex. 14.5</source><miscellaneous><miscellaneous-field name="id">c14e</miscellaneous-field></miscellaneous></identification>
 <part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list>
 <part id="P1">

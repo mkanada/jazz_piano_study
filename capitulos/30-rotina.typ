@@ -18,6 +18,8 @@ Três blocos, sempre: *corpo*, *vocabulário*, *música*. Se só houver tempo pa
 
 As Práticas têm de 10 a 20 minutos. As de 20 (capítulos 12, 18 e 27) já incluem uma peça: tire a diferença do bloco "tema novo". Com sessões de 30 minutos, faça metade da Prática num dia e metade no outro.
 
+*Fora desta conta*, em outra hora do dia: o treino de ouvido (Apêndice E, 5 min) e a escuta (capítulo 8, 10 min). Se o dia só tiver uma sessão, ponha o treino de ouvido no lugar da leitura, dia sim, dia não. A leitura do Apêndice D começa na terceira semana, junto com o capítulo 2; antes disso, dê esses minutos ao aquecimento.
+
 == Uma Prática por dia
 
 O calendário dos capítulos se sobrepõe de propósito: um assunto amadurece enquanto o outro começa. Mas não é para fazer tudo no mesmo dia. *Reveze*, na ordem abaixo:
@@ -33,7 +35,7 @@ O calendário dos capítulos se sobrepõe de propósito: um assunto amadurece en
   [9], [caps. 15 e 16], [cap. 14],
   [10–11], [caps. 17 e 19; no mês 11, também o 18], [cap. 16],
   [12], [caps. 18, 19 e 20], [cap. 17],
-  [13–14], [caps. 18, 20 e 21], [cap. 19],
+  [13–14], [caps. 18, 20 e 21; no mês 14, o 22 no lugar do 18], [cap. 19],
   [15], [caps. 22 e 23], [cap. 20],
   [16–17], [caps. 23 e 24; no mês 17, o 25 no lugar do 23], [cap. 22],
   [18–19], [caps. 25 e 26], [cap. 24],

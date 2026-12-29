@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
 <score-partwise version="4.0">
-<work><work-title>Ex. D.48</work-title></work>
-<movement-title>Semana 48. Contratempos.</movement-title>
-<identification><source>Piano Jazz do Zero, Ex. D.48</source><miscellaneous><miscellaneous-field name="id">l6</miscellaneous-field><miscellaneous-field name="aviso-1">No áudio as colcheias soam com swing; aqui estão escritas iguais.</miscellaneous-field></miscellaneous></identification>
+<work><work-title>Ex. D.32</work-title></work>
+<movement-title>Semana 32. Contratempos.</movement-title>
+<identification><source>Piano Jazz do Zero, Ex. D.32</source><miscellaneous><miscellaneous-field name="id">l6</miscellaneous-field><miscellaneous-field name="aviso-1">No áudio as colcheias soam com swing; aqui estão escritas iguais.</miscellaneous-field></miscellaneous></identification>
 <part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list>
 <part id="P1">
 <measure number="1">

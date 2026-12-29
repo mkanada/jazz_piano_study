@@ -7,7 +7,7 @@
 % !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
 % Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
 
-X:483
+X:487
 T:Ex. 29.1
 N:"When the Saints Go Marching In" (tradicional), arranjo em dois choruses.
 N:id c29a
@@ -50,7 +50,7 @@ V:1
 V:2
 C,2 A,,2 D,2 ^F,,2 | G,,2 B,,2 C,2 E,,2 | F,,2 !1!C,2 !4!F,,2 z2 | !^![F,,C,]2 z2 z4 |]
 
-X:484
+X:488
 T:Ex. 29.2
 N:"Blues do Fim da Tarde", original.
 N:id c29b
@@ -85,7 +85,7 @@ V:1
 V:2
 D,2 !2!F,2 !1!A,2 !2!_A,2 | !1!G,2 F,2 !3!D,2 B,,2 | C,2 E,2 F,2 !2!^F,2 | !^!G,2 z2 [C,,G,,]4 |]
 
-X:485
+X:489
 T:Ex. 29.3
 N:"Amazing Grace" (tradicional), arranjo gospel.
 N:id c29c
@@ -111,7 +111,7 @@ V:1
 V:2
 !5!F,,2 A,,2 !1!D,2 | !4!G,,2 !1!D,2 C,2 | !5!F,,2 C,2 B,,2 | !5!!1![F,,C,]6 |]
 
-X:486
+X:490
 T:Ex. 29.4
 N:"The Entertainer" (Scott Joplin, 1902), primeira parte, simplificada.
 N:id c29d
@@ -137,7 +137,7 @@ V:1
 V:2
 C,2 [E,G,]2 _B,,2 [E,G,]2 | A,,2 [F,A,]2 !5!_A,,2 !2!!1![F,_A,]2 | !5!G,,2 [E,G,]2 G,,2 [F,G,]2 | !1!C,2 !2!G,,2 !5!C,,2 z2 :|
 
-X:487
+X:491
 T:Ex. 29.5
 N:"Greensleeves" (tradicional inglesa), jazz waltz em mi menor.
 N:id c29e
@@ -160,9 +160,9 @@ V:1
 V:2
 !5!E,,2 z [G,B,D]3 | A,,2 z [G,B,^C]3 | D,,2 z [F,A,^C]3 | B,,2 z !2!!1![F,A,]3 |
 V:1
-"Cmaj7"!4!G3 F !1!E2 | "B7(b9)"!3!^D3 ^C !3!^D2 | "Em7"!1!E6 | "A7"E4 z2 |
+"Cmaj7"!4!G3 F !1!E2 | "B7"!3!^D3 ^C !3!^D2 | "Em7"!1!E6 | "A7"E4 z2 |
 V:2
-C,2 z [G,B,]3 | B,,2 .[A,C]2 .[A,C]2 | E,,2 z !5!!2!!1![D,G,B,]3 | !5!A,,2 z !5!!2!!1![^C,G,B,]3 |
+C,2 z [G,B,]3 | B,,2 .[F,A,]2 .[F,A,]2 | E,,2 z !5!!2!!1![D,G,B,]3 | !5!A,,2 z !5!!2!!1![^C,G,B,]3 |
 V:1
 [P:B]"Gmaj7"!mf!!1!!2!!5![GBd]6 | !5!d3 ^c B2 | "Dmaj7"!2!!4![FA]4 !2!F2 | "Bm7"D3 E F2 |
 V:2
@@ -176,11 +176,11 @@ V:1
 V:2
 !5!G,,2 .[F,B,]2 .[F,B,]2 | !5!E,,2 z !3!!1![G,D]3 | D,2 .^C2 .^C2 | B,,2 z [F,A,]3 |
 V:1
-"Cmaj7"!>(!!4!G3 F E2 | "B7(b9)"^D3 ^C ^D2 | "Em7"E6 | "A7"!>)!!1!!4![B,E]4 z2 |]
+"Cmaj7"!>(!!4!G3 F E2 | "B7"^D3 ^C ^D2 | "Em7"E6 | "A7"!>)!!1!!4![B,E]4 z2 |]
 V:2
-C,2 z [G,B,]3 | B,,2 z [A,C]3 | E,,2 z !2!!1![D,G,]3 | !5!A,,2 !3!!1![^C,G,]4 |]
+C,2 z [G,B,]3 | B,,2 z [F,A,]3 | E,,2 z !2!!1![D,G,]3 | !5!A,,2 !3!!1![^C,G,]4 |]
 
-X:488
+X:492
 T:Ex. 29.6
 N:"Última Rodada", original para piano solo.
 N:id c29f

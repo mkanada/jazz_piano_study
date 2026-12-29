@@ -78,8 +78,8 @@ b: eb2+bb2/1 | a2+g3/2 d2+c3 | g2+f3 c3+bb3 | f2+eb3 e2+d3 | eb2+bb2 bb2+ab3/4 a
 
 @@p c27f bpl=4 key=Eb tempo="Balada, 60" ped=1 dyn="1:p;2-3@2:<;3@2:mp;5:mf;6-8:>;8:p" h="Ebmaj7 | Am7b5 D7alt@3 | Gm7 C7alt@3 | Fm7 E7@3 | Ebmaj7 Bbm7@3 A7alt@4 | Abmaj7 Gb7(#11)@3 | Fm7 E7(b9) | Eb6"
 c: "Quase Meia-Noite" rearmonizada. Compare com o {{c27e}}: são os mesmos oito compassos e a mesma melodia, nota por nota. Quando estiver firme no andamento, experimente em _rubato_.
-t: bb3+d4+g4/2. f4/8 g4 | g4+c5+eb5/2 f#4+c5+eb5/4 d5/8 c5 | f4+bb4+c5/2 e4+ab4/4 f4 | ab3+c4+d4/2 g#3+d4/4 r | bb3+d4+g4/2 ab3+db4+g4/4 g3+c#4+f4/8 g4 | eb4+g4+c5/2 e4+ab4+c5/4 bb4/8 ab4 | c4+eb4+ab4/4 g4 g#3+d4+f4 d4 | g3+c4+eb4/2. r/4
-b: eb2+bb2/1 | a2+g3/2 d2+c3 | g2+d3 c3+bb3 | f2+eb3 e2+d3 | eb2+bb2 bb2+f3/4 a2+e3 | ab2+eb3/2 gb2+db3 | f2+c3 e2+b2 | eb2+bb2/2. r/4
+t: bb3+d4+g4/2. f4/8 g4 | g4+c5+eb5/2 f#4+c5+eb5/4 d5/8 c5 | f4+bb4+c5/2 e4+ab4/4 f4 | ab3+c4+d4/2 g#3+d4/4 r | bb3+d4+g4/2 ab3+db4+g4/4 c#4+f4/8 g4 | eb4+g4+c5/2 e4+ab4+c5/4 bb4/8 ab4 | c4+eb4+ab4/4 g4 g#3+d4+f4 d4 | g3+c4+eb4/2. r/4
+b: eb2+bb2/1 | a2+g3/2 d2+c3 | g2+d3 c3+bb3 | f2+eb3 e2+d3 | eb2+bb2 bb2+f3/4 a2+g3 | ab2+eb3/2 gb2+db3 | f2+c3 e2+b2 | eb2+bb2/2. r/4
 @@
 
 #erro[Rearmonizar tudo. Se cada tempo tem um acorde novo, nenhum é especial. Escolha dois ou três momentos por chorus e deixe o resto simples.]
@@ -88,9 +88,9 @@ b: eb2+bb2/1 | a2+g3/2 d2+c3 | g2+d3 c3+bb3 | f2+eb3 e2+d3 | eb2+bb2 bb2+f3/4 a2
 
 Conhecida também como "Danny Boy", é uma melodia irlandesa publicada em 1855. Keith Jarrett e Bill Evans a gravaram. O arranjo abaixo usa quase tudo deste capítulo: décimas, vozes internas, ii–V secundários, uma subdominante menor.
 
-@@p c27g pick=1.5 bpl=4 key=Eb tempo="Balada, 58, livre" h=". | Ebmaj7 Eb7 | Abmaj7 Abm6 | Ebmaj7 Cm7 | Fm7 Bb7 | Ebmaj7 Eb7 | Abmaj7 D7(b9) | Gm7 C7(b9) | Fm7@1 Bb7@2 Eb6@3 | Cm7 Bb7 | Eb6 Abmaj7 | Cm7 Gm7 | Fm7 Bb7 | Eb7 Abmaj7 | Gm7 C7(b9) | Fm7 Bb7 | Eb6" dyn="1:p;3-5:<;5:mp;6-8:>;9:mp;11:mf;13:f;14-16:>;16:p" ped=1
+@@p c27g pick=1.5 bpl=4 key=Eb tempo="Balada, 58, livre" h=". | Ebmaj7 Eb7 | Abmaj7 Abm6 | Ebmaj7 Cm7 | Fm7 Bb7 | Ebmaj7 Eb7 | Abmaj7 D7(b9) | Gm7 C7(b9) | Fm7@1 Bb7@2 Eb6@3 | Cm7 Bb7 | Eb6 Abmaj7 | Cm7 Gm7 | Fm7 Bb7 | Eb7 Abmaj7 | Gm7 C7 | Fm7 Bb7 | Eb6" dyn="1:p;3-5:<;5:mp;6-8:>;9:mp;11:mf;13:f;14-16:>;16:p" ped=1
 c: "Londonderry Air" (tradicional irlandesa), arranjo de balada.
-t: d4/8 eb4 f4 | bb3+d4+g4/4. f4/8 bb3+db4+g4 c5 bb4 g4 | c4+f4/8 eb4 c4/4 r/8 cb4+eb4 g4 ab4 | d4+g4+bb4/4. c5/8 eb4+bb4 g4 eb4 g4 | c4+eb4+f4/2 r/8 ab3+d4 eb4 f4 | bb3+d4+g4/4. f4/8 bb3+db4+g4 c5 bb4 g4 | c4+f4/8 eb4 c4 b3 a3+c4 d4 eb4 f4 | bb3+d4+g4/4. ab4/8 bb3+e4+g4 f4 eb4 f4 | bb3+eb4/2 r/8 bb4 c5 d5 | g4+bb4+eb5/4. d5/8 f4+ab4+d5 c5 bb4 g4 | g4+bb4/8 g4 c4+eb4/4 r/8 bb4 c5 d5 | g4+bb4+eb5/4. d5/8 f4+bb4+d5 c5 bb4 g4 | c4+eb4+f4/2 r/8 ab4+bb4 bb4 bb4 | bb4+db5+g5/4. f5/8 ab4+c5+f5 eb5 c5 eb5 | f4+bb4/8 g4 eb4/4 r/8 e4 eb4 f4 | eb4+ab4+g4/8 c5 bb4 g4 d4+f4 eb4 c4 d4 | g3+c4+eb4/2. r/4
+t: d4/8 eb4 f4 | bb3+d4+g4/4. f4/8 bb3+db4+g4 c5 bb4 g4 | c4+f4/8 eb4 c4/4 r/8 cb4+eb4 g4 ab4 | d4+g4+bb4/4. c5/8 eb4+bb4 g4 eb4 g4 | c4+eb4+f4/2 r/8 ab3+d4 eb4 f4 | bb3+d4+g4/4. f4/8 bb3+db4+g4 c5 bb4 g4 | c4+f4/8 eb4 c4 b3 a3+c4 d4 eb4 f4 | bb3+d4+g4/4. ab4/8 bb3+e4+g4 f4 eb4 f4 | bb3+eb4/2 r/8 bb4 c5 d5 | g4+bb4+eb5/4. d5/8 f4+ab4+d5 c5 bb4 c5 | g4+bb4/8 g4 c4+eb4/4 r/8 bb4 c5 d5 | g4+bb4+eb5/4. d5/8 f4+bb4+d5 c5 bb4 g4 | c4+eb4+f4/2 r/8 ab4+bb4 bb4 bb4 | bb4+db5+g5/4. f5/8 ab4+c5+f5 eb5 c5 eb5 | f4+bb4/8 g4 eb4/4 r/8 d4 eb4 f4 | ab3+eb4+g4/8 c5 bb4 g4 d4+f4 eb4 c4 d4 | g3+c4+eb4/2. r/4
 b: r/4. | eb2/4 bb2+g3 eb2 bb2+g3 | ab2 eb3 ab2 f3 | eb2 bb2+g3 c3 g3 | f2 c3+ab3 bb2 ab3 | eb2/4 bb2+g3 eb2 bb2+g3 | ab2 eb3 d3 c3 | g2 f3 c3 e3 | f2 bb2 eb2/2 | c3/4 g3 bb2 f3 | eb2 bb2+g3 ab2 eb3 | c3 g3 g2 f3 | f2 c3+ab3 bb2 ab3 | eb2 bb2+g3 ab2 eb3 | g2 f3 c3 bb3 | f2 c3 bb2 ab3 | eb2+bb2/2. r/4
 @@
 

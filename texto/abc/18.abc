@@ -189,7 +189,7 @@ K:C
 V:1 clef=treble name="Mão direita"
 "Dm7"!4!d!3!^c!2!=c!1!A "G7"!4!B!3!G!2!F!1!D | "Cmaj7"!2!E3 !4!G- G4 |
 V:2 clef=bass name="Mão esquerda"
-[F,CE]4 [F,B,E]4 | [E,B,D]8 |
+[F,CE]4 [F,B,E]2 z2 | [E,B,D]8 |
 V:1
 "Dm7"!4!f!3!e!2!d!1!c "G7"!4!B!3!A!2!G!1!F | "Cmaj7"!2!E!1!G!2!B!4!d !3!c2 z2 |
 V:2
@@ -270,7 +270,7 @@ K:C
 V:1 clef=treble name="Mão direita"
 "Dm7"d^c=cA "G7"BGFD | "Cmaj7"E3 G- G4 |]
 V:2 clef=bass name="Mão esquerda"
-[F,CE]4 [F,B,E]4 | [E,B,D]8 |]
+[F,CE]4 [F,B,E]2 z2 | [E,B,D]8 |]
 
 X:330
 T:Ex. 18.8, Fá
@@ -285,7 +285,7 @@ K:F
 V:1 clef=treble name="Mão direita"
 "Gm7"g^f=fd "C7"ecBG | "Fmaj7"A3 c- c4 |]
 V:2 clef=bass name="Mão esquerda"
-[B,,F,A,]4 [B,,E,A,]4 | [A,,E,G,]8 |]
+[B,,F,A,]4 [B,,E,A,]2 z2 | [A,,E,G,]8 |]
 
 X:331
 T:Ex. 18.8, Si♭
@@ -300,7 +300,7 @@ K:Bb
 V:1 clef=treble name="Mão direita"
 "Cm7"c=B_BG "F7"AFEC | "Bbmaj7"D3 F- F4 |]
 V:2 clef=bass name="Mão esquerda"
-[E,B,D]4 [E,A,D]4 | [D,A,C]8 |]
+[E,B,D]4 [E,A,D]2 z2 | [D,A,C]8 |]
 
 X:332
 T:Ex. 18.8, Mi♭
@@ -315,7 +315,7 @@ K:Eb
 V:1 clef=treble name="Mão direita"
 "Fm7"f=e_ec "Bb7"dBAF | "Ebmaj7"G3 B- B4 |]
 V:2 clef=bass name="Mão esquerda"
-[A,EG]4 [A,DG]4 | [G,DF]8 |]
+[A,EG]4 [A,DG]2 z2 | [G,DF]8 |]
 
 X:333
 T:Ex. 18.8, Lá♭
@@ -330,7 +330,7 @@ K:Ab
 V:1 clef=treble name="Mão direita"
 "Bbm7"B=A_AF "Eb7"GEDB, | "Abmaj7"C3 E- E4 |]
 V:2 clef=bass name="Mão esquerda"
-[D,A,C]4 [D,G,C]4 | [C,G,B,]8 |]
+[D,A,C]4 [D,G,C]2 z2 | [C,G,B,]8 |]
 
 X:334
 T:Ex. 18.8, Ré♭
@@ -345,7 +345,7 @@ K:Db
 V:1 clef=treble name="Mão direita"
 "Ebm7"e=d_dB "Ab7"cAGE | "Dbmaj7"F3 A- A4 |]
 V:2 clef=bass name="Mão esquerda"
-[G,DF]4 [G,CF]4 | [F,CE]8 |]
+[G,DF]4 [G,CF]2 z2 | [F,CE]8 |]
 
 X:335
 T:Ex. 18.8, Sol♭
@@ -360,7 +360,7 @@ K:Gb
 V:1 clef=treble name="Mão direita"
 "Abm7"a=g_ge "Db7"fdcA | "Gbmaj7"B3 d- d4 |]
 V:2 clef=bass name="Mão esquerda"
-[C,G,B,]4 [C,F,B,]4 | [B,,F,A,]8 |]
+[C,G,B,]4 [C,F,B,]2 z2 | [B,,F,A,]8 |]
 
 X:336
 T:Ex. 18.8, Si
@@ -375,7 +375,7 @@ K:B
 V:1 clef=treble name="Mão direita"
 "C#m7"c^B=BG "F#7"AFEC | "Bmaj7"D3 F- F4 |]
 V:2 clef=bass name="Mão esquerda"
-[E,B,D]4 [E,A,D]4 | [D,A,C]8 |]
+[E,B,D]4 [E,A,D]2 z2 | [D,A,C]8 |]
 
 X:337
 T:Ex. 18.8, Mi
@@ -390,7 +390,7 @@ K:E
 V:1 clef=treble name="Mão direita"
 "F#m7"f^e=ec "B7"dBAF | "Emaj7"G3 B- B4 |]
 V:2 clef=bass name="Mão esquerda"
-[A,EG]4 [A,DG]4 | [G,DF]8 |]
+[A,EG]4 [A,DG]2 z2 | [G,DF]8 |]
 
 X:338
 T:Ex. 18.8, Lá
@@ -405,7 +405,7 @@ K:A
 V:1 clef=treble name="Mão direita"
 "Bm7"B^A=AF "E7"GEDB, | "Amaj7"C3 E- E4 |]
 V:2 clef=bass name="Mão esquerda"
-[D,A,C]4 [D,G,C]4 | [C,G,B,]8 |]
+[D,A,C]4 [D,G,C]2 z2 | [C,G,B,]8 |]
 
 X:339
 T:Ex. 18.8, Ré
@@ -420,7 +420,7 @@ K:D
 V:1 clef=treble name="Mão direita"
 "Em7"e^d=dB "A7"cAGE | "Dmaj7"F3 A- A4 |]
 V:2 clef=bass name="Mão esquerda"
-[G,DF]4 [G,CF]4 | [F,CE]8 |]
+[G,DF]4 [G,CF]2 z2 | [F,CE]8 |]
 
 X:340
 T:Ex. 18.8, Sol
@@ -435,7 +435,7 @@ K:G
 V:1 clef=treble name="Mão direita"
 "Am7"a^g=ge "D7"fdcA | "Gmaj7"B3 d- d4 |]
 V:2 clef=bass name="Mão esquerda"
-[C,G,B,]4 [C,F,B,]4 | [B,,F,A,]8 |]
+[C,G,B,]4 [C,F,B,]2 z2 | [B,,F,A,]8 |]
 
 X:341
 T:Ex. 18.9

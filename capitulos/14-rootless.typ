@@ -64,8 +64,10 @@ Use a forma que deixar a mão na região central. Toque *a fundamental com a dir
 
 == No menor
 
+O meio-diminuto é a *exceção* ao nome "sem fundamental". A 9ª da escala, aqui, soa áspera, e por isso o voicing usual guarda a *fundamental* no lugar dela: ♭3 ♭5 ♭7 1. Com baixista, a nota fica dobrada, mas no meio do teclado não atrapalha. Se quiser evitá-la de fato, troque o 1 pela *11ª*: ♭3 ♭5 ♭7 11. Em Dm7♭5, fá lá♭ dó *sol* no lugar de fá lá♭ dó *ré*.
+
 @@p c14e bpl=4 key=Cm h="Dm7b5 | G7alt | Cm6 | %"
-c: ii–V–i menor sem fundamental. No V, ♭9 e ♭13; no i, 6ª e 9ª.
+c: ii–V–i menor. No ii, a fundamental ocupa o lugar da 9ª; no V, ♭9 e ♭13; no i, 6ª e 9ª.
 b: f3+ab3+c4+d4/1 | f3+ab3+b3+eb4 | eb3+g3+a3+d4 | eb3+g3+a3+d4
 lb: b3–b5–b7–1 b7–b9–3–b13 b3–5–6–9 .
 @@
@@ -87,7 +89,7 @@ lb: b3–b7–9 b7–3–13 3–7–9 .
 == Blues com rootless
 
 @@p c14h bpl=4 key=F tempo="Swing" h="F7 | Bb7 | F7 | Cm7 F7 | Bb7 | Bdim7 | F7 | Am7b5 D7alt | Gm7 | C7 | F7 D7alt | Gm7 C7alt"
-c: Blues em fá só com a esquerda. A direita está livre: improvise.
+c: Blues em fá só com a esquerda. O Am7♭5 traz a fundamental, como explicado acima. A direita está livre: improvise.
 b: eb3+g3+a3+d4/1 | d3+g3+ab3+c4 | eb3+g3+a3+d4 | eb3+g3+bb3+d4/2 eb3+g3+a3+d4 | d3+g3+ab3+c4/1 | d3+f3+ab3+b3 | eb3+g3+a3+d4 | g3+a3+c4+eb4/2 f#3+bb3+c4+f4 | f3+a3+bb3+d4/1 | e3+a3+bb3+d4 | eb3+g3+a3+d4/2 f#3+bb3+c4+f4 | f3+a3+bb3+d4 e3+ab3+bb3+eb4
 @@
 

@@ -21,7 +21,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 C,8 | A,,8 | D,8 | G,,8 |
 V:1
-"Cmaj7"[B,EG]8 | "A7"[^CEG]8 | "Dm7"[CFA]8 | "G7"[B,FG]8 |]
+"Cmaj7"[B,EG]8 | "A7"[^CEG]8 | "Dm7"[CFA]8 | "G7"[B,FA]8 |]
 V:2
 C,8 | A,,8 | D,8 | G,,8 |]
 
@@ -103,9 +103,9 @@ Q:1/4=100
 %%score {1 | 2}
 K:Bb
 V:1 clef=treble name="Mão direita"
-"Cm7"[EGBd]8 | "B7"[E_A=A_d]8 | "Bbmaj7"[DFAc]8 | [DFAc]4 z4 |]
+"Cm7"[EGBd]8 | "B7"[^D^GA^c]8 | "Bbmaj7"[DFAc]8 | [DFAc]4 z4 |]
 V:2 clef=bass name="Mão esquerda"
-C,8 | _C,8 | B,,8 | B,,4 z4 |]
+C,8 | =B,,8 | B,,8 | B,,4 z4 |]
 
 X:381
 T:Ex. 22.4, Mi♭
@@ -117,9 +117,9 @@ Q:1/4=100
 %%score {1 | 2}
 K:Eb
 V:1 clef=treble name="Mão direita"
-"Fm7"[Aceg]8 | "E7"[A_d=d_g]8 | "Ebmaj7"[GBdf]8 | [GBdf]4 z4 |]
+"Fm7"[Aceg]8 | "E7"[^G^cd^f]8 | "Ebmaj7"[GBdf]8 | [GBdf]4 z4 |]
 V:2 clef=bass name="Mão esquerda"
-F,8 | _F,8 | E,8 | E,4 z4 |]
+F,8 | =E,8 | E,8 | E,4 z4 |]
 
 X:382
 T:Ex. 22.4, Lá♭
@@ -131,7 +131,7 @@ Q:1/4=100
 %%score {1 | 2}
 K:Ab
 V:1 clef=treble name="Mão direita"
-"Bbm7"[DFAc]8 | "A7"[D_G=G_c]8 | "Abmaj7"[CEGB]8 | [CEGB]4 z4 |]
+"Bbm7"[DFAc]8 | "A7"[^C^FG=B]8 | "Abmaj7"[CEGB]8 | [CEGB]4 z4 |]
 V:2 clef=bass name="Mão esquerda"
 B,,8 | =A,,8 | A,,8 | A,,4 z4 |]
 
@@ -145,7 +145,7 @@ Q:1/4=100
 %%score {1 | 2}
 K:Db
 V:1 clef=treble name="Mão direita"
-"Ebm7"[GBdf]8 | "D7"[G_c=c_f]8 | "Dbmaj7"[FAce]8 | [FAce]4 z4 |]
+"Ebm7"[GBdf]8 | "D7"[^F=Bc=e]8 | "Dbmaj7"[FAce]8 | [FAce]4 z4 |]
 V:2 clef=bass name="Mão esquerda"
 E,8 | =D,8 | D,8 | D,4 z4 |]
 
@@ -159,7 +159,7 @@ Q:1/4=100
 %%score {1 | 2}
 K:Gb
 V:1 clef=treble name="Mão direita"
-"Abm7"[cegb]8 | "G7"[c_f=f=a]8 | "Gbmaj7"[Bdfa]8 | [Bdfa]4 z4 |]
+"Abm7"[cegb]8 | "G7"[=B=ef=a]8 | "Gbmaj7"[Bdfa]8 | [Bdfa]4 z4 |]
 V:2 clef=bass name="Mão esquerda"
 A,,8 | =G,,8 | G,,8 | G,,4 z4 |]
 
@@ -272,9 +272,9 @@ Q:"Swing lento" 1/4=76
 %%score {1 | 2}
 K:C
 V:1 clef=treble name="Mão direita"
-"Fmaj7"A2 c2 e4 | "Fm7"_e3 d "Bb7"c2 _A2 | "Em7"B4 "A7"_B2 A2 | "Dm7"A3 G "G7"F2 D2 |
+"Fmaj7"A2 c2 e4 | "Fm7"_e3 d "Bb7"c2 _A2 | "Em7"B4 "A7(b9)"_B2 A2 | "Dm7"A3 G "G7"F2 D2 |
 V:2 clef=bass name="Mão esquerda"
-[F,A,CE]8 | [F,_A,C]4 [D,_A,C]4 | [D,G,B,]4 [^C,G,B,]4 | [C,F,A,]4 [B,,F,A,]4 |
+[F,A,CE]8 | [F,_A,C]4 [D,_A,C]4 | [D,G,B,]4 [^C,G,_B,]4 | [C,F,A,]4 [B,,F,A,]4 |
 V:1
 "Cmaj7"E6 G2 | "Abmaj7"c3 _B G2 _E2 | "Dbmaj7"F6 _A2 | "Cmaj7"G8 |]
 V:2

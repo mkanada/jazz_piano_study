@@ -136,9 +136,9 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 [E,,B,,]8 | [=A,,G,]4 [D,,C,]4 | [G,,D,]4 [C,B,]4 | [F,,E,]4 [=E,,D,]4 |
 V:1
-"Ebmaj7"!mf![B,DG]4 "Bbm7"[A,_DG]2 "A7alt"[G,^CF]G | "Abmaj7"!>(![EGc]4 "Gb7(#11)"[=EAc]2 BA | "Fm7"[CEA]2 G2 "E7(b9)"[^G,DF]2 D2 | "Eb6"!>)!!p![G,CE]6 z2 |]
+"Ebmaj7"!mf![B,DG]4 "Bbm7"[A,_DG]2 "A7alt"[^CF]G | "Abmaj7"!>(![EGc]4 "Gb7(#11)"[=EAc]2 BA | "Fm7"[CEA]2 G2 "E7(b9)"[^G,DF]2 D2 | "Eb6"!>)!!p![G,CE]6 z2 |]
 V:2
-[E,,B,,]4 [B,,F,]2 [=A,,=E,]2 | [A,,E,]4 [_G,,_D,]4 | [F,,C,]4 [=E,,=B,,]4 | [E,,B,,]6 z2 |]
+[E,,B,,]4 [B,,F,]2 [=A,,G,]2 | [A,,E,]4 [_G,,_D,]4 | [F,,C,]4 [=E,,=B,,]4 | [E,,B,,]6 z2 |]
 
 X:477
 T:Ex. 27.9
@@ -159,10 +159,10 @@ V:1
 V:2
 E,,2 [B,,G,]2 E,,2 [B,,G,]2 | A,,2 E,2 D,2 C,2 | G,,2 F,2 C,2 =E,2 | F,,2 B,,2 E,,4 |
 V:1
-"Cm7"!mp![GBe]3 d "Bb7"[FAd]cBG | "Eb6"[GB]G [CE]2 "Abmaj7"z B cd | "Cm7"!mf![GBe]3 d "Gm7"[FBd]cBG | "Fm7"[CEF]4 "Bb7"z [AB] BB |
+"Cm7"!mp![GBe]3 d "Bb7"[FAd]cBc | "Eb6"[GB]G [CE]2 "Abmaj7"z B cd | "Cm7"!mf![GBe]3 d "Gm7"[FBd]cBG | "Fm7"[CEF]4 "Bb7"z [AB] BB |
 V:2
 C,2 G,2 B,,2 F,2 | E,,2 [B,,G,]2 A,,2 E,2 | C,2 G,2 G,,2 F,2 | F,,2 [C,A,]2 B,,2 A,2 |
 V:1
-"Eb7"!f![B_dg]3 f "Abmaj7"[Acf]ece | "Gm7"!>(![FB]G E2 "C7(b9)"z =E _EF | "Fm7"[EAG]cBG "Bb7"[DF]ECD | "Eb6"!>)!!p![G,CE]6 z2 |]
+"Eb7"!f![B_dg]3 f "Abmaj7"[Acf]ece | "Gm7"!>(![FB]G E2 "C7"z D EF | "Fm7"[A,EG]cBG "Bb7"[DF]ECD | "Eb6"!>)!!p![G,CE]6 z2 |]
 V:2
 E,,2 [B,,G,]2 A,,2 E,2 | G,,2 F,2 C,2 B,2 | F,,2 C,2 B,,2 A,2 | [E,,B,,]6 z2 |]

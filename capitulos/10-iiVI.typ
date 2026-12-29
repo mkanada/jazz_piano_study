@@ -42,7 +42,7 @@ l: b7–b3–5 3–b7–9 7–3–5 .
 
 == Com ritmo
 
-Acorde longo é ensaio; música tem ritmo. Aplique estes três ao tom do dia:
+Acorde longo é ensaio; música tem ritmo. Aplique estes dois ao tom do dia:
 
 @@p c10d bpl=4 key=C tempo="Swing" h="Dm7 | G7 | Cmaj7 | %"
 c: Charleston: no 1 e no "2 e". O ritmo de acompanhamento mais útil que existe.
@@ -63,7 +63,7 @@ Ande por este caminho, sem pular etapas. Cada etapa é um dia ou uma semana, con
 *Etapa 1: só as fundamentais e o arpejo.* Quem não acha o acorde não pode enfeitá-lo.
 
 @@p c10f bpl=4 key=C h="Dm7 | G7 | Cmaj7 | %"
-c: Arpejos 1–3–5–7 na direita.
+c: As quatro notas de cada acorde na direita. No G7, a linha desce a partir da 3ª.
 t: d4/4-1 f4-2 a4-3 c5-5 | b4-5 g4-3 f4-2 d4-1 | c4-1 e4-2 g4-3 b4-4 | c5/1-5
 b: d3+c4/1 | g3+b3 | c3+b3 | c3+b3
 l: 1 b3 5 b7 3 1 b7 5 1 3 5 7 1
@@ -72,13 +72,13 @@ l: 1 b3 5 b7 3 1 b7 5 1 3 5 7 1
 *Etapa 2: ligar pela nota mais próxima.* No fim de cada compasso, ande para a nota do acorde seguinte que está mais perto, de preferência a 3ª.
 
 @@p c10g bpl=4 key=C tempo="Swing" h="Dm7 | G7 | Cmaj7 | %"
-c: Colcheias com alvo: o primeiro tempo de cada compasso é uma 3ª.
+c: Colcheias com alvo: o primeiro tempo dos três primeiros compassos é uma 3ª. A frase descansa na 5ª.
 t: f4/8-1 a4-2 c5-3 e5-5 d5-4 c5-3 a4-1 c5-3 | b4-3 g4-1 a4-2 b4-3 d5-5 b4-3 g4-2 f4-1 | e4-1 g4-2 b4-3 d5-5 c5/4-4 b4/8-3 g4-1~ | g4/1
 b: d3+c4/1 | g3+b3 | c3+b3 | c3+b3
 l: b3 5 b7 9 . . . . 3 . . . . . . . 3 5 7 9
 @@
 
-*Etapa 3: dez frases curtas.* Copie, cante, transponha. São vocabulário comum, escrito para este livro.
+*Etapa 3: oito frases curtas.* Copie, cante, transponha. São vocabulário comum, escrito para este livro.
 
 @@p c10h bpl=4 key=C tempo="Swing" h="Dm7 G7 | Cmaj7 | Dm7 G7 | Cmaj7 | Dm7 G7 | Cmaj7 | Dm7 G7 | Cmaj7 | Dm7 G7 | Cmaj7"
 c: Cinco frases de dois compassos (ii e V dividem o compasso).

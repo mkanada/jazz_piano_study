@@ -48,7 +48,7 @@ Toque as duas até a mão saber sozinha. Depois, um tom por dia:
 
 @@g linha c9d "ii–V–I com shells, forma A, nos 12 tons." "Dm7 | G7 | Cmaj7 | %" "" "d3+c4/1 | g3+b3 | c3+b3 | c3+b3/2 r" "" 1 0 "" "38,63"
 
-@@g linha c9e "ii–V–I com shells, forma B, nos 12 tons." "Dm7 | G7 | Cmaj7 | %" "" "d3+f3/1 | g2+f3 | c3+e3 | c3+e3/2 r" "" 1 0 "" "36,60"
+@@g linha c9e "ii–V–I com shells, forma B, nos 12 tons." "Dm7 | G7 | Cmaj7 | %" "" "d3+f3/1 | g2+f3 | c3+e3 | c3+e3/2 r" "" 1 0 "" "40,61"
 
 == Notas-guia: a melodia escondida
 

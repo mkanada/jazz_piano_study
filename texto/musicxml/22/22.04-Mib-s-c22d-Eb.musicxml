@@ -19,21 +19,21 @@
 </measure>
 <measure number="2">
 <harmony><root><root-step>E</root-step></root><kind text="7">dominant</kind><staff>1</staff></harmony>
-<note><pitch><step>A</step><alter>-1</alter><octave>4</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><staff>1</staff></note>
-<note><chord/><pitch><step>D</step><alter>-1</alter><octave>5</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><accidental>flat</accidental><staff>1</staff></note>
-<note><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><accidental>natural</accidental><staff>1</staff></note>
-<note><chord/><pitch><step>G</step><alter>-1</alter><octave>5</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><accidental>flat</accidental><staff>1</staff></note>
+<note><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><accidental>sharp</accidental><staff>1</staff></note>
+<note><chord/><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><accidental>sharp</accidental><staff>1</staff></note>
+<note><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><staff>1</staff></note>
+<note><chord/><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><accidental>sharp</accidental><staff>1</staff></note>
 <backup><duration>48</duration></backup>
-<note><pitch><step>F</step><alter>-1</alter><octave>3</octave></pitch><duration>48</duration><voice>5</voice><type>whole</type><accidental>flat</accidental><staff>2</staff></note>
+<note><pitch><step>E</step><octave>3</octave></pitch><duration>48</duration><voice>5</voice><type>whole</type><accidental>natural</accidental><staff>2</staff></note>
 </measure>
 <measure number="3">
 <harmony><root><root-step>E</root-step><root-alter>-1</root-alter></root><kind text="maj7">major-seventh</kind><staff>1</staff></harmony>
-<note><pitch><step>G</step><octave>4</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><staff>1</staff></note>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><accidental>natural</accidental><staff>1</staff></note>
 <note><chord/><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><staff>1</staff></note>
-<note><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><accidental>natural</accidental><staff>1</staff></note>
-<note><chord/><pitch><step>F</step><octave>5</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><staff>1</staff></note>
+<note><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><staff>1</staff></note>
+<note><chord/><pitch><step>F</step><octave>5</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><accidental>natural</accidental><staff>1</staff></note>
 <backup><duration>48</duration></backup>
-<note><pitch><step>E</step><alter>-1</alter><octave>3</octave></pitch><duration>48</duration><voice>5</voice><type>whole</type><staff>2</staff></note>
+<note><pitch><step>E</step><alter>-1</alter><octave>3</octave></pitch><duration>48</duration><voice>5</voice><type>whole</type><accidental>flat</accidental><staff>2</staff></note>
 </measure>
 <measure number="4">
 <note><pitch><step>G</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>

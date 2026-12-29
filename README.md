@@ -1,6 +1,6 @@
 # Piano Jazz do Zero
 
-Método de piano jazz em português, do primeiro dó ao solo completo: 30 capítulos, apêndices e 1.015 partituras, todas com áudio.
+Método de piano jazz em português, do primeiro dó ao solo completo: 30 capítulos, apêndices e 1.019 partituras, todas com áudio.
 
 **[Baixar o livro em PDF](Piano_Jazz_do_Zero.pdf)**
 

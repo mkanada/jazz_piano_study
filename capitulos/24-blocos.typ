@@ -17,7 +17,7 @@ l: dó ré mi fá sol lá♭ lá si
 
 O estilo que George Shearing popularizou nos anos 1940 e 50: os quatro sons na direita e a *melodia dobrada* uma oitava abaixo, na esquerda. As mãos andam coladas.
 
-@@p c24b bpl=4 key=C tempo="Swing" h="C6 | % | Dm7 G7 | C6"
+@@p c24b bpl=4 key=C tempo="Swing" h="C6 | % | Dm7 G7@2 | C6"
 c: Locked hands. Os diminutos são acordes de passagem. A esquerda toca só a nota mais aguda da direita, oitava abaixo.
 t: e4+g4+a4+c5/4 f4+ab4+b4+d5 g4+a4+c5+e5/2 | a4+c5+e5+g5/4 g4+a4+c5+e5 f4+ab4+b4+d5 e4+g4+a4+c5 | f4+a4+c5+d5 f4+g4+b4+d5 f4+ab4+b4+d5/2 | e4+g4+a4+c5/1
 b: c4/4 d4 e4/2 | g4/4 e4 d4 c4 | d4 d4 d4/2 | c4/1
@@ -41,7 +41,7 @@ t: e4+g4+c5/2 f4+ab4+d5 | g4+a4+e5 ab4+b4+f5 | a4+c5+g5 b4+d5+ab5 | c5+e5+a5 d5+
 b: a3/2 b3 | c4 d4 | e4 f4 | g4 ab4
 @@
 
-@@g linha c24e "Acorde de 6ª e seu diminuto em drop 2, nos 12 tons." "C6 Ddim7 | C6 Ddim7 | C6 | %" "e4+g4+c5/2 f4+ab4+d5 | g4+a4+e5 ab4+b4+f5 | a4+c5+g5/1 | a4+c5+g5/2 r" "a3/2 b3 | c4 d4 | e4/1 | e4/2 r" "" 1 0 "58,84" "50,72"
+@@g linha c24e "Acorde de 6ª e seu diminuto em drop 2, nos 12 tons." "C6 Ddim7 | C6 Ddim7 | C6 | %" "e4+g4+c5/2 f4+ab4+d5 | g4+a4+e5 ab4+b4+f5 | a4+c5+g5/1 | a4+c5+g5/2 r" "a3/2 b3 | c4 d4 | e4/1 | e4/2 r" "" 1 0 "58,84" junto
 
 == Todos os acordes são sextas
 
@@ -73,7 +73,7 @@ b: a3/2 b3 | c4 d4 | eb4 f4 | g4 ab4
 
 Vale para Cm6 como tônica, mas também para todos os acordes que a tabela traduz em sexta menor. Um exemplo: sobre F7 ou Am7♭5, pense em Cm6 e ande por esta mesma escala.
 
-@@g linha c24j "Acorde de sexta menor e seu diminuto em drop 2, nos 12 tons." "Cm6 Ddim7 | Cm6 Ddim7 | Cm6 | %" "eb4+g4+c5/2 f4+ab4+d5 | g4+a4+eb5 ab4+b4+f5 | a4+c5+g5/1 | a4+c5+g5/2 r" "a3/2 b3 | c4 d4 | eb4/1 | eb4/2 r" "" 1 1 "58,84" "50,72"
+@@g linha c24j "Acorde de sexta menor e seu diminuto em drop 2, nos 12 tons." "Cm6 Ddim7 | Cm6 Ddim7 | Cm6 | %" "eb4+g4+c5/2 f4+ab4+d5 | g4+a4+eb5 ab4+b4+f5 | a4+c5+g5/1 | a4+c5+g5/2 r" "a3/2 b3 | c4 d4 | eb4/1 | eb4/2 r" "" 1 1 "58,84" junto
 
 @@p c24k bpl=4 key=Cm h="Dm7b5 | G7alt | Cm6 | %"
 c: ii–V–i menor só com sextas menores: Fm6, A♭m6, Cm6. É a mesma forma de mão em três lugares.
@@ -83,10 +83,10 @@ b: c4/2 d4 | eb4 cb4 | c4 a3 | c4/1
 
 == Blocos à maneira de Red Garland
 
-Mais simples e muito eficaz no último chorus: a esquerda toca o *rootless* em ritmo; a direita toca *oitava com quinta no meio* na melodia, tudo junto.
+Mais simples e muito eficaz no último chorus: a esquerda toca o *rootless* em ritmo; a direita toca *oitava com uma nota no meio* na melodia, tudo junto. A nota do meio é a 5ª acima da de baixo; quando ela não serve ao acorde, use a 4ª.
 
 @@p c24g bpl=4 key=F tempo="Swing" h="F7 | Bb7 | F7 | %"
-c: Blocos com oitava e quinta sobre blues em fá. As mãos atacam juntas.
+c: Blocos em oitava, com uma nota no meio, sobre blues em fá. No B♭7, o meio (ré) forma um trítono com o lá♭. As mãos atacam juntas.
 t: c5+g5+c6/4^ r/8 a4+d5+a5> r c5+g5+c6 a4+d5+a5/4 | c5+g5+c6/4^ r/8 ab4+d5+ab5> r/2 | c5+g5+c6/4^ r/8 a4+d5+a5> r f4+c5+f5 a4+d5+a5/4 | f4+c5+f5/4^ r r/2
 b: eb3+g3+a3+d4/4^ r/8 eb3+g3+a3+d4 r eb3+g3+a3+d4 eb3+g3+a3+d4/4 | d3+g3+ab3+c4/4^ r/8 d3+g3+ab3+c4 r/2 | eb3+g3+a3+d4/4^ r/8 eb3+g3+a3+d4 r eb3+g3+a3+d4 eb3+g3+a3+d4/4 | eb3+g3+a3+d4/4^ r r/2
 @@

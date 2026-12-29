@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
 <score-partwise version="4.0">
-<work><work-title>Ex. 28.3</work-title></work>
+<work><work-title>Ex. 28.5</work-title></work>
 <movement-title>Final à Basie: três notinhas no agudo depois do silêncio (compassos 1 e 2) e final seco (3 e 4).</movement-title>
-<identification><source>Piano Jazz do Zero, Ex. 28.3</source><miscellaneous><miscellaneous-field name="id">c28c</miscellaneous-field><miscellaneous-field name="aviso-1">No áudio as colcheias soam com swing; aqui estão escritas iguais.</miscellaneous-field></miscellaneous></identification>
+<identification><source>Piano Jazz do Zero, Ex. 28.5</source><miscellaneous><miscellaneous-field name="id">c28c</miscellaneous-field><miscellaneous-field name="aviso-1">No áudio as colcheias soam com swing; aqui estão escritas iguais.</miscellaneous-field></miscellaneous></identification>
 <part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list>
 <part id="P1">
 <measure number="1">

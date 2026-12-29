@@ -105,6 +105,13 @@ Sorteie um por dia e improvise dois choruses com ele:
   [Imitar um cantor], [Só saltos, nenhum grau conjunto])
 
 #ouca[*Lester Young* com o trio de Oscar Peterson (1952) e *Miles Davis* em "So What": motivo e espaço. *Hank Jones* em qualquer balada: contorno. *Sonny Rollins*, "Blue 7" (_Saxophone Colossus_, 1956): um solo construído quase todo sobre um motivo.]
+#pratica[
+  *Rotina dos meses 10 e 11 (15 min).*
+  + Um motivo de três notas por um chorus de blues: 4 min.
+  + Notas-alvo: a linha das 3ªs de um standard, depois com aproximações: 4 min.
+  + {{c17g}}, tom do dia: 2 min.
+  + Dois choruses com um limite sorteado, gravando: 5 min.
+]
 #pronto[
   - Desenvolvo um motivo por um chorus sem escorregar para a escala.
   - Toco a linha das 3ªs de um standard de cor.

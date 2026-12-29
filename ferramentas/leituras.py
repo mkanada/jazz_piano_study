@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Gera capitulos/43-apD.typ: 104 leituras à primeira vista, uma por semana, na ordem do livro.
-As doze originais (l1 a l12, em capitulos/leituras12.txt) fecham cada bloco; as outras saem de regras: harmonia fixa,
+As doze originais (l1 a l12, em ferramentas/leituras12.txt) fecham os doze primeiros blocos, na ordem de ORDEM; as outras saem de regras: harmonia fixa,
 nota do acorde nos tempos fortes, graus conjuntos entre elas, saltos compensados. O sorteio tem semente fixa."""
 import os, re, random, sys
 from fractions import Fraction as F
@@ -109,7 +109,7 @@ CHS = ['ii7 bII7 | Imaj7 | iv6 bVII7 | I6', 'Imaj7 VI7 | ii7 bII7 | iii7 VI7 | i
 B = [
  ('Uma posição, notas longas', 'Meses 1 e 2', 'Mínimas e semínimas dentro de uma oitava. Nomeie a primeira nota de cada mão antes de começar.', 'C C G C F G F'.split(), 0, '', 4, 'nota', MA, M('2 2 | 4 4 2 | 2 4 4 | 4 4 4 4'), M('1'), (60, 72), 0),
  ('Uma oitava, esquerda em mínimas', 'Meses 3 e 4', 'Um sustenido ou um bemol na armadura, às vezes dois. Diga a armadura em voz alta.', 'G F D C Bb G D'.split(), 0, '', 4, 'meias', MA, M('4 4 4 4 | 2 4 4 | 4. 8 2 | 4 4 2'), M('1 | 2. r4'), (60, 76), 0),
- ('Colcheias, dois e três tempos', 'Meses 5 e 6', 'As colcheias andam por grau. Leia grupos, não notas soltas.', 'C F Dm G Am Bb Em'.split(), 0, '', 3, 'nota', MA, M('8 8 4 4 | 4 8 8 4 | 2 4 | 4. 8 4 | 4 4 8 8'), M('2.'), (60, 77), 0),
+ ('Colcheias em três tempos', 'Meses 5 e 6', 'As colcheias andam por grau. Leia grupos, não notas soltas.', 'C F Dm G Am Bb Em'.split(), 0, '', 3, 'nota', MA, M('8 8 4 4 | 4 8 8 4 | 2 4 | 4. 8 4 | 4 4 8 8'), M('2.'), (60, 77), 0),
  ('Contratempos com swing', 'Meses 7 e 8', 'Bata o pé e conte os "e". O ritmo vem antes da nota certa.', 'C F Bb G Eb F C'.split(), 0, 'Swing, 88', 4, 'shell', SH, M('4 r8 8 r8 8 4 | r8 8 4 r2 | 4. 8~ 8 8 4 | 8 8 r8 8 4 r4 | r8 8 8 8 4 4'), M('2 r2 | 4. 8 r2'), (60, 79), 1),
  ('ii–V–I com shells', 'Meses 9 e 10', 'Olhe primeiro as cifras: ache o ii–V–I antes de tocar.', 'Bb Eb F C Ab G D'.split(), 0, 'Swing, 96', 4, 'shell', SH, M('8 8 8 8 8 8 4 | r8 8 8 8 4 4 | 4 8 8 8 8 4 | 8 8 4 r8 8 4 | 4. 8~ 4 4'), M('2. r4 | 4 r4 r2'), (60, 80), 1),
  ('Tons menores', 'Meses 11 e 12', 'O acidente que aparece no V é a sensível: espere por ela.', 'Cm Gm Dm Am Fm Em Bm'.split(), 1, 'Swing, 96', 4, 'shell', ME, M('8 8 8 8 4 4 | r8 8 8 8 8 8 4 | 4. 8~ 4 4 | 4 8 8 4 r4 | 8 8 4 8 8 4'), M('2. r4 | 1'), (60, 80), 1),
@@ -120,12 +120,15 @@ B = [
  ('Semicolcheias: choro', 'Meses 21 e 22', 'Dois tempos por compasso. A síncope (semicolcheia, colcheia, semicolcheia) é uma palavra só.', 'C G Am F Dm D Gm'.split(), 0, 'Choro, 60', 2, 'choro', SH, M('16 16 16 16 16 16 16 16 | 16 8 16 8 8 | r16 16 16 16 16 16 16 16 | 16 8 16 16 16 16 16 | 8 16 16 16 8 16'), M('4 r4 | 8 8 4'), (62, 83), 1),
  ('Substituições', 'Mês 22 e 23', 'O acorde estranho costuma resolver meio tom abaixo. Confie na cifra.', 'C F Bb Eb Ab G D'.split(), 0, 'Balada, 66', 4, 'decima', CHS, M('4. 8 4 4 | 2 8 8 4 | 8 8 8 8 2 | 4 8 8 4 4 | r8 8 8 8 4 4'), M('1 | 2. r4'), (62, 81), 1),
  ('Baixo que caminha', 'Meses 23 e 24', 'A leitura mais difícil do livro: duas linhas independentes. Metade do andamento já é uma vitória.', 'F Bb C Eb Gm G Ab Cm'.split(), 0, 'Swing, 88', 4, 'walk', SH, M('4 r8 8 4 r4 | r8 8 8 8 4 4 | 4. 8~ 4 r4 | 8 8 8 8 4 r4 | r4 8 8 8 8 4'), M('4 r4 r2 | 2 r2'), (65, 82), 1)]
+ORDEM = [1, 2, 3, 6, 7, 5, 10, 8, 9, 4, 11, 12]      # cada original no bloco cujo assunto ela treina
 def main():
     velhas = re.findall(r'@@p l\d+ .*?\n@@', open(f'{AQUI}/leituras12.txt', encoding='utf8').read(), re.S); assert len(velhas) == 12
+    velhas = [velhas[i - 1] for i in ORDEM]
     o = ['#apendice("D", "Leituras à primeira vista", [Cento e quatro trechos, um por semana durante dois anos. Uma única vez, sem parar.])', '',
      'A regra da leitura: escolha um andamento em que consiga *não parar nunca*. Errou? Siga. O objetivo é manter os olhos meio compasso à frente das mãos.', '',
      '+ *Antes (20 segundos).* Tom, compasso, a nota mais aguda e a mais grave, o ritmo mais difícil.', '+ *Durante.* Uma vez, com metrônomo, do começo ao fim. É a leitura da semana.', '+ *Nos outros dias (3 min).* Releia as das semanas anteriores, uma vez cada. Volte à mesma só depois de um mês.', '+ *Depois.* Só então ouça o áudio e compare.', '',
-     'Os blocos acompanham os capítulos. O último trecho de cada bloco é mais longo que os outros. Exceto esses doze, os trechos foram *compostos por regra*, com um programa: notas do acorde nos tempos fortes e graus conjuntos entre elas. São material de leitura, não de repertório.', '']
+     '*Quando começar.* Na terceira semana de estudo, com o capítulo 2, que ensina a pauta. As semanas daqui contam a partir dela. Nas quatro primeiras leituras, toque uma mão de cada vez e só junte as duas se sobrar atenção.', '',
+     'Os blocos acompanham os capítulos. O último trecho de cada um dos doze primeiros blocos foi escrito à mão. Os outros noventa e dois foram *compostos por regra*, com um programa: notas do acorde nos tempos fortes e graus conjuntos entre elas. São material de leitura, não de repertório.', '']
     sem = 0; n = 12
     for bi, (tit, mes, txt, tons, _, tempo, num, esq, HS, RS, RF, (lo, hi), cif) in enumerate(B):
         o += [f'== {tit}', '', f'_{mes}._ {txt}', '']

@@ -130,7 +130,7 @@ Q:1/4=100
 %%score {1 | 2}
 K:C
 V:1 clef=treble name="Mão direita"
-"Db7(#9,b13)"[A_d_f]8 | "Gbmaj7"[_A_B_d]8 | "Db13(#11)"[_B_eg]8 | "Gbmaj7"[_A_df]8 |]
+"Db7(#9,b13)"[A^ce]8 | "Gbmaj7"[_A_B_d]8 | "Db13(#11)"[_B_eg]8 | "Gbmaj7"[_A_df]8 |]
 V:2 clef=bass name="Mão esquerda"
 [_CF]8 | [_B,F]8 | [_CF]8 | [_B,F]8 |]
 
@@ -268,7 +268,7 @@ V:2 clef=bass name="Mão esquerda"
 V:1
 "Fm7"[Gce]8 | "Bb7(b9)"[F_cd]8 | "Eb6"[Gcf]8 | [Gcf]8 |]
 V:2
-!arpeggio![F,EA]8 | !arpeggio![B,,A,D]8 | [E,B,]8 | [E,B,]8 |]
+[F,A,E]8 | !arpeggio![B,,A,D]8 | [E,B,]8 | [E,B,]8 |]
 
 X:413
 T:Ex. 23.8

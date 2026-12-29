@@ -7,7 +7,7 @@
 % !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
 % Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
 
-X:963
+X:967
 T:Ex. J.1, Dóm
 N:Escalas menores harmônicas, duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmh_C
@@ -21,7 +21,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !5!C,,!4!D,,!3!E,,!2!F,, !1!G,,!3!A,,!2!=B,,!1!C, | !4!D,!3!E,!2!F,!1!G, !3!A,!2!=B,!1!C=B, | A,G,F,E, D,C,=B,,A,, | G,,F,,E,,D,, C,,4 |]
 
-X:964
+X:968
 T:Ex. J.1, Solm
 N:Escalas menores harmônicas, duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmh_G
@@ -35,7 +35,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !5!G,,!4!A,,!3!B,,!2!C, !1!D,!3!E,!2!^F,!1!G, | !4!A,!3!B,!2!C!1!D !3!E!2!^F!1!G^F | EDCB, A,G,^F,E, | D,C,B,,A,, G,,4 |]
 
-X:965
+X:969
 T:Ex. J.1, Rém
 N:Escalas menores harmônicas, duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmh_D
@@ -49,7 +49,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !5!D,,!4!E,,!3!F,,!2!G,, !1!A,,!3!B,,!2!^C,!1!D, | !4!E,!3!F,!2!G,!1!A, !3!B,!2!^C!1!D^C | B,A,G,F, E,D,^C,B,, | A,,G,,F,,E,, D,,4 |]
 
-X:966
+X:970
 T:Ex. J.1, Lám
 N:Escalas menores harmônicas, duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmh_A
@@ -63,7 +63,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !5!A,,!4!B,,!3!C,!2!D, !1!E,!3!F,!2!^G,!1!A, | !4!B,!3!C!2!D!1!E !3!F!2!^G!1!A^G | FEDC B,A,^G,F, | E,D,C,B,, A,,4 |]
 
-X:967
+X:971
 T:Ex. J.1, Mim
 N:Escalas menores harmônicas, duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmh_E
@@ -77,7 +77,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !5!E,,!4!F,,!3!G,,!2!A,, !1!B,,!3!C,!2!^D,!1!E, | !4!F,!3!G,!2!A,!1!B, !3!C!2!^D!1!E^D | CB,A,G, F,E,^D,C, | B,,A,,G,,F,, E,,4 |]
 
-X:968
+X:972
 T:Ex. J.1, Sim
 N:Escalas menores harmônicas, duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmh_B
@@ -91,7 +91,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !4!B,,!3!C,!2!D,!1!E, !4!F,!3!G,!2!^A,!1!B, | !3!C!2!D!1!E!4!F !3!G!2!^A!1!B^A | GFED CB,^A,G, | F,E,D,C, B,,4 |]
 
-X:969
+X:973
 T:Ex. J.1, Fá♯m
 N:Escalas menores harmônicas, duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmh_Fs
@@ -105,7 +105,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !4!F,,!3!G,,!2!A,,!1!B,, !3!C,!2!D,!1!^E,!4!F, | !3!G,!2!A,!1!B,!3!C !2!D!1!^E!4!F^E | DCB,A, G,F,^E,D, | C,B,,A,,G,, F,,4 |]
 
-X:970
+X:974
 T:Ex. J.1, Dó♯m
 N:Escalas menores harmônicas, duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmh_Cs
@@ -119,7 +119,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !3!C,,!2!D,,!1!E,,!4!F,, !3!G,,!2!A,,!1!^B,,!3!C, | !2!D,!1!E,!4!F,!3!G, !2!A,!1!^B,!3!C^B, | A,G,F,E, D,C,^B,,A,, | G,,F,,E,,D,, C,,4 |]
 
-X:971
+X:975
 T:Ex. J.1, Sol♯m
 N:Escalas menores harmônicas, duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmh_Gs
@@ -133,7 +133,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !3!G,,!2!A,,!1!B,,!4!C, !3!D,!2!E,!1!=G,!3!^G, | !2!A,!1!B,!4!C!3!D !2!E!1!=G!3!^G=G | EDCB, A,G,=G,E, | D,C,B,,A,, G,,4 |]
 
-X:972
+X:976
 T:Ex. J.1, Mi♭m
 N:Escalas menores harmônicas, duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmh_Eb
@@ -147,7 +147,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !2!E,,!1!F,,!4!G,,!3!A,, !2!B,,!1!C,!3!=D,!2!E, | !1!F,!4!G,!3!A,!2!B, !1!C!3!=D!2!E=D | CB,A,G, F,E,=D,C, | B,,A,,G,,F,, E,,4 |]
 
-X:973
+X:977
 T:Ex. J.1, Si♭m
 N:Escalas menores harmônicas, duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmh_Bb
@@ -161,7 +161,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !2!B,,!1!C,!3!D,!2!E, !1!F,!4!G,!3!=A,!2!B, | !1!C!3!D!2!E!1!F !4!G!3!=A!2!B=A | GFED CB,=A,G, | F,E,D,C, B,,4 |]
 
-X:974
+X:978
 T:Ex. J.1, Fám
 N:Escalas menores harmônicas, duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmh_F
@@ -175,7 +175,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !5!F,,!4!G,,!3!A,,!2!B,, !1!C,!3!D,!2!=E,!1!F, | !4!G,!3!A,!2!B,!1!C !3!D!2!=E!1!F=E | DCB,A, G,F,=E,D, | C,B,,A,,G,, F,,4 |]
 
-X:975
+X:979
 T:Ex. J.2, Dóm
 N:Escalas menores melódicas (a do jazz: igual na subida e na descida), duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmm_C
@@ -189,7 +189,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !5!C,,!4!D,,!3!E,,!2!F,, !1!G,,!3!=A,,!2!=B,,!1!C, | !4!D,!3!E,!2!F,!1!G, !3!=A,!2!=B,!1!C=B, | =A,G,F,E, D,C,=B,,=A,, | G,,F,,E,,D,, C,,4 |]
 
-X:976
+X:980
 T:Ex. J.2, Solm
 N:Escalas menores melódicas (a do jazz: igual na subida e na descida), duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmm_G
@@ -203,7 +203,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !5!G,,!4!A,,!3!B,,!2!C, !1!D,!3!=E,!2!^F,!1!G, | !4!A,!3!B,!2!C!1!D !3!=E!2!^F!1!G^F | =EDCB, A,G,^F,=E, | D,C,B,,A,, G,,4 |]
 
-X:977
+X:981
 T:Ex. J.2, Rém
 N:Escalas menores melódicas (a do jazz: igual na subida e na descida), duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmm_D
@@ -217,7 +217,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !5!D,,!4!E,,!3!F,,!2!G,, !1!A,,!3!=B,,!2!^C,!1!D, | !4!E,!3!F,!2!G,!1!A, !3!=B,!2!^C!1!D^C | =B,A,G,F, E,D,^C,=B,, | A,,G,,F,,E,, D,,4 |]
 
-X:978
+X:982
 T:Ex. J.2, Lám
 N:Escalas menores melódicas (a do jazz: igual na subida e na descida), duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmm_A
@@ -231,7 +231,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !5!A,,!4!B,,!3!C,!2!D, !1!E,!3!^F,!2!^G,!1!A, | !4!B,!3!C!2!D!1!E !3!^F!2!^G!1!A^G | ^FEDC B,A,^G,^F, | E,D,C,B,, A,,4 |]
 
-X:979
+X:983
 T:Ex. J.2, Mim
 N:Escalas menores melódicas (a do jazz: igual na subida e na descida), duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmm_E
@@ -245,7 +245,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !5!E,,!4!F,,!3!G,,!2!A,, !1!B,,!3!^C,!2!^D,!1!E, | !4!F,!3!G,!2!A,!1!B, !3!^C!2!^D!1!E^D | ^CB,A,G, F,E,^D,^C, | B,,A,,G,,F,, E,,4 |]
 
-X:980
+X:984
 T:Ex. J.2, Sim
 N:Escalas menores melódicas (a do jazz: igual na subida e na descida), duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmm_B
@@ -259,7 +259,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !4!B,,!3!C,!2!D,!1!E, !4!F,!3!^G,!2!^A,!1!B, | !3!C!2!D!1!E!4!F !3!^G!2!^A!1!B^A | ^GFED CB,^A,^G, | F,E,D,C, B,,4 |]
 
-X:981
+X:985
 T:Ex. J.2, Fá♯m
 N:Escalas menores melódicas (a do jazz: igual na subida e na descida), duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmm_Fs
@@ -273,7 +273,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !4!F,,!3!G,,!2!A,,!1!B,, !3!C,!2!^D,!1!^E,!4!F, | !3!G,!2!A,!1!B,!3!C !2!^D!1!^E!4!F^E | ^DCB,A, G,F,^E,^D, | C,B,,A,,G,, F,,4 |]
 
-X:982
+X:986
 T:Ex. J.2, Dó♯m
 N:Escalas menores melódicas (a do jazz: igual na subida e na descida), duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmm_Cs
@@ -287,7 +287,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !3!C,,!2!D,,!1!E,,!4!F,, !3!G,,!2!^A,,!1!^B,,!3!C, | !2!D,!1!E,!4!F,!3!G, !2!^A,!1!^B,!3!C^B, | ^A,G,F,E, D,C,^B,,^A,, | G,,F,,E,,D,, C,,4 |]
 
-X:983
+X:987
 T:Ex. J.2, Sol♯m
 N:Escalas menores melódicas (a do jazz: igual na subida e na descida), duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmm_Gs
@@ -301,7 +301,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !3!G,,!2!A,,!1!B,,!4!C, !3!D,!2!^E,!1!=G,!3!^G, | !2!A,!1!B,!4!C!3!D !2!^E!1!=G!3!^G=G | ^EDCB, A,G,=G,^E, | D,C,B,,A,, G,,4 |]
 
-X:984
+X:988
 T:Ex. J.2, Mi♭m
 N:Escalas menores melódicas (a do jazz: igual na subida e na descida), duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmm_Eb
@@ -315,7 +315,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !2!E,,!1!F,,!4!G,,!3!A,, !2!B,,!1!=C,!3!=D,!2!E, | !1!F,!4!G,!3!A,!2!B, !1!=C!3!=D!2!E=D | =CB,A,G, F,E,=D,=C, | B,,A,,G,,F,, E,,4 |]
 
-X:985
+X:989
 T:Ex. J.2, Si♭m
 N:Escalas menores melódicas (a do jazz: igual na subida e na descida), duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmm_Bb
@@ -329,7 +329,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !2!B,,!1!C,!3!D,!2!E, !1!F,!4!=G,!3!=A,!2!B, | !1!C!3!D!2!E!1!F !4!=G!3!=A!2!B=A | =GFED CB,=A,=G, | F,E,D,C, B,,4 |]
 
-X:986
+X:990
 T:Ex. J.2, Fám
 N:Escalas menores melódicas (a do jazz: igual na subida e na descida), duas oitavas, mãos juntas. Dedilhado impresso na subida; desça com o mesmo.
 N:id s_esmm_F
@@ -343,7 +343,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !5!F,,!4!G,,!3!A,,!2!B,, !1!C,!3!=D,!2!=E,!1!F, | !4!G,!3!A,!2!B,!1!C !3!=D!2!=E!1!F=E | =DCB,A, G,F,=E,=D, | C,B,,A,,G,, F,,4 |]
 
-X:987
+X:991
 T:Ex. J.3, Dó
 N:Arpejos de sétima em duas oitavas: maj7, 7, m7 e m7♭5 sobre a mesma fundamental, sem parar. Dedilhado na subida.
 N:id s_arp_C
@@ -361,7 +361,7 @@ V:1
 V:2
 !5!C,,!4!_E,,!3!G,,!2!_B,, !1!C,!4!_E,!3!G,!2!_B, | !1!C_B,G,_E, C,_B,,G,,_E,, | !5!C,,!4!_E,,!3!_G,,!2!_B,, !1!C,!4!_E,!3!_G,!2!_B, | !1!C_B,_G,_E, C,_B,,_G,,_E,, | C,,8 |]
 
-X:988
+X:992
 T:Ex. J.3, Fá
 N:Arpejos de sétima em duas oitavas: maj7, 7, m7 e m7♭5 sobre a mesma fundamental, sem parar. Dedilhado na subida.
 N:id s_arp_F
@@ -379,7 +379,7 @@ V:1
 V:2
 !5!F,,!4!_A,,!3!C,!2!_E, !1!F,!4!_A,!3!C!2!_E | !1!F_EC_A, F,_E,C,_A,, | !5!F,,!4!_A,,!3!_C,!2!_E, !1!F,!4!_A,!3!_C!2!_E | !1!F_E_C_A, F,_E,_C,_A,, | F,,8 |]
 
-X:989
+X:993
 T:Ex. J.3, Si♭
 N:Arpejos de sétima em duas oitavas: maj7, 7, m7 e m7♭5 sobre a mesma fundamental, sem parar. Dedilhado na subida.
 N:id s_arp_Bb
@@ -397,7 +397,7 @@ V:1
 V:2
 !3!_B,,!2!_D,!1!F,!4!_A, !3!_B,!2!_D!1!F!4!_A | !3!_B_AF_D _B,_A,F,_D, | !3!_B,,!2!_D,!1!_F,!4!_A, !3!_B,!2!_D!1!_F!4!_A | !3!_B_A_F_D _B,_A,_F,_D, | _B,,8 |]
 
-X:990
+X:994
 T:Ex. J.3, Mi♭
 N:Arpejos de sétima em duas oitavas: maj7, 7, m7 e m7♭5 sobre a mesma fundamental, sem parar. Dedilhado na subida.
 N:id s_arp_Eb
@@ -415,7 +415,7 @@ V:1
 V:2
 !5!_E,,!4!_G,,!3!_B,,!2!_D, !1!_E,!4!_G,!3!_B,!2!_D | !1!_E_D_B,_G, _E,_D,_B,,_G,, | !3!_E,,!2!_G,,!1!A,,!4!_D, !3!_E,!2!_G,!1!A,!4!_D | !3!_E_DA,_G, _E,_D,A,,_G,, | _E,,8 |]
 
-X:991
+X:995
 T:Ex. J.3, Lá♭
 N:Arpejos de sétima em duas oitavas: maj7, 7, m7 e m7♭5 sobre a mesma fundamental, sem parar. Dedilhado na subida.
 N:id s_arp_Ab
@@ -433,7 +433,7 @@ V:1
 V:2
 !2!_A,,!1!_C,!4!_E,!3!_G, !2!_A,!1!_C!4!_E!3!_G | !2!_A_G_E_C _A,_G,_E,_C, | !2!_A,,!1!_C,!4!D,!3!_G, !2!_A,!1!_C!4!D!3!_G | !2!_A_GD_C _A,_G,D,_C, | _A,,8 |]
 
-X:992
+X:996
 T:Ex. J.3, Ré♭
 N:Arpejos de sétima em duas oitavas: maj7, 7, m7 e m7♭5 sobre a mesma fundamental, sem parar. Dedilhado na subida.
 N:id s_arp_Db
@@ -451,7 +451,7 @@ V:1
 V:2
 !2!_D,,!1!_F,,!4!_A,,!3!_C, !2!_D,!1!_F,!4!_A,!3!_C | !2!_D_C_A,_F, _D,_C,_A,,_F,, | !2!_D,,!1!_F,,!4!G,,!3!_C, !2!_D,!1!_F,!4!G,!3!_C | !2!_D_CG,_F, _D,_C,G,,_F,, | _D,,8 |]
 
-X:993
+X:997
 T:Ex. J.3, Sol♭
 N:Arpejos de sétima em duas oitavas: maj7, 7, m7 e m7♭5 sobre a mesma fundamental, sem parar. Dedilhado na subida.
 N:id s_arp_Gb
@@ -469,7 +469,7 @@ V:1
 V:2
 !2!_G,,!1!A,,!4!_D,!3!_F, !2!_G,!1!A,!4!_D!3!_F | !2!_G_F_DA, _G,_F,_D,A,, | !2!_G,,!1!A,,!4!C,!3!_F, !2!_G,!1!A,!4!C!3!_F | !2!_G_FCA, _G,_F,C,A,, | _G,,8 |]
 
-X:994
+X:998
 T:Ex. J.3, Si
 N:Arpejos de sétima em duas oitavas: maj7, 7, m7 e m7♭5 sobre a mesma fundamental, sem parar. Dedilhado na subida.
 N:id s_arp_B
@@ -487,7 +487,7 @@ V:1
 V:2
 !5!B,,!4!D,!3!^F,!2!A, !1!B,!4!D!3!^F!2!A | !1!BA^FD B,A,^F,D, | !5!B,,!4!D,!3!F,!2!A, !1!B,!4!D!3!F!2!A | !1!BAFD B,A,F,D, | B,,8 |]
 
-X:995
+X:999
 T:Ex. J.3, Mi
 N:Arpejos de sétima em duas oitavas: maj7, 7, m7 e m7♭5 sobre a mesma fundamental, sem parar. Dedilhado na subida.
 N:id s_arp_E
@@ -505,7 +505,7 @@ V:1
 V:2
 !5!E,,!4!G,,!3!B,,!2!D, !1!E,!4!G,!3!B,!2!D | !1!EDB,G, E,D,B,,G,, | !5!E,,!4!G,,!3!_B,,!2!D, !1!E,!4!G,!3!_B,!2!D | !1!ED_B,G, E,D,_B,,G,, | E,,8 |]
 
-X:996
+X:1000
 T:Ex. J.3, Lá
 N:Arpejos de sétima em duas oitavas: maj7, 7, m7 e m7♭5 sobre a mesma fundamental, sem parar. Dedilhado na subida.
 N:id s_arp_A
@@ -523,7 +523,7 @@ V:1
 V:2
 !5!A,,!4!C,!3!E,!2!G, !1!A,!4!C!3!E!2!G | !1!AGEC A,G,E,C, | !5!A,,!4!C,!3!_E,!2!G, !1!A,!4!C!3!_E!2!G | !1!AG_EC A,G,_E,C, | A,,8 |]
 
-X:997
+X:1001
 T:Ex. J.3, Ré
 N:Arpejos de sétima em duas oitavas: maj7, 7, m7 e m7♭5 sobre a mesma fundamental, sem parar. Dedilhado na subida.
 N:id s_arp_D
@@ -541,7 +541,7 @@ V:1
 V:2
 !5!D,,!4!F,,!3!A,,!2!C, !1!D,!4!F,!3!A,!2!C | !1!DCA,F, D,C,A,,F,, | !5!D,,!4!F,,!3!_A,,!2!C, !1!D,!4!F,!3!_A,!2!C | !1!DC_A,F, D,C,_A,,F,, | D,,8 |]
 
-X:998
+X:1002
 T:Ex. J.3, Sol
 N:Arpejos de sétima em duas oitavas: maj7, 7, m7 e m7♭5 sobre a mesma fundamental, sem parar. Dedilhado na subida.
 N:id s_arp_G
@@ -559,7 +559,7 @@ V:1
 V:2
 !5!G,,!4!_B,,!3!D,!2!F, !1!G,!4!_B,!3!D!2!F | !1!GFD_B, G,F,D,_B,, | !5!G,,!4!_B,,!3!_D,!2!F, !1!G,!4!_B,!3!_D!2!F | !1!GF_D_B, G,F,_D,_B,, | G,,8 |]
 
-X:999
+X:1003
 T:Ex. J.4, Dó
 N:Os três arpejos diminutos. Cada um serve a quatro fundamentais.
 N:id s_ard_C
@@ -573,7 +573,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !5!C,,!4!_E,,!3!_G,,!2!A,, !1!C,!4!_E,!3!_G,!2!A, | !1!CA,_G,_E, C,A,,_G,,_E,, | C,,8 |]
 
-X:1000
+X:1004
 T:Ex. J.4, Dó♯
 N:Os três arpejos diminutos. Cada um serve a quatro fundamentais.
 N:id s_ard_Cs
@@ -587,7 +587,7 @@ V:1 clef=treble name="Mão direita"
 V:2 clef=bass name="Mão esquerda"
 !2!^C,,!1!E,,!4!G,,!3!_B,, !2!^C,!1!E,!4!G,!3!_B, | !2!^C_B,G,E, ^C,_B,,G,,E,, | ^C,,8 |]
 
-X:1001
+X:1005
 T:Ex. J.4, Ré
 N:Os três arpejos diminutos. Cada um serve a quatro fundamentais.
 N:id s_ard_D

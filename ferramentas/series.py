@@ -1,5 +1,6 @@
 """Séries de exercícios geradas nos 12 tons."""
-from partitura import Partitura
+from partitura import Partitura, parse_bar
+from fractions import Fraction
 from teoria import *
 import re
 _n = [0]
@@ -46,8 +47,43 @@ def setimas(ini):
         it.append((SOL[k], P('set', k, t=t, b=b, h=' | '.join(k + s for s, _ in T))))
     return 'Os cinco acordes de sétima sobre cada fundamental. Note que de um para o seguinte cai sempre pelo menos uma nota meio tom.', it
 
+def _grafia(orig, novo, h, k):
+    """acorde cuja cifra foi simplificada (F♭7 -> E7): as notas seguem a cifra nova. Tríade sobre 7(♯9,♭13): grafia da própria tríade"""
+    if not novo or not h: return novo
+    saida = []; ult = None; do = do_ = (4, 0)
+    for bo, bn, hc in zip(orig.split('|'), novo.split('|'), h.split('|')):
+        ev, do_ = parse_bar(bo, do_, 'grafia'); cs = hc.split(); tot = sum(e['len'] for e in ev)
+        ini = [Fraction(int(c.split('@')[1]) - 1, 4) if '@' in c else tot * j / len(cs) for j, c in enumerate(cs)]
+        pos = 0; toks = []; it = iter(ev)
+        for to, tn in zip(bo.split(), bn.split()):
+            if to in '{}': toks.append(tn); continue
+            e = next(it); c = ult
+            for a, x in zip(ini, cs):
+                if a <= pos and x != '%': c = x.split('@')[0]
+            pos += e['len']
+            if e['kind'] == 'n' and c:
+                r0 = re.match(r'[A-G](?:bb|##|b|#)?', c).group(0); g = L.index(r0[0].lower()); l0, a0 = rt('C'); l1, a1 = rt(k)
+                nl = L[(g + L.index(l1)) % 7]; na = (midi((*rt(r0), 4)) + PC[l1] + a1 - PC[nl] + 6) % 12 - 6; cru = (nl, na); simp = simples(cru, True)
+                muda = simp != cru; tri = None
+                if '#9,b13' in c and len(e['p']) == 3:
+                    b6 = grau(raiz(simp), 'b6')
+                    if abs(b6[1]) > 1: tri = [grau(raiz(simples(b6)), d) for d in ('1', '3', '5')]
+                velhas_ = iter(e['p'])
+                def troca(m):
+                    lo, _, _o = next(velhas_); alvo = midi((m.group(1), ACC[m.group(2) or ''], int(m.group(3))))
+                    if tri: p = next(x for x in tri if (PC[x[0]] + x[1] - alvo) % 12 == 0)
+                    elif muda:
+                        n = L[(L.index(simp[0]) + L.index(lo) - g) % 7]; p = simples((n, (alvo - PC[n] + 6) % 12 - 6))
+                    else: return m.group(0)
+                    return nome(next((*p, o) for o in range(9) if midi((*p, o)) == alvo))
+                m = re.match(r'[^/>\'_^~()]+', tn); tn = PIT.sub(troca, m.group(0)) + tn[m.end():]
+            toks.append(tn)
+        for x in cs:
+            if x != '%': ult = x.split('@')[0]
+        saida.append(' '.join(toks))
+    return ' | '.join(saida)
 def _tr(nome_, leg, t, h, b=None, l=None, key=True, desce=None, ordem=None, menor=False, lb=None, meter='4/4', limb=None, limt=None, bpl=8):
-    it = []
+    it = []; LB = limb if limb and limb != 'junto' else (38, 64)
     for k in (ordem or CICLO):
         def aj(x, lo, hi):
             if x is None: return None
@@ -55,12 +91,15 @@ def _tr(nome_, leg, t, h, b=None, l=None, key=True, desce=None, ordem=None, meno
             def cen(y):
                 m = [midi((a, ACC[q or ''], int(o))) for a, q, o in PIT.findall(y)]; return (max(0, lo - min(m)) + max(0, max(m) - hi), abs((min(m) + max(m)) / 2 - (lo + hi) / 2))
             return min(c, key=cen)
-        tt = aj(t, *(limt or (58, 84))); bb = aj(b, *(limb or (38, 64)))
+        tt = aj(t, *(limt or (58, 84))); bb = aj(b, *(LB))
         kk = k if key else 'C'
         if menor and key: kk = {'Db':'C#','Gb':'F#','Ab':'G#'}.get(k, k) + 'm'
         kr = {'Db':'C#','Gb':'F#','Ab':'G#'}.get(k, k) if menor else k
         if kr != k:
-            tt = aj_k(t, kr, limt or (58, 84)); bb = aj_k(b, kr, limb or (38, 64))
+            tt = aj_k(t, kr, limt or (58, 84)); bb = aj_k(b, kr, LB)
+        if limb == 'junto':                              # as mãos andam coladas (drop 2): a esquerda transpõe com a direita
+            bb = next(x for x in (transpor(b, kr, z) for z in (False, True) if transpor(t, kr, z) == tt))
+        tt = _grafia(t, tt, h, kr); bb = _grafia(b, bb, h, kr)
         it.append((SOL[kr], P(nome_, k, key=kk, t=tt, b=bb, h=transpor_cifra(h, kr) if h else None, l=l, lb=lb, meter=meter, bpl=bpl)))
     return leg, it
 def aj_k(x, k, lim):
@@ -72,7 +111,7 @@ def aj_k(x, k, lim):
 
 def linha(nome_, leg, h, t='', b='', l='', key='1', menor='0', limt='', limb='', meter='4/4', lb=''):
     """transpõe uma frase escrita em dó para os 12 tons"""
-    g = lambda s: tuple(map(int, s.split(','))) if s else None
+    g = lambda s: s if s == 'junto' else tuple(map(int, s.split(','))) if s else None
     return _tr(nome_, leg, t or None, h or None, b or None, l or None, key == '1', None, None, menor == '1', lb or None, meter, g(limb), g(limt))
 
 def escala12(nome_, leg, esc, cif='', ini='0', fim='12', baixo='1'):

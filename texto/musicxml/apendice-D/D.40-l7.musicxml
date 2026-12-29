@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
 <score-partwise version="4.0">
-<work><work-title>Ex. D.56</work-title></work>
-<movement-title>Semana 56. Shells e linha.</movement-title>
-<identification><source>Piano Jazz do Zero, Ex. D.56</source><miscellaneous><miscellaneous-field name="id">l7</miscellaneous-field><miscellaneous-field name="aviso-1">No áudio as colcheias soam com swing; aqui estão escritas iguais.</miscellaneous-field></miscellaneous></identification>
+<work><work-title>Ex. D.40</work-title></work>
+<movement-title>Semana 40. Shells e linha.</movement-title>
+<identification><source>Piano Jazz do Zero, Ex. D.40</source><miscellaneous><miscellaneous-field name="id">l7</miscellaneous-field><miscellaneous-field name="aviso-1">No áudio as colcheias soam com swing; aqui estão escritas iguais.</miscellaneous-field></miscellaneous></identification>
 <part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list>
 <part id="P1">
 <measure number="1">

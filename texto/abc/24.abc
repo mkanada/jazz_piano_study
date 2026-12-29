@@ -28,7 +28,7 @@ Q:"Swing" 1/4=116
 %%score {1 | 2}
 K:C
 V:1 clef=treble name="Mão direita"
-"C6"[EGAc]2 [F_ABd]2 [G=Ace]4 | [Aceg]2 [GAce]2 [F_ABd]2 [EG=Ac]2 | "Dm7"[FAcd]2 [FGBd]2 "G7"[F_ABd]4 | "C6"[EGAc]8 |]
+"C6"[EGAc]2 [F_ABd]2 [G=Ace]4 | [Aceg]2 [GAce]2 [F_ABd]2 [EG=Ac]2 | "Dm7"[FAcd]2 "G7"[FGBd]2 [F_ABd]4 | "C6"[EGAc]8 |]
 V:2 clef=bass name="Mão esquerda"
 C2 D2 E4 | G2 E2 D2 C2 | D2 D2 D4 | C8 |]
 
@@ -156,7 +156,7 @@ K:Gb
 V:1 clef=treble name="Mão direita"
 "Gb6"[B,DG]4 "Abdim7"[C=DA]4 | "Gb6"[DEB]4 "Abdim7"[=DFc]4 | "Gb6"[EGd]8 | [EGd]4 z4 |]
 V:2 clef=bass name="Mão esquerda"
-E4 F4 | G4 A4 | B8 | B4 z4 |]
+E,4 F,4 | G,4 A,4 | B,8 | B,4 z4 |]
 
 X:425
 T:Ex. 24.5, Si
@@ -426,7 +426,7 @@ K:Gm
 V:1 clef=treble name="Mão direita"
 "Gm6"[B,DG]4 "Adim7"[CEA]4 | "Gm6"[D=EB]4 "Adim7"[_E^Fc]4 | "Gm6"[=EGd]8 | [=EGd]4 z4 |]
 V:2 clef=bass name="Mão esquerda"
-=E4 ^F4 | G4 A4 | B8 | B4 z4 |]
+=E,4 ^F,4 | G,4 A,4 | B,8 | B,4 z4 |]
 
 X:444
 T:Ex. 24.9
@@ -444,7 +444,7 @@ C4 D4 | E4 _C4 | C4 =A,4 | C8 |]
 
 X:445
 T:Ex. 24.10
-N:Blocos com oitava e quinta sobre blues em fá. As mãos atacam juntas.
+N:Blocos em oitava, com uma nota no meio, sobre blues em fá. No B♭7, o meio (ré) forma um trítono com o lá♭. As mãos atacam juntas.
 N:id c24g
 N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
 M:4/4

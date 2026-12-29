@@ -2,7 +2,7 @@
 <!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
 <score-partwise version="4.0">
 <work><work-title>Ex. C.15, Si</work-title></work>
-<movement-title>Blues de jazz com rootless.</movement-title>
+<movement-title>Blues de jazz com rootless. O m7♭5 do compasso 8 guarda a fundamental, como no capítulo 14.</movement-title>
 <identification><source>Piano Jazz do Zero, Ex. C.15</source><miscellaneous><miscellaneous-field name="id">s_cdo_B</miscellaneous-field></miscellaneous></identification>
 <part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list>
 <part id="P1">
@@ -50,15 +50,15 @@
 </measure>
 <measure number="6">
 <harmony><root><root-step>F</root-step></root><kind text="dim7">diminished-seventh</kind><staff>1</staff></harmony>
-<note><pitch><step>G</step><alter>1</alter><octave>3</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><accidental>sharp</accidental><staff>1</staff></note>
-<note><chord/><pitch><step>B</step><octave>3</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><staff>1</staff></note>
+<note><pitch><step>A</step><alter>-1</alter><octave>3</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><accidental>flat</accidental><staff>1</staff></note>
+<note><chord/><pitch><step>C</step><alter>-1</alter><octave>4</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><accidental>flat</accidental><staff>1</staff></note>
 <note><chord/><pitch><step>D</step><octave>4</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><staff>1</staff></note>
 <note><chord/><pitch><step>F</step><octave>4</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><accidental>natural</accidental><staff>1</staff></note>
 </measure>
 <measure number="7">
 <print new-system="yes"/>
 <harmony><root><root-step>B</root-step></root><kind text="7">dominant</kind><staff>1</staff></harmony>
-<note><pitch><step>A</step><octave>3</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><staff>1</staff></note>
+<note><pitch><step>A</step><octave>3</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><accidental>natural</accidental><staff>1</staff></note>
 <note><chord/><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><accidental>sharp</accidental><staff>1</staff></note>
 <note><chord/><pitch><step>D</step><alter>1</alter><octave>4</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><accidental>sharp</accidental><staff>1</staff></note>
 <note><chord/><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><accidental>sharp</accidental><staff>1</staff></note>

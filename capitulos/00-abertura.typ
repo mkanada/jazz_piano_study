@@ -69,7 +69,7 @@ O jazz costuma ser apresentado como uma montanha de teoria. Na prática, um pian
 - *Parte 3, Voicings e improvisação.* _Rootless_, escalas, frases, acompanhamento, baixo e formas.
 - *Parte 4, Harmonia avançada e estilos.* Substituições, dominantes alteradas, blocos, modal, bossa, choro e baladas.
 - *Parte 5, Música e rotina.* Repertório arranjado, plano de 24 meses e método para tirar solos de ouvido.
-- *Apêndices.* Dicionários de acordes e de escalas, caderno dos 12 tons, leituras à primeira vista (uma por semana), treino de ouvido, treinos de teoria com respostas, glossário, discografia, fontes, técnica com dedilhado e faixas de acompanhamento.
+- *Apêndices.* Dicionários de acordes e de escalas, caderno dos 12 tons, leituras à primeira vista (uma por semana, a partir da terceira), treino de ouvido, treinos de teoria com respostas, glossário, discografia, fontes, técnica com dedilhado e faixas de acompanhamento.
 
 == Como estudar cada capítulo
 
@@ -118,7 +118,7 @@ Esta é a lista do que um pianista de jazz precisa saber, na ordem em que o livr
   [4], [Intervalos e tríades], [Matéria-prima de todo acorde], [2],
   [5], [Coordenação e primeiras músicas], [Duas mãos com funções diferentes], [2–3],
   [6], [Swing], [O sotaque; sem ele, notas certas soam erradas], [3],
-  [7], [Acordes de sétima e cifras], [O vocabulário harmônico mínimo], [3–4],
+  [7], [Acordes de sétima e cifras], [O vocabulário harmônico mínimo], [4],
   [8], [Escuta e história], [Modelo de som na cabeça], [sempre],
   [9], [_Shells_ e notas-guia], [Primeiro acompanhamento profissional], [4],
   [10], [ii–V–I maior], [A progressão mais comum do repertório], [4–5],
@@ -128,9 +128,9 @@ Esta é a lista do que um pianista de jazz precisa saber, na ordem em que o livr
   [14], [_Rootless voicings_], [O som "moderno" da mão esquerda], [7–8],
   [15], [Escalas e acordes], [Quais notas combinam, e por quê], [8–9],
   [16], [Pentatônicas], [Frases abertas e seguras], [9],
-  [17], [Improvisação melódica], [Motivo, espaço, nota-alvo], [9–11],
+  [17], [Improvisação melódica], [Motivo, espaço, nota-alvo], [10–11],
   [18], [Linguagem bebop], [Cromatismo com direção], [11–13],
-  [19], [Acompanhamento (_comping_)], [O que você faz em 80% do tempo num grupo], [8–12],
+  [19], [Acompanhamento (_comping_)], [O que você faz em 80% do tempo num grupo], [10–12],
   [20], [Baixo: _walking_ e _stride_], [Tocar sozinho sem banda], [12–14],
   [21], [Rhythm changes e formas], [Segunda forma mais tocada depois do blues], [13–14],
   [22], [Substituições], [Variar a harmonia com lógica], [14–15],
@@ -139,7 +139,7 @@ Esta é a lista do que um pianista de jazz precisa saber, na ordem em que o livr
   [25], [Jazz modal e quartas], [O som dos anos 1960], [17–18],
   [26], [Valsa, bossa, samba, choro], [Ritmos fora do swing; a ponte com o Brasil], [18–19],
   [27], [Baladas e rearmonização], [Som, pedal e bom gosto], [20–21],
-  [28], [Introduções, finais e grupo], [Tocar com gente], [21–22],
-  [29], [Repertório], [Dezesseis peças completas], [5–24],
+  [28], [Introduções, finais e grupo], [Tocar com gente], [22],
+  [29], [Repertório], [Dezesseis peças completas], [4–24],
   [30], [Rotina e transcrição], [O método que continua depois do livro], [sempre],
 )]

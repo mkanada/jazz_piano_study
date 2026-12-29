@@ -7,7 +7,9 @@ A regra da leitura: escolha um andamento em que consiga *não parar nunca*. Erro
 + *Nos outros dias (3 min).* Releia as das semanas anteriores, uma vez cada. Volte à mesma só depois de um mês.
 + *Depois.* Só então ouça o áudio e compare.
 
-Os blocos acompanham os capítulos. O último trecho de cada bloco é mais longo que os outros. Exceto esses doze, os trechos foram *compostos por regra*, com um programa: notas do acorde nos tempos fortes e graus conjuntos entre elas. São material de leitura, não de repertório.
+*Quando começar.* Na terceira semana de estudo, com o capítulo 2, que ensina a pauta. As semanas daqui contam a partir dela. Nas quatro primeiras leituras, toque uma mão de cada vez e só junte as duas se sobrar atenção.
+
+Os blocos acompanham os capítulos. O último trecho de cada um dos doze primeiros blocos foi escrito à mão. Os outros noventa e dois foram *compostos por regra*, com um programa: notas do acorde nos tempos fortes e graus conjuntos entre elas. São material de leitura, não de repertório.
 
 == Uma posição, notas longas
 
@@ -99,7 +101,7 @@ t: g4/4 b4 d5 b4 | c5 a4 f#4/2 | g4/4 b4 d5 g5 | f#5/2 d5 | e5/4 c5 a4 c5 | d5 b
 b: g3/1 | d3 | g3 | d3 | c3 | g3 | d3 | g2
 @@
 
-== Colcheias, dois e três tempos
+== Colcheias em três tempos
 
 _Meses 5 e 6._ As colcheias andam por grau. Leia grupos, não notas soltas.
 
@@ -183,10 +185,10 @@ c: Semana 31.
 t: c5/4. b4/8~ b4/8 a4/8 g4/4 | a4/8 b4/8 r/8 c5/8 b4/4 r/4 | g4/4. f4/8~ f4/8 e4/8 d4/4 | r/8 e4/8 f4/8 g4/8 f4/4 e4/4 | c4/4. d4/8~ d4/8 e4/8 f4/4 | e4/2 r/2
 b: c3+e3/2 a2+g3/2 | d3+f3/2 g2+f3/2 | c3+e3/2 a2+g3/2 | d3+f3/2 g2+f3/2 | c3+e3/1 | c3+e3/1
 @@
-@@p l4 bpl=4 key=C
-c: Semana 32. Colcheias por grau.
-t: e4/8 f4 g4 a4 g4/4 e4 | f4/8 e4 d4 e4 f4/2 | g4/8 a4 b4 c5 b4/4 g4 | a4/2 g4 | c5/8 b4 a4 g4 a4/4 f4 | g4/8 f4 e4 d4 e4/2 | d4/8 e4 f4 a4 g4/4 b3 | c4/1
-b: c3+g3/1 | d3+a3 | e3+g3 | f3/2 g3 | a3/1 | c3+g3 | f3/2 g3 | c3/1
+@@p l6 bpl=4 key=C tempo="Swing"
+c: Semana 32. Contratempos.
+t: g4/4 r/8 a4 r c5 a4/4 | r/8 g4 e4/4 r/2 | f4/4 r/8 a4 r d5 c5/4 | r/8 b4 g4/4 r/2 | c5/4 r/8 a4 r g4 e4/4 | r/8 a4 g4/4 r/2 | f4/8 e4 d4 b3 r d4 f4/4 | e4/2 r
+b: c3+a3/1 | c3+a3 | d3+c4 | g2+f3 | c3+a3 | c3+a3 | d3+c4/2 g2+f3 | c3+a3/2 r
 @@
 
 == ii–V–I com shells
@@ -228,10 +230,10 @@ c: Semana 39.
 t: a4/8 b4/8 c#5/8 d5/8 d#5/8 e5/8 d#5/4 | r/8 c#5/8 b4/8 a4/8 g4/4 f#4/4 | f#4/8 e4/8 d4/8 e4/8 f#4/8 e4/8 d#4/4 | d4/4 e4/8 d4/8 c#4/8 d4/8 e4/4 | f#4/8 g4/8 a4/8 b4/8 a4/8 g4/8 f#4/4 | d4/4 r/4 r/2
 b: d3+f#3/2 b2+a3/2 | e2+d3/2 a2+c#3/2 | d3+f#3/2 b2+a3/2 | e2+d3/2 a2+c#3/2 | d3+f#3/1 | d3+f#3/1
 @@
-@@p l5 bpl=4 key=Dm
-c: Semana 40. Menor, com dó♯ e pontuadas.
-t: d4/4. e4/8 f4/4 a4 | g4/4. f4/8 e4/2 | f4/4. g4/8 a4/4 d5 | c#5/2 a4 | bb4/4. a4/8 g4/4 bb4 | a4/4. g4/8 f4/2 | e4/4 g4 c#4 e4 | d4/1
-b: d3/2 a3 | c3 g3 | d3 a3 | a2 e3 | g2 d3 | d3 a2 | a2 a2 | d3/1
+@@p l7 bpl=4 key=Bb tempo="Swing" h="Cm7 | F7 | Bbmaj7 | G7(b9) | Cm7 | F7 | Bb6 | %"
+c: Semana 40. Shells e linha.
+t: eb4/8 g4 bb4 d5 c5/4 bb4 | a4/8 c5 r g4 f4/2 | d4/8 f4 a4 c5 bb4/4 a4 | ab4/8 f4 r d4 b3/2 | r/8 c4 eb4 g4 bb4/4 g4 | a4/8 g4 f4 eb4 c4/4 a3 | bb3/8 d4 g4 f4~ f4/2 | r/1
+b: c3+bb3/1 | f3+a3 | bb2+a3 | g2+f3 | c3+bb3 | f2+eb3 | bb2+g3 | bb2+g3
 @@
 
 == Tons menores
@@ -273,10 +275,10 @@ c: Semana 47.
 t: f#4/8 e4/8 d4/8 c#4/8 d4/4 e4/4 | r/8 f#4/8 g4/8 a4/8 a#4/8 b4/8 c#5/4 | d5/8 e5/8 f#5/8 e5/8 d5/4 c#5/4 | b4/2. r/4
 b: b2+g#3/1 | c#3+b3/2 f#2+e3/2 | b2+d3/2 e2+d3/2 | b2+d3/1
 @@
-@@p l6 bpl=4 key=C tempo="Swing"
-c: Semana 48. Contratempos.
-t: g4/4 r/8 a4 r c5 a4/4 | r/8 g4 e4/4 r/2 | f4/4 r/8 a4 r d5 c5/4 | r/8 b4 g4/4 r/2 | c5/4 r/8 a4 r g4 e4/4 | r/8 a4 g4/4 r/2 | f4/8 e4 d4 b3 r d4 f4/4 | e4/2 r
-b: c3+a3/1 | c3+a3 | d3+c4 | g2+f3 | c3+a3 | c3+a3 | d3+c4/2 g2+f3 | c3+a3/2 r
+@@p l5 bpl=4 key=Dm
+c: Semana 48. Menor, com dó♯ e pontuadas.
+t: d4/4. e4/8 f4/4 a4 | g4/4. f4/8 e4/2 | f4/4. g4/8 a4/4 d5 | c#5/2 a4 | bb4/4. a4/8 g4/4 bb4 | a4/4. g4/8 f4/2 | e4/4 g4 c#4 e4 | d4/1
+b: d3/2 a3 | c3 g3 | d3 a3 | a2 e3 | g2 d3 | d3 a2 | a2 a2 | d3/1
 @@
 
 == Rootless na esquerda
@@ -318,10 +320,10 @@ c: Semana 55.
 t: r/4 c#5/8 d5/8 d#5/8 e5/8 f#5/4 | g5/8 a5/8 g5/8 f#5/8 g5/8 a5/8 g5/8 f#5/8 | r/4 g5/8 a5/8 f#5/8 d#5/8 c#5/4 | r/8 b4/8 a4/8 b4/8 c#5/8 d5/8 e5/4 | r/4 d5/8 c#5/8 b4/8 a4/8 g4/4 | f#4/2 r/2
 b: f#3+c#4+e4/2 a3+d#4+f#4/2 | g3+d4+f#4/2 g3+c#4+f#4/2 | f#3+c#4+e4/2 a3+d#4+f#4/2 | g3+d4+f#4/2 g3+c#4+f#4/2 | f#3+b3+e4/1 | f#3+b3+e4/1
 @@
-@@p l7 bpl=4 key=Bb tempo="Swing" h="Cm7 | F7 | Bbmaj7 | G7(b9) | Cm7 | F7 | Bb6 | %"
-c: Semana 56. Shells e linha.
-t: eb4/8 g4 bb4 d5 c5/4 bb4 | a4/8 c5 r g4 f4/2 | d4/8 f4 a4 c5 bb4/4 a4 | ab4/8 f4 r d4 b3/2 | r/8 c4 eb4 g4 bb4/4 g4 | a4/8 g4 f4 eb4 c4/4 a3 | bb3/8 d4 g4 f4~ f4/2 | r/1
-b: c3+bb3/1 | f3+a3 | bb2+a3 | g2+f3 | c3+bb3 | f2+eb3 | bb2+g3 | bb2+g3
+@@p l10 bpl=4 key=F tempo="Swing" h="Gm7 C7 | Am7 D7(b9) | Gm7 C7alt | Fmaj7"
+c: Semana 56. ii–Vs em um compasso.
+t: bb4/8 d5 f5 d5 e5 c5 bb4 g4 | a4 c5 e5 c5 eb5 c5 a4 f#4 | g4 bb4 d5 f5 e5 eb5 db5 bb4 | a4/4. c5/8 e5/4^ r
+b: f3+bb3+d4/2 e3+bb3+d4 | g3+c4+e4 f#3+c4+eb4 | f3+bb3+d4 e3+ab3+bb3+eb4 | e3+a3+c4/1
 @@
 
 == Bossa e antecipações
@@ -453,10 +455,10 @@ c: Semana 79.
 t: r/8 b4/8 a4/8 g#4/8 f#4/8 e4/8 f#4/4 | g#4/4 a4/8 b4/8 c#5/8 d5/8 f5/4 | r/8 f#5/8 g#5/8 e5/8 d5/8 c#5/8 b4/4 | c#5/2. r/4
 b: d#3+a3+c#4/4. d#3+a3+c#4/8 r/2 | f#3+b3+d4/4 r/4 e#3+b3+d4/4 r/4 | e3+a3+c#4/4 r/4 d3+a3+c#4/4 r/4 | d#3+a3+c#4/4. d#3+a3+c#4/8 r/2
 @@
-@@p l10 bpl=4 key=F tempo="Swing" h="Gm7 C7 | Am7 D7(b9) | Gm7 C7alt | Fmaj7"
-c: Semana 80. ii–Vs em um compasso.
-t: bb4/8 d5 f5 d5 e5 c5 bb4 g4 | a4 c5 e5 c5 eb5 c5 a4 f#4 | g4 bb4 d5 f5 e5 eb5 db5 bb4 | a4/4. c5/8 e5/4^ r
-b: f3+bb3+d4/2 e3+bb3+d4 | g3+c4+e4 f#3+c4+eb4 | f3+bb3+d4 e3+ab3+bb3+eb4 | e3+a3+c4/1
+@@p l4 bpl=4 key=E
+c: Semana 80. Colcheias por grau, com quatro sustenidos.
+t: g#4/8 a4 b4 c#5 b4/4 g#4 | a4/8 g#4 f#4 g#4 a4/2 | b4/8 c#5 d#5 e5 d#5/4 b4 | c#5/2 b4 | e5/8 d#5 c#5 b4 c#5/4 a4 | b4/8 a4 g#4 f#4 g#4/2 | f#4/8 g#4 a4 c#5 b4/4 d#4 | e4/1
+b: e3+b3/1 | f#3+c#4 | g#3+b3 | a3/2 b3 | c#4/1 | e3+b3 | a3/2 b3 | e3/1
 @@
 
 == Semicolcheias: choro

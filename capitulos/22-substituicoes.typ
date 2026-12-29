@@ -10,7 +10,7 @@ Qualquer acorde da tonalidade pode ganhar o *seu próprio V7*. Em dó: A7 empurr
 
 @@p c22a bpl=4 key=C h="Cmaj7 | Am7 | Dm7 | G7 | Cmaj7 | A7 | Dm7 | G7"
 c: A mesma volta sem e com dominante secundária. A diferença é uma nota: dó vira dó♯.
-t: b3+e4+g4/1 | c4+e4+g4 | c4+f4+a4 | b3+f4+a4 | b3+e4+g4 | c#4+e4+g4 | c4+f4+a4 | b3+f4+g4
+t: b3+e4+g4/1 | c4+e4+g4 | c4+f4+a4 | b3+f4+a4 | b3+e4+g4 | c#4+e4+g4 | c4+f4+a4 | b3+f4+a4
 b: c3/1 | a2 | d3 | g2 | c3 | a2 | d3 | g2
 @@
 
@@ -75,10 +75,10 @@ Em dó maior, você pode pegar acordes de dó *menor*. Os mais usados:
 
 Vizinho desses, mas de outra família, é o *D♭maj7* (♭II) antes do acorde final. Ele não pertence a dó menor, onde o ré é natural: vem do modo *frígio*, e a harmonia clássica o chama de _napolitano_.
 
-@@p c22g bpl=4 key=C h="Fmaj7 | Fm7 Bb7 | Em7 A7 | Dm7 G7 | Cmaj7 | Abmaj7 | Dbmaj7 | Cmaj7" tempo="Swing lento"
+@@p c22g bpl=4 key=C h="Fmaj7 | Fm7 Bb7 | Em7 A7(b9) | Dm7 G7 | Cmaj7 | Abmaj7 | Dbmaj7 | Cmaj7" tempo="Swing lento"
 c: Oito compassos com empréstimos: a queda fá maior–fá menor, o A♭maj7 emprestado de dó menor e, por fim, o ♭II (D♭maj7).
 t: a4/4 c5 e5/2 | eb5/4. d5/8 c5/4 ab4 | b4/2 bb4/4 a4 | a4/4. g4/8 f4/4 d4 | e4/2. g4/4 | c5/4. bb4/8 g4/4 eb4 | f4/2. ab4/4 | g4/1
-b: f3+a3+c4+e4/1 | f3+ab3+c4/2 d3+ab3+c4 | d3+g3+b3 c#3+g3+b3 | c3+f3+a3 b2+f3+a3 | c3+e3+b3/1 | ab2+g3+c4w | db3+f3+c4 | c3+e3+b3
+b: f3+a3+c4+e4/1 | f3+ab3+c4/2 d3+ab3+c4 | d3+g3+b3 c#3+g3+bb3 | c3+f3+a3 b2+f3+a3 | c3+e3+b3/1 | ab2+g3+c4w | db3+f3+c4 | c3+e3+b3
 @@
 
 == Ciclos de terças: uma espiada
