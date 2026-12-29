@@ -1,0 +1,250 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 16
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:272
+T:Ex. 16.1
+N:As mesmas cinco notas, dois pontos de partida.
+N:id c16a
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Cmaj7"CDEG AcAG | "Am7"Acde gedc |]
+w: 1 2 3 5 6 1 6 5 | 1 b3 4 5 b7 5 4 b3
+
+X:273
+T:Ex. 16.2, Dó
+N:Pentatônica menor nos 12 tons.
+N:id s_c16b_C
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Cm7"C_EFG _Bc_BG | F_E C6 |]
+
+X:274
+T:Ex. 16.2, Fá
+N:Pentatônica menor nos 12 tons.
+N:id s_c16b_F
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Fm7"F_A_Bc _ef_ec | _B_A F6 |]
+
+X:275
+T:Ex. 16.2, Si♭
+N:Pentatônica menor nos 12 tons.
+N:id s_c16b_Bb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Bbm7"_B,_D_EF _A_B_AF | _E_D _B,6 |]
+
+X:276
+T:Ex. 16.2, Mi♭
+N:Pentatônica menor nos 12 tons.
+N:id s_c16b_Eb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Ebm7"_E_G_A_B _d_e_d_B | _A_G _E6 |]
+
+X:277
+T:Ex. 16.2, Sol♯
+N:Pentatônica menor nos 12 tons.
+N:id s_c16b_Gs
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"G#m7"^GB^c^d ^f^g^f^d | ^cB ^G6 |]
+
+X:278
+T:Ex. 16.2, Dó♯
+N:Pentatônica menor nos 12 tons.
+N:id s_c16b_Cs
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"C#m7"^CE^F^G B^cB^G | ^FE ^C6 |]
+
+X:279
+T:Ex. 16.2, Fá♯
+N:Pentatônica menor nos 12 tons.
+N:id s_c16b_Fs
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"F#m7"^FAB^c e^fe^c | BA ^F6 |]
+
+X:280
+T:Ex. 16.2, Si
+N:Pentatônica menor nos 12 tons.
+N:id s_c16b_B
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Bm7"B,DE^F ABA^F | ED B,6 |]
+
+X:281
+T:Ex. 16.2, Mi
+N:Pentatônica menor nos 12 tons.
+N:id s_c16b_E
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Em7"EGAB dedB | AG E6 |]
+
+X:282
+T:Ex. 16.2, Lá
+N:Pentatônica menor nos 12 tons.
+N:id s_c16b_A
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Am7"A,CDE GAGE | DC A,6 |]
+
+X:283
+T:Ex. 16.2, Ré
+N:Pentatônica menor nos 12 tons.
+N:id s_c16b_D
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Dm7"DFGA cdcA | GF D6 |]
+
+X:284
+T:Ex. 16.2, Sol
+N:Pentatônica menor nos 12 tons.
+N:id s_c16b_G
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Gm7"G_Bcd fgfd | c_B G6 |]
+
+X:285
+T:Ex. 16.3
+N:O mesmo desenho em ré menor, lá menor e mi menor sobre Dm7. A cor cresce.
+N:id c16c
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"DFGA cAGF | Acde gedc | EGAB dBAG |]
+V:2 clef=bass name="Mão esquerda"
+[D,C]8 | [D,C]8 | [D,C]8 |]
+
+X:286
+T:Ex. 16.4
+N:ii–V–I com pentatônicas: lá menor, si♭ menor, si menor. A mão sobe de meio em meio tom.
+N:id c16d
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"Acde gedc | "G7alt"_B_d_ef _af_e_d | "Cmaj7"Bde^f a^fed | B8 |]
+V:2 clef=bass name="Mão esquerda"
+[F,A,CE]8 | [F,_A,B,_E]8 | [E,G,B,D]8 | [E,G,B,D]8 |]
+
+X:287
+T:Ex. 16.5
+N:Grupos de três colcheias em 4/4: o acento caminha.
+N:id c16e
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"!>!AGF!>!G FD!>!FD | C!>!DFG !>!Acd!>!c | AG!>!AG F!>!GFD | F2 D6 |]
+V:2 clef=bass name="Mão esquerda"
+[D,A,]8 | [D,A,]8 | [D,A,]8 | [D,A,]8 |]
+
+X:288
+T:Ex. 16.6
+N:Ré menor pentatônica em saltos.
+N:id c16f
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Modal, com swing" 1/4=126
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"DGFA GcAd | cfdg fagd | fcdA cGAF | GDFC D4 |]
+V:2 clef=bass name="Mão esquerda"
+[D,,A,,]8 | [D,,A,,]8 | [D,,A,,]8 | [D,,A,,]8 |]
+
+X:289
+T:Ex. 16.7
+N:Uma ideia dentro, a mesma meio tom acima, e a volta.
+N:id c16g
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Modal, com swing" 1/4=126
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"dcAG A2 c2 | _e_d_B_A _B2 _d2 | dcAG F2 G2 | D8 |]
+V:2 clef=bass name="Mão esquerda"
+[D,,A,,]8 | [D,,A,,]8 | [D,,A,,]8 | [D,,A,,]8 |]
+
+X:290
+T:Ex. 16.8
+N:"Cinco Dedos", blues menor original em pentatônicas.
+N:id c16h
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 126" 1/4=126
+%%score {1 | 2}
+K:Dm
+V:1 clef=treble name="Mão direita"
+"Dm7"z A cd z f dc | A2 GA- A4 | z A cd z f gf | d4 z4 |
+V:2 clef=bass name="Mão esquerda"
+[D,,A,,]4 [F,C]3 [E,-=B,-] | [E,=B,]8 | [D,,A,,]4 [F,C]3 [E,-=B,-] | [E,=B,]8 |
+V:1
+"Gm7"z d fg z b gf | d2 cd- d4 | "Dm7"AGFG FDFD | C2 D2 z4 |
+V:2
+[G,,D,]4 [B,F]3 [A,-E-] | [A,E]8 | [D,,A,,]4 [F,C]3 [E,-=B,-] | [E,=B,]8 |
+V:1
+"Em7b5"EGBd B2 G2 | "A7alt"c_efg bgf_e | "Dm7"d2 Ac AGFA | D4 z4 |]
+V:2
+[E,D]8 | [G,^CF]8 | [D,,A,,]4 [F,C]3 [E,-=B,-] | [E,=B,]8 |]

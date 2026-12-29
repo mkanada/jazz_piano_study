@@ -1,0 +1,488 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 18
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:311
+T:Ex. 18.1
+N:Mixolídia comum e bebop dominante descendo. No segundo compasso, os tempos são 1, ♭7... ouça como fica firme.
+N:id c18a
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"G7"!5!g!4!f!3!e!2!d !1!c!3!B!2!A!1!G | "G7"!5!g!4!^f!3!=f!2!e !1!d!3!c!2!B!1!A |]
+w: 1 b7 6 5 4 3 2 1 | 1 7 b7 6 5 4 3 2
+
+X:312
+T:Ex. 18.2, Dó
+N:Bebop dominante nos 12 tons, uma oitava, subindo e descendo.
+N:id s_c18b_C
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"C7"CDEF GA_B=B | cB_BA GFED | C8 |]
+
+X:313
+T:Ex. 18.2, Fá
+N:Bebop dominante nos 12 tons, uma oitava, subindo e descendo.
+N:id s_c18b_F
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"F7"FGA_B cd_e=e | fe_ed c_BAG | F8 |]
+
+X:314
+T:Ex. 18.2, Si♭
+N:Bebop dominante nos 12 tons, uma oitava, subindo e descendo.
+N:id s_c18b_Bb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Bb7"_B,CD_E FG_A=A | _BA_AG F_EDC | _B,8 |]
+
+X:315
+T:Ex. 18.2, Mi♭
+N:Bebop dominante nos 12 tons, uma oitava, subindo e descendo.
+N:id s_c18b_Eb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Eb7"_EFG_A _Bc_d=d | _ed_dc _B_AGF | _E8 |]
+
+X:316
+T:Ex. 18.2, Lá♭
+N:Bebop dominante nos 12 tons, uma oitava, subindo e descendo.
+N:id s_c18b_Ab
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Ab7"_A_Bc_d _ef_g=g | _ag_gf _e_dc_B | _A8 |]
+
+X:317
+T:Ex. 18.2, Ré♭
+N:Bebop dominante nos 12 tons, uma oitava, subindo e descendo.
+N:id s_c18b_Db
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Db7"_D_EF_G _A_B_c=c | _dc_c_B _A_GF_E | _D8 |]
+
+X:318
+T:Ex. 18.2, Sol♭
+N:Bebop dominante nos 12 tons, uma oitava, subindo e descendo.
+N:id s_c18b_Gb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Gb7"_G_A_B_c _d_e_f=f | _gf_f_e _d_c_B_A | _G8 |]
+
+X:319
+T:Ex. 18.2, Si
+N:Bebop dominante nos 12 tons, uma oitava, subindo e descendo.
+N:id s_c18b_B
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"B7"B,^C^DE ^F^GA^A | B^A=A^G ^FE^D^C | B,8 |]
+
+X:320
+T:Ex. 18.2, Mi
+N:Bebop dominante nos 12 tons, uma oitava, subindo e descendo.
+N:id s_c18b_E
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"E7"E^F^GA B^cd^d | e^d=d^c BA^G^F | E8 |]
+
+X:321
+T:Ex. 18.2, Lá
+N:Bebop dominante nos 12 tons, uma oitava, subindo e descendo.
+N:id s_c18b_A
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"A7"A,B,^CD E^FG^G | A^G=G^F ED^CB, | A,8 |]
+
+X:322
+T:Ex. 18.2, Ré
+N:Bebop dominante nos 12 tons, uma oitava, subindo e descendo.
+N:id s_c18b_D
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"D7"DE^FG ABc^c | d^c=cB AG^FE | D8 |]
+
+X:323
+T:Ex. 18.2, Sol
+N:Bebop dominante nos 12 tons, uma oitava, subindo e descendo.
+N:id s_c18b_G
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"G7"GABc def^f | g^f=fe dcBA | G8 |]
+
+X:324
+T:Ex. 18.3
+N:Escala de sexta diminuta harmonizada: C6 e Ddim7 em inversões sucessivas.
+N:id c18c
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"C6"[CEGA]4 "Ddim7"[DF_AB]4 | "C6"[EGAc]4 "Ddim7"[F_ABd]4 | "C6"[GAce]4 "Ddim7"[_ABdf]4 | "C6"[Aceg]4 "Ddim7"[Bdf_a]4 |]
+
+X:325
+T:Ex. 18.4
+N:As quatro peças em uma frase. Encontre cada uma antes de tocar.
+N:id c18d
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"FAce dcBA | "G7(b9)"_ABdf _agdf | "Cmaj7"ecA^F G2 E2 | z8 |]
+V:2 clef=bass name="Mão esquerda"
+[D,C]8 | [G,B,]8 | [C,B,]8 | [C,B,]8 |]
+
+X:326
+T:Ex. 18.5
+N:Frases 1 a 4: ii–V em um compasso. Dedilhado possível para a direita.
+N:id c18e
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"!4!d!3!^c!2!=c!1!A "G7"!4!B!3!G!2!F!1!D | "Cmaj7"!2!E3 !4!G- G4 |
+V:2 clef=bass name="Mão esquerda"
+[F,CE]4 [F,B,E]4 | [E,B,D]8 |
+V:1
+"Dm7"!4!f!3!e!2!d!1!c "G7"!4!B!3!A!2!G!1!F | "Cmaj7"!2!E!1!G!2!B!4!d !3!c2 z2 |
+V:2
+[F,CE]4 [F,B,E]4 | [E,B,D]8 |
+V:1
+"Dm7"!1!A!2!c!4!e!2!c "G7"!5!d!4!B!2!G!1!F | "Cmaj7"!2!^F!3!G !1!E2 z4 |
+V:2
+[F,CE]4 [F,B,E]4 | [E,B,D]8 |
+V:1
+"Dm7"!3!F!2!E!3!F!5!A "G7(b9)"!4!_A!3!F!2!D!1!B, | "Cmaj7"!1!C!2!E!3!G!5!B !^!!4!A2 z2 |]
+V:2
+[D,C]4 [G,,F,]4 | [E,B,D]8 |]
+
+X:327
+T:Ex. 18.6
+N:Frases 5 a 8: ii–V–I em quatro compassos.
+N:id c18f
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"z A ^GA cedc | "G7"Bdfa g^f=fd | "Cmaj7"ecGA B2 G2 | z8 |
+V:2 clef=bass name="Mão esquerda"
+[F,CE]8 | [F,B,E]8 | [E,B,D]8 | z8 |
+V:1
+"Dm7"DFAc ecAF | "G7(b9)"_ABdf _agfd | "Cmaj7"f^dec G2 E2 | z8 |
+V:2
+[F,CE]8 | [F,_A,B,D]8 | [E,B,D]8 | z8 |
+V:1
+"Dm7"cB_BA FAce | "G7alt"_e_dB_B _AGF_E | "Cmaj7"DEGB d2 B2 | z8 |
+V:2
+[F,CE]8 | [F,_A,B,_E]6 z2 | [E,B,]8 | z8 |
+V:1
+"Dm7"fagf efdc | "G7"BAGF AGFD | "Cmaj7"EF^FG BA !^!G2 | z8 |]
+V:2
+[F,CE]8 | [F,B,E]8 | [E,B,D]8 | z8 |]
+
+X:328
+T:Ex. 18.7
+N:Frases 9 a 12: em menor.
+N:id c18g
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:Cm
+V:1 clef=treble name="Mão direita"
+"Dm7b5"cAFD "G7(b9)"=B,DFA | "Cm6"GE C2 z4 |
+V:2 clef=bass name="Mão esquerda"
+[D,C]4 [G,,F,]4 | [E,G,=A,D]8 |
+V:1
+"Dm7b5"FGAc "G7(b9)"=Bdfa | "Cm6"gecd !^!e2 z2 |
+V:2
+[F,A,CD]4 [F,A,=B,D]4 | [E,G,=A,D]8 |
+V:1
+"Dm7b5"agfd "G7(b9)"=BAGF | "Cm6"EDEG c2 =A2 |
+V:2
+[F,A,CD]4 [F,A,=B,D]4 | [E,G,=A,]8 |
+V:1
+"Dm7b5"dcAF "G7alt"e_d=BA | "Cm6"Gc=AG E2 C2 |]
+V:2
+[F,A,CD]4 [F,A,=B,E]4 | [E,G,=A,D]8 |]
+
+X:329
+T:Ex. 18.8, Dó
+N:Frase 1 nos 12 tons, com rootless de três notas.
+N:id s_c18h_C
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"d^c=cA "G7"BGFD | "Cmaj7"E3 G- G4 |]
+V:2 clef=bass name="Mão esquerda"
+[F,CE]4 [F,B,E]4 | [E,B,D]8 |]
+
+X:330
+T:Ex. 18.8, Fá
+N:Frase 1 nos 12 tons, com rootless de três notas.
+N:id s_c18h_F
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"Gm7"g^f=fd "C7"ecBG | "Fmaj7"A3 c- c4 |]
+V:2 clef=bass name="Mão esquerda"
+[B,,F,A,]4 [B,,E,A,]4 | [A,,E,G,]8 |]
+
+X:331
+T:Ex. 18.8, Si♭
+N:Frase 1 nos 12 tons, com rootless de três notas.
+N:id s_c18h_Bb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:Bb
+V:1 clef=treble name="Mão direita"
+"Cm7"c=B_BG "F7"AFEC | "Bbmaj7"D3 F- F4 |]
+V:2 clef=bass name="Mão esquerda"
+[E,B,D]4 [E,A,D]4 | [D,A,C]8 |]
+
+X:332
+T:Ex. 18.8, Mi♭
+N:Frase 1 nos 12 tons, com rootless de três notas.
+N:id s_c18h_Eb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+"Fm7"f=e_ec "Bb7"dBAF | "Ebmaj7"G3 B- B4 |]
+V:2 clef=bass name="Mão esquerda"
+[A,EG]4 [A,DG]4 | [G,DF]8 |]
+
+X:333
+T:Ex. 18.8, Lá♭
+N:Frase 1 nos 12 tons, com rootless de três notas.
+N:id s_c18h_Ab
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:Ab
+V:1 clef=treble name="Mão direita"
+"Bbm7"B=A_AF "Eb7"GEDB, | "Abmaj7"C3 E- E4 |]
+V:2 clef=bass name="Mão esquerda"
+[D,A,C]4 [D,G,C]4 | [C,G,B,]8 |]
+
+X:334
+T:Ex. 18.8, Ré♭
+N:Frase 1 nos 12 tons, com rootless de três notas.
+N:id s_c18h_Db
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:Db
+V:1 clef=treble name="Mão direita"
+"Ebm7"e=d_dB "Ab7"cAGE | "Dbmaj7"F3 A- A4 |]
+V:2 clef=bass name="Mão esquerda"
+[G,DF]4 [G,CF]4 | [F,CE]8 |]
+
+X:335
+T:Ex. 18.8, Sol♭
+N:Frase 1 nos 12 tons, com rootless de três notas.
+N:id s_c18h_Gb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:Gb
+V:1 clef=treble name="Mão direita"
+"Abm7"a=g_ge "Db7"fdcA | "Gbmaj7"B3 d- d4 |]
+V:2 clef=bass name="Mão esquerda"
+[C,G,B,]4 [C,F,B,]4 | [B,,F,A,]8 |]
+
+X:336
+T:Ex. 18.8, Si
+N:Frase 1 nos 12 tons, com rootless de três notas.
+N:id s_c18h_B
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:B
+V:1 clef=treble name="Mão direita"
+"C#m7"c^B=BG "F#7"AFEC | "Bmaj7"D3 F- F4 |]
+V:2 clef=bass name="Mão esquerda"
+[E,B,D]4 [E,A,D]4 | [D,A,C]8 |]
+
+X:337
+T:Ex. 18.8, Mi
+N:Frase 1 nos 12 tons, com rootless de três notas.
+N:id s_c18h_E
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:E
+V:1 clef=treble name="Mão direita"
+"F#m7"f^e=ec "B7"dBAF | "Emaj7"G3 B- B4 |]
+V:2 clef=bass name="Mão esquerda"
+[A,EG]4 [A,DG]4 | [G,DF]8 |]
+
+X:338
+T:Ex. 18.8, Lá
+N:Frase 1 nos 12 tons, com rootless de três notas.
+N:id s_c18h_A
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:A
+V:1 clef=treble name="Mão direita"
+"Bm7"B^A=AF "E7"GEDB, | "Amaj7"C3 E- E4 |]
+V:2 clef=bass name="Mão esquerda"
+[D,A,C]4 [D,G,C]4 | [C,G,B,]8 |]
+
+X:339
+T:Ex. 18.8, Ré
+N:Frase 1 nos 12 tons, com rootless de três notas.
+N:id s_c18h_D
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:D
+V:1 clef=treble name="Mão direita"
+"Em7"e^d=dB "A7"cAGE | "Dmaj7"F3 A- A4 |]
+V:2 clef=bass name="Mão esquerda"
+[G,DF]4 [G,CF]4 | [F,CE]8 |]
+
+X:340
+T:Ex. 18.8, Sol
+N:Frase 1 nos 12 tons, com rootless de três notas.
+N:id s_c18h_G
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+"Am7"a^g=ge "D7"fdcA | "Gmaj7"B3 d- d4 |]
+V:2 clef=bass name="Mão esquerda"
+[C,G,B,]4 [C,F,B,]4 | [B,,F,A,]8 |]
+
+X:341
+T:Ex. 18.9
+N:Acentos no topo da curva. Exagere no começo.
+N:id c18i
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"z D F!>!A GFE!>!G | "G7"FDB,D !>!GFD!>!F | "Cmaj7"ECE!>!G !>!BG !^!d2 | z8 |]
+V:2 clef=bass name="Mão esquerda"
+[D,C]8 | [G,,F,]8 | [C,B,]8 | z8 |]
+
+X:342
+T:Ex. 18.10
+N:"Rua 52", estudo original: dois choruses de blues em linha bebop. O nome homenageia a rua de Nova York onde o estilo cresceu. A esquerda toca só shells, à maneira de Bud Powell: eles deixam o meio do teclado livre para a linha.
+N:id c18j
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 132 a 180" 1/4=156
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"F6"!mf!Ac=Bc dcAF | "Bb7"_ABdf dB_AF | "F6"GAcd f2 c2 | "Cm7"_edcB "F7"AGF_E |
+V:2 clef=bass name="Mão esquerda"
+[F,,D,]3 [F,,D,] z4 | [B,,_A,]3 [B,,_A,] z4 | [F,,D,]8 | [C,B,]4 [F,,_E,]4 |
+V:1
+"Bb7"DF_Ac B=A_AF | "Bdim7"DF_A=B d=B_AF | "F6"Acfe dcAF | "Am7b5"GBc_e "D7(b9)"dcA^F |
+V:2
+[B,,_A,]3 [B,,_A,] z4 | [=B,,_A,]8 | [F,,D,]8 | [A,,G,]4 [D,C]4 |
+V:1
+"Gm7"Bdfa gfdB | "C7(b9)"_dBGE cBGE | "F6"FAcA "D7(b9)"^FAc_e | "Gm7"dBGF "C7"!^!E2 z2 |
+V:2
+[G,,F,]8 | [C,B,]8 | [F,,D,]4 [D,C]4 | [G,,F,]4 [C,B,]4 |
+V:1
+"F6"!f!z c fa gfdc | "Bb7"dB_AG F_ABd | "F6"cA=B^G A2 F2 | "Cm7"z _e g_e "F7"cAF_E |
+V:2
+[F,,D,]8 | [B,,_A,]8 | z [F,,D,]3 z4 | [C,B,]4 [F,,_E,]4 |
+V:1
+"Bb7"DB z _A z F DF | "Bdim7"=Bd_A=B F_ADF | "F6"c=BcA FGAc | "Am7b5"_ecAG "D7(b9)"^FAc_e |
+V:2
+[B,,_A,]8 | [=B,,_A,]8 | [F,,D,]8 | [A,,G,]4 [D,C]4 |
+V:1
+"Gm7"d^cdB GABd | "C7(b9)"e_dBG EGB_d | "F6"cAFA "D7(b9)"_ecA^F | "Gm7"GBdf "C7"!^!e2 z2 |]
+V:2
+[G,,F,]8 | [C,B,]8 | [F,,D,]4 [D,C]4 | [G,,F,]4 [C,B,]4 |]

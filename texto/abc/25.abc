@@ -1,0 +1,120 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 25
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:447
+T:Ex. 25.1
+N:Dois acordes paralelos, um tom de distância, em resposta curta, como um "amém".
+N:id c25a
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing médio" 1/4=116
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"[GB]3 [F-A-] [FA]4 | z8 |]
+V:2 clef=bass name="Mão esquerda"
+[E,A,D]3 [D,-G,-C-] [D,G,C]4 | [D,,A,,]8 |]
+
+X:448
+T:Ex. 25.2
+N:Ré dórico em pilhas de três quartas, m.e., subindo pelo modo.
+N:id c25b
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Dm7"[D,G,C]4 [E,A,D]4 | [F,B,E]4 [G,CF]4 | [A,DG]4 [G,CF]4 | [E,A,D]4 [D,G,C]4 |]
+
+X:449
+T:Ex. 25.3
+N:Comping modal: quinta no grave, quartas em contratempo. À maneira de McCoy Tyner.
+N:id c25c
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Modal, 132, com swing" 1/4=132
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"z3 [Adg] z2 [Gcf]2 | z [EAd]3 z4 | z3 [Bea] z2 [Adg]2 | z [Gcf]3 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[D,,A,,]4 z4 | z [D,G,C]3 z4 | [D,,A,,]4 z4 | z [F,B,E]3 z4 |]
+
+X:450
+T:Ex. 25.4
+N:Quatro climas com as mesmas sete teclas brancas. O sinal ondulado pede o acorde arpejado.
+N:id c25d
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"[GB]8 | "Fmaj7#11"[GBe]8 | "G7sus4"[FAc]8 | "Esus4(b9)"[FAB]8 |]
+V:2 clef=bass name="Mão esquerda"
+[E,A,D]8 | !arpeggio![F,,C,A,]8 | [G,,D,F,]8 | [E,,B,,E,]8 |]
+
+X:451
+T:Ex. 25.5
+N:Tríades de F e G alternadas sobre Dm7.
+N:id c25e
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Modal, com swing" 1/4=126
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"cAFA BGDG | Acfc Bdgd | fcAF GBdB | c2 A6 |]
+V:2 clef=bass name="Mão esquerda"
+[D,,A,,]8 | [D,,A,,]8 | [D,,A,,]8 | [D,,A,,]8 |]
+
+X:452
+T:Ex. 25.6
+N:"Planalto", tema modal original, AABA de 32 compassos: ré dórico, ponte em mi♭ dórico.
+N:id c25f
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Modal, 126, com swing" 1/4=126
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+[P:A]"Dm7"!mf!d3 A- A2 c2 | B4 [GB]3 [F-A-] | [FA]8 | z4 z A cd |
+V:2 clef=bass name="Mão esquerda"
+[D,,A,,]8 | z4 [E,A,D]3 [D,-G,-C-] | [D,G,C]8 | z8 |
+V:1
+e3 B- B2 d2 | c4 A4 | z8 | z8 |
+V:2
+[D,,A,,]8 | z4 [E,A,D]3 [D,-G,-C-] | [D,G,C]8 | z3 [F,B,E] z2 [E,A,D]2 |
+V:1
+[P:A]d3 A- A2 c2 | B4 [GB]3 [F-A-] | [FA]8 | z4 z A cd |
+V:2
+[D,,A,,]8 | z4 [E,A,D]3 [D,-G,-C-] | [D,G,C]8 | z8 |
+V:1
+e3 B- B2 G2 | A8 | z8 | z8 |
+V:2
+[D,,A,,]8 | z4 [E,A,D]3 [D,-G,-C-] | [D,G,C]8 | z3 [F,B,E] z2 [_G,CF]2 |
+V:1
+[P:B]"Ebm7"!f!_e3 _B- _B2 _d2 | c4 [_Ac]3 [_G-_B-] | [_G_B]8 | z4 z _B _d_e |
+V:2
+[_E,,_B,,]8 | z4 [F,_B,_E]3 [_E,-_A,-_D-] | [_E,_A,_D]8 | z8 |
+V:1
+f3 c- c2 _e2 | _d4 _B4 | z8 | !>(!z8 |
+V:2
+[_E,,_B,,]8 | z4 [F,_B,_E]3 [_E,-_A,-_D-] | [_E,_A,_D]8 | z3 [_G,CF] z2 [F,B,E]2 |
+V:1
+[P:A]"Dm7"!>)!!mf!d3 A- A2 c2 | B4 [GB]3 [F-A-] | [FA]8 | z4 z A cd |
+V:2
+[D,,A,,]8 | z4 [E,A,D]3 [D,-G,-C-] | [D,G,C]8 | z8 |
+V:1
+!>(!e3 B- B2 G2 | D8 | !>)!z8 | z8 |]
+V:2
+[D,,A,,]8 | z4 [E,A,]3 [D,-G,-] | [D,G,]8 | [D,,A,,]8 |]

@@ -1,0 +1,250 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 7
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:62
+T:Ex. 7.1
+N:A escada de sétimas. A cada passo, uma nota desce meio tom.
+N:id c7a
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Cmaj7"[CEGB]8 | "C7"[CEG_B]8 | "Cm7"[C_EG_B]8 | "Cm7b5"[C_E_G_B]8 | "Cdim7"[C_E_GA]8 |]
+w: 7 | b7 | b3 | b5 | bb7
+
+X:63
+T:Ex. 7.2, Dó
+N:Os cinco acordes de sétima sobre cada fundamental. Note que de um para o seguinte cai sempre pelo menos uma nota meio tom.
+N:id s_set_C
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Cmaj7"[CEGB]8 | "C7"[CEG_B]8 | "Cm7"[C_EG_B]8 | "Cm7b5"[C_E_G_B]8 | "Cdim7"[C_E_GA]8 |]
+V:2 clef=bass name="Mão esquerda"
+[C,E,G,B,]8 | [C,E,G,_B,]8 | [C,_E,G,_B,]8 | [C,_E,_G,_B,]8 | [C,_E,_G,A,]8 |]
+
+X:64
+T:Ex. 7.2, Fá
+N:Os cinco acordes de sétima sobre cada fundamental. Note que de um para o seguinte cai sempre pelo menos uma nota meio tom.
+N:id s_set_F
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Fmaj7"[FAce]8 | "F7"[FAc_e]8 | "Fm7"[F_Ac_e]8 | "Fm7b5"[F_A_c_e]8 | "Fdim7"[F_A_cd]8 |]
+V:2 clef=bass name="Mão esquerda"
+[F,A,CE]8 | [F,A,C_E]8 | [F,_A,C_E]8 | [F,_A,_C_E]8 | [F,_A,_CD]8 |]
+
+X:65
+T:Ex. 7.2, Si♭
+N:Os cinco acordes de sétima sobre cada fundamental. Note que de um para o seguinte cai sempre pelo menos uma nota meio tom.
+N:id s_set_Bb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Bbmaj7"[_B,DFA]8 | "Bb7"[_B,DF_A]8 | "Bbm7"[_B,_DF_A]8 | "Bbm7b5"[_B,_D_F_A]8 | "Bbdim7"[_B,_D_FG]8 |]
+V:2 clef=bass name="Mão esquerda"
+[_B,,D,F,A,]8 | [_B,,D,F,_A,]8 | [_B,,_D,F,_A,]8 | [_B,,_D,_F,_A,]8 | [_B,,_D,_F,G,]8 |]
+
+X:66
+T:Ex. 7.2, Mi♭
+N:Os cinco acordes de sétima sobre cada fundamental. Note que de um para o seguinte cai sempre pelo menos uma nota meio tom.
+N:id s_set_Eb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Ebmaj7"[_EG_Bd]8 | "Eb7"[_EG_B_d]8 | "Ebm7"[_E_G_B_d]8 | "Ebm7b5"[_E_GA_d]8 | "Ebdim7"[_E_GAc]8 |]
+V:2 clef=bass name="Mão esquerda"
+[_E,G,_B,D]8 | [_E,G,_B,_D]8 | [_E,_G,_B,_D]8 | [_E,_G,A,_D]8 | [_E,_G,A,C]8 |]
+
+X:67
+T:Ex. 7.2, Lá♭
+N:Os cinco acordes de sétima sobre cada fundamental. Note que de um para o seguinte cai sempre pelo menos uma nota meio tom.
+N:id s_set_Ab
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Abmaj7"[_A,C_EG]8 | "Ab7"[_A,C_E_G]8 | "Abm7"[_A,_C_E_G]8 | "Abm7b5"[_A,_CD_G]8 | "Abdim7"[_A,_CDF]8 |]
+V:2 clef=bass name="Mão esquerda"
+[_A,,C,_E,G,]8 | [_A,,C,_E,_G,]8 | [_A,,_C,_E,_G,]8 | [_A,,_C,D,_G,]8 | [_A,,_C,D,F,]8 |]
+
+X:68
+T:Ex. 7.2, Ré♭
+N:Os cinco acordes de sétima sobre cada fundamental. Note que de um para o seguinte cai sempre pelo menos uma nota meio tom.
+N:id s_set_Db
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dbmaj7"[_DF_Ac]8 | "Db7"[_DF_A_c]8 | "Dbm7"[_D_F_A_c]8 | "Dbm7b5"[_D_FG_c]8 | "Dbdim7"[_D_FG_B]8 |]
+V:2 clef=bass name="Mão esquerda"
+[_D,F,_A,C]8 | [_D,F,_A,_C]8 | [_D,_F,_A,_C]8 | [_D,_F,G,_C]8 | [_D,_F,G,_B,]8 |]
+
+X:69
+T:Ex. 7.3, Sol♭
+N:Os cinco acordes de sétima sobre cada fundamental. Note que de um para o seguinte cai sempre pelo menos uma nota meio tom.
+N:id s_set_Gb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Gbmaj7"[_G_B_df]8 | "Gb7"[_G_B_d_f]8 | "Gbm7"[_GA_d_f]8 | "Gbm7b5"[_GAc_f]8 | "Gbdim7"[_GAc_e]8 |]
+V:2 clef=bass name="Mão esquerda"
+[_G,_B,_DF]8 | [_G,_B,_D_F]8 | [_G,A,_D_F]8 | [_G,A,C_F]8 | [_G,A,C_E]8 |]
+
+X:70
+T:Ex. 7.3, Si
+N:Os cinco acordes de sétima sobre cada fundamental. Note que de um para o seguinte cai sempre pelo menos uma nota meio tom.
+N:id s_set_B
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Bmaj7"[B,^D^F^A]8 | "B7"[B,^D^FA]8 | "Bm7"[B,D^FA]8 | "Bm7b5"[B,DFA]8 | "Bdim7"[B,DF_A]8 |]
+V:2 clef=bass name="Mão esquerda"
+[B,,^D,^F,^A,]8 | [B,,^D,^F,A,]8 | [B,,D,^F,A,]8 | [B,,D,F,A,]8 | [B,,D,F,_A,]8 |]
+
+X:71
+T:Ex. 7.3, Mi
+N:Os cinco acordes de sétima sobre cada fundamental. Note que de um para o seguinte cai sempre pelo menos uma nota meio tom.
+N:id s_set_E
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Emaj7"[E^GB^d]8 | "E7"[E^GBd]8 | "Em7"[EGBd]8 | "Em7b5"[EG_Bd]8 | "Edim7"[EG_B_d]8 |]
+V:2 clef=bass name="Mão esquerda"
+[E,^G,B,^D]8 | [E,^G,B,D]8 | [E,G,B,D]8 | [E,G,_B,D]8 | [E,G,_B,_D]8 |]
+
+X:72
+T:Ex. 7.3, Lá
+N:Os cinco acordes de sétima sobre cada fundamental. Note que de um para o seguinte cai sempre pelo menos uma nota meio tom.
+N:id s_set_A
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Amaj7"[A,^CE^G]8 | "A7"[A,^CEG]8 | "Am7"[A,CEG]8 | "Am7b5"[A,C_EG]8 | "Adim7"[A,C_E_G]8 |]
+V:2 clef=bass name="Mão esquerda"
+[A,,^C,E,^G,]8 | [A,,^C,E,G,]8 | [A,,C,E,G,]8 | [A,,C,_E,G,]8 | [A,,C,_E,_G,]8 |]
+
+X:73
+T:Ex. 7.3, Ré
+N:Os cinco acordes de sétima sobre cada fundamental. Note que de um para o seguinte cai sempre pelo menos uma nota meio tom.
+N:id s_set_D
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dmaj7"[D^FA^c]8 | "D7"[D^FAc]8 | "Dm7"[DFAc]8 | "Dm7b5"[DF_Ac]8 | "Ddim7"[DF_A_c]8 |]
+V:2 clef=bass name="Mão esquerda"
+[D,^F,A,^C]8 | [D,^F,A,C]8 | [D,F,A,C]8 | [D,F,_A,C]8 | [D,F,_A,_C]8 |]
+
+X:74
+T:Ex. 7.3, Sol
+N:Os cinco acordes de sétima sobre cada fundamental. Note que de um para o seguinte cai sempre pelo menos uma nota meio tom.
+N:id s_set_G
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Gmaj7"[GBd^f]8 | "G7"[GBdf]8 | "Gm7"[G_Bdf]8 | "Gm7b5"[G_B_df]8 | "Gdim7"[G_B_d_f]8 |]
+V:2 clef=bass name="Mão esquerda"
+[G,B,D^F]8 | [G,B,DF]8 | [G,_B,DF]8 | [G,_B,_DF]8 | [G,_B,_D_F]8 |]
+
+X:75
+T:Ex. 7.4
+N:Campo harmônico de dó maior em sétimas.
+N:id c7b
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Cmaj7"[CEGB]8 | "Dm7"[DFAc]8 | "Em7"[EGBd]8 | "Fmaj7"[FAce]8 | "G7"[GBdf]8 | "Am7"[Aceg]8 | "Bm7b5"[Bdfa]8 |]
+w: Imaj7 | ii7 | iii7 | IVmaj7 | V7 | vi7 | vii∅
+
+X:76
+T:Ex. 7.5
+N:O trítono si–fá se resolve em dó–mi.
+N:id c7c
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"G7"[B,F]8 | "Cmaj7"[CE]8 |]
+w: 3–b7 | 1–3
+V:2 clef=bass name="Mão esquerda"
+G,,8 | C,8 |]
+
+X:77
+T:Ex. 7.6
+N:Estudo de condução em sétimas. Só uma ou duas vozes mudam de cada vez.
+N:id c7d
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Cmaj7"[EGBc]8 | "Am7"[EGAc]8 | "Dm7"[DFAc]8 | "G7"[DFGB]8 |
+V:2 clef=bass name="Mão esquerda"
+C,8 | A,,8 | D,8 | G,,8 |
+V:1
+"Em7"[DEGB]8 | "Am7"[CEGA]8 | "Dm7"[CDFA]4 "G7"[B,DFG]4 | "Cmaj7"[B,CEG]8 |]
+V:2
+E,8 | A,,8 | D,4 G,,4 | C,8 |]
+
+X:78
+T:Ex. 7.7
+N:O mesmo caminho em fá, com ritmo.
+N:id c7e
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"Fmaj7"[A,CEF]4 z [A,CEF] z2 | "Dm7"[A,CDF]4 z [A,CDF] z2 | "Gm7"[G,B,DF]4 z [G,B,DF] z2 | "C7"[G,B,CE]4 z [G,B,CE] z2 |
+V:2 clef=bass name="Mão esquerda"
+F,,8 | D,8 | G,,8 | C,8 |
+V:1
+"Am7"[G,A,CE]4 z [G,A,CE] z2 | "Dm7"[F,A,CD]4 z [F,A,CD] z2 | "Gm7"[F,G,B,D]4 "C7"[E,G,B,C]4 | "Fmaj7"[E,F,A,C]8 |]
+V:2
+A,,8 | D,8 | G,,4 C,4 | F,,8 |]

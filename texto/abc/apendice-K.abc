@@ -1,0 +1,213 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, apêndice K
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:1002
+T:Ex. K.1
+N:Blues em fá, lento. Seis voltas. Do capítulo 12 em diante.
+N:id s_fx_fa
+N:Linha de contrabaixo: soa uma oitava abaixo do escrito. No áudio há bateria (swing), contagem e 6 voltas.
+M:4/4
+L:1/8
+Q:"Swing, 100" 1/4=100
+K:F
+"F7"F,,2 A,,2 C,2 =B,,2 | "Bb7"B,,2 _A,,2 F,,2 E,,2 | "F7"F,,2 A,,2 C,2 _D,2 | "Cm7"C,2 _G,,2 "F7"F,,2 A,,2 |
+"Bb7"B,,2 D,2 F,2 C,2 | "Bdim7"=B,,2 _A,,2 F,,2 E,,2 | "F7"F,,2 A,,2 C,2 B,,2 | "Am7b5"A,,2 C,2 "D7(b9)"D,2 A,,2 |
+"Gm7"G,,2 B,,2 D,2 _D,2 | "C7"C,2 B,,2 G,,2 _G,,2 | "F7"F,,2 A,,2 "D7(b9)"D,2 _A,,2 | "Gm7"G,,2 =B,,2 "C7"C,2 _G,,2 |]
+
+X:1003
+T:Ex. K.2
+N:Blues em si♭, médio.
+N:id s_fx_fb
+N:Linha de contrabaixo: soa uma oitava abaixo do escrito. No áudio há bateria (swing), contagem e 8 voltas.
+M:4/4
+L:1/8
+Q:"Swing, 132" 1/4=132
+K:Bb
+"Bb7"B,,2 D,2 F,2 =E,2 | "Eb7"E,2 _D,2 B,,2 A,,2 | "Bb7"B,,2 F,,2 D,,2 =E,,2 | "Fm7"F,,2 A,,2 "Bb7"B,,2 _D,2 |
+"Eb7"E,2 G,2 B,2 F,2 | "Edim7"=E,2 _D,2 B,,2 A,,2 | "Bb7"B,,2 D,2 F,2 E,2 | "Dm7b5"D,2 _A,,2 "G7(b9)"G,,2 =B,,2 |
+"Cm7"C,2 B,,2 G,,2 _G,,2 | "F7"F,,2 A,,2 C,2 =B,,2 | "Bb7"B,,2 _A,,2 "G7(b9)"G,,2 B,,2 | "Cm7"C,2 G,,2 "F7"F,,2 A,,2 |]
+
+X:1004
+T:Ex. K.3
+N:Blues em dó menor. Do capítulo 12 em diante.
+N:id s_fx_fc
+N:Linha de contrabaixo: soa uma oitava abaixo do escrito. No áudio há bateria (swing), contagem e 6 voltas.
+M:4/4
+L:1/8
+Q:"Swing, 108" 1/4=108
+K:Cm
+"Cm7"C,2 B,,2 G,,2 _G,,2 | "Fm7"F,,2 A,,2 C,2 _D,2 | "Cm7"C,2 B,,2 G,,2 =B,,2 | C,2 B,,2 G,,2 =E,,2 |
+"Fm7"F,,2 A,,2 C,2 _G,,2 | F,,2 E,,2 A,,2 =B,,2 | "Cm7"C,2 G,,2 B,,2 =B,,2 | C,2 E,2 B,,2 =A,,2 |
+"Ab7"A,,2 _G,,2 E,,2 F,,2 | "G7(b9)"G,,2 =B,,2 D,2 _D,2 | "Cm7"C,2 G,,2 B,,2 ^C,2 | "Dm7b5"D,2 A,,2 "G7(b9)"G,,2 =B,,2 |]
+
+X:1005
+T:Ex. K.4
+N:ii–V–I maior pelos 12 tons, descendo de tom em tom: seis a partir de dó, depois os outros seis a partir de ré♭. Duas voltas. Do capítulo 10 em diante.
+N:id s_fx_fd
+N:Linha de contrabaixo: soa uma oitava abaixo do escrito. No áudio há bateria (swing), contagem e 2 voltas.
+M:4/4
+L:1/8
+Q:"Swing, 104" 1/4=104
+K:C
+"Dm7"D,2 C,2 A,,2 _A,,2 | "G7"G,,2 B,,2 D,2 _D,2 | "Cmaj7"C,2 B,,2 G,,2 _B,,2 | C,2 E,2 G,2 _D,2 |
+"Cm7"C,2 _B,,2 G,,2 E,,2 | "F7"F,,2 A,,2 C,2 B,,2 | "Bbmaj7"_B,,2 F,,2 A,,2 =B,,2 | _B,,2 A,,2 D,2 =B,,2 |
+"Bbm7"_B,,2 _D,2 F,2 E,2 | "Eb7"_E,2 _D,2 _B,,2 A,,2 | "Abmaj7"_A,,2 G,,2 _E,,2 _G,,2 | _A,,2 C,2 _E,2 =A,,2 |
+"G#m7"^G,,2 ^F,,2 B,,2 C,2 | "C#7"^C,2 B,,2 ^G,,2 F,,2 | "F#maj7"^F,,2 ^C,,2 ^E,,2 G,,2 | ^F,,2 ^E,,2 ^A,,2 G,,2 |
+"F#m7"^F,,2 A,,2 ^C,2 =C,2 | "B7"B,,2 ^D,2 ^F,2 =F,2 | "Emaj7"E,2 ^D,2 B,,2 =D,2 | E,2 ^G,2 B,2 F,2 |
+"Em7"E,2 D,2 B,,2 _B,,2 | "A7"A,,2 ^C,2 E,2 _E,2 | "Dmaj7"D,2 A,,2 ^C,2 _E,2 | D,2 ^F,2 A,2 E,2 |
+"Ebm7"_E,2 _D,2 _B,,2 G,,2 | "Ab7"_A,,2 C,2 _E,2 D,2 | "Dbmaj7"_D,2 C,2 _A,,2 B,,2 | _D,2 F,2 _A,2 =D,2 |
+"C#m7"^C,2 B,,2 ^G,,2 =G,,2 | "F#7"^F,,2 ^A,,2 ^C,2 =C,2 | "Bmaj7"B,,2 ^F,,2 ^A,,2 C,2 | B,,2 ^A,,2 ^D,2 C,2 |
+"Bm7"B,,2 D,2 ^F,2 =F,2 | "E7"E,2 D,2 B,,2 ^G,,2 | "Amaj7"A,,2 ^G,,2 E,,2 =G,,2 | A,,2 ^C,2 E,2 _B,,2 |
+"Am7"A,,2 G,,2 C,2 ^C,2 | "D7"D,2 C,2 A,,2 _A,,2 | "Gmaj7"G,,2 D,,2 ^F,,2 _A,,2 | G,,2 ^F,,2 B,,2 _A,,2 |
+"Gm7"G,,2 _B,,2 D,2 _D,2 | "C7"C,2 _B,,2 G,,2 E,,2 | "Fmaj7"F,,2 A,,2 C,2 _G,,2 | F,,2 A,,2 C,2 G,,2 |
+"Fm7"F,,2 _E,,2 _A,,2 =A,,2 | "Bb7"_B,,2 D,2 F,2 E,2 | "Ebmaj7"_E,2 D,2 _B,,2 _D,2 | _E,2 D,2 _B,,2 C,2 |]
+
+X:1006
+T:Ex. K.5
+N:ii–V–i menor em seis tons. Do capítulo 11 em diante.
+N:id s_fx_fe
+N:Linha de contrabaixo: soa uma oitava abaixo do escrito. No áudio há bateria (swing), contagem e 3 voltas.
+M:4/4
+L:1/8
+Q:"Swing, 100" 1/4=100
+K:C
+"Dm7b5"D,2 C,2 _A,,2 ^F,,2 | "G7(b9)"G,,2 B,,2 D,2 _D,2 | "Cm6"C,2 A,,2 G,,2 B,,2 | C,2 G,,2 A,,2 B,,2 |
+"Cm7b5"C,2 _E,2 _B,,2 _G,,2 | "F7(b9)"F,,2 A,,2 C,2 B,,2 | "Bbm6"_B,,2 G,,2 F,,2 _A,,2 | _B,,2 _D,2 F,2 =B,,2 |
+"Bbm7b5"_B,,2 _A,,2 _D,2 =D,2 | "Eb7(b9)"_E,2 _D,2 _B,,2 A,,2 | "G#m6"^G,,2 ^E,,2 ^D,,2 =G,,2 | ^G,,2 ^D,,2 ^E,,2 =G,,2 |
+"G#m7b5"^G,,2 B,,2 D,2 C,2 | "C#7(b9)"^C,2 B,,2 ^G,,2 F,,2 | "F#m6"^F,,2 ^D,,2 ^C,,2 E,,2 | ^F,,2 A,,2 ^C,2 G,,2 |
+"F#m7b5"^F,,2 E,,2 A,,2 ^A,,2 | "B7(b9)"B,,2 ^D,2 ^F,2 =F,2 | "Em6"E,2 ^C,2 B,,2 ^D,2 | E,2 B,,2 ^C,2 ^D,2 |
+"Em7b5"E,2 D,2 _B,,2 ^G,,2 | "A7(b9)"A,,2 ^C,2 E,2 _E,2 | "Dm6"D,2 B,,2 A,,2 C,2 | D,2 F,2 A,2 _E,2 |]
+
+X:1007
+T:Ex. K.6
+N:Rhythm changes em si♭, para o capítulo 21.
+N:id s_fx_ff
+N:Linha de contrabaixo: soa uma oitava abaixo do escrito. No áudio há bateria (swing), contagem e 3 voltas.
+M:4/4
+L:1/8
+Q:"Swing, 144" 1/4=144
+K:Bb
+[P:A]"Bb6"B,,2 _A,,2 "G7"G,,2 =B,,2 | "Cm7"C,2 _G,,2 "F7"F,,2 ^C,2 | "Dm7"D,2 A,,2 "G7"G,,2 B,,2 | "Cm7"C,2 _G,,2 "F7"F,,2 A,,2 |
+"Bb7"B,,2 D,2 F,2 =E,2 | "Eb6"E,2 F,2 "Edim7"=E,2 C,2 | "Bb6"B,,2 _A,,2 "G7"G,,2 B,,2 | "Cm7"C,2 _G,,2 "F7"F,,2 A,,2 |
+[P:A]"Bb6"B,,2 A,,2 "G7"G,,2 =B,,2 | "Cm7"C,2 G,,2 "F7"F,,2 ^C,2 | "Dm7"D,2 _A,,2 "G7"G,,2 B,,2 | "Cm7"C,2 _G,,2 "F7"F,,2 A,,2 |
+"Bb7"B,,2 D,2 F,2 =E,2 | "Eb6"E,2 F,2 "Edim7"=E,2 _D,2 | "Cm7"C,2 G,,2 "F7"F,,2 _A,,2 | "Bb6"B,,2 D,2 F,2 E,2 |
+[P:B]"D7"D,2 C,2 A,,2 ^C,2 | D,2 C,2 A,,2 _A,,2 | "G7"G,,2 D,,2 F,,2 ^F,,2 | G,,2 =B,,2 D,2 _D,2 |
+"C7"C,2 =E,2 G,2 _D,2 | C,2 B,,2 G,,2 =E,,2 | "F7"F,,2 A,,2 C,2 G,,2 | F,,2 A,,2 C,2 =B,,2 |
+[P:A]"Bb6"B,,2 _A,,2 "G7"G,,2 =B,,2 | "Cm7"C,2 _G,,2 "F7"F,,2 ^C,2 | "Dm7"D,2 A,,2 "G7"G,,2 B,,2 | "Cm7"C,2 _G,,2 "F7"F,,2 A,,2 |
+"Bb7"B,,2 D,2 F,2 =E,2 | "Eb6"E,2 F,2 "Edim7"=E,2 _D,2 | "Cm7"C,2 G,,2 "F7"F,,2 _A,,2 | "Bb6"B,,2 G,,2 F,,2 A,,2 |]
+
+X:1008
+T:Ex. K.7
+N:Modal, AABA: ré dórico e mi♭ dórico. Para "Planalto" e o capítulo 25.
+N:id s_fx_fg
+N:Linha de contrabaixo: soa uma oitava abaixo do escrito. No áudio há bateria (swing), contagem e 3 voltas.
+M:4/4
+L:1/8
+Q:"Swing, 126" 1/4=126
+K:C
+[P:A]"Dm7"D,2 C,2 A,,2 ^C,2 | D,2 A,,2 C,2 ^C,2 | D,2 F,2 A,2 _E,2 | D,2 C,2 A,,2 ^C,2 |
+D,2 F,2 C,2 ^C,2 | D,2 A,,2 C,2 _E,2 | D,2 C,2 F,2 _E,2 | D,2 C,2 A,,2 ^C,2 |
+[P:A]D,2 A,,2 C,2 ^C,2 | D,2 F,2 A,2 _E,2 | D,2 C,2 A,,2 ^C,2 | D,2 F,2 C,2 ^C,2 |
+D,2 A,,2 C,2 _E,2 | D,2 C,2 F,2 _E,2 | D,2 C,2 A,,2 ^C,2 | D,2 F,2 A,2 E,2 |
+[P:B]"Ebm7"_E,2 _B,,2 _D,2 =D,2 | _E,2 _G,2 _B,2 =E,2 | _E,2 _D,2 _B,,2 =D,2 | _E,2 _G,2 _D,2 =D,2 |
+_E,2 _B,,2 _D,2 =E,2 | _E,2 _D,2 _B,,2 =D,2 | _E,2 _D,2 _G,2 =E,2 | _E,2 _D,2 _B,,2 C,2 |
+[P:A]"Dm7"D,2 A,,2 C,2 ^C,2 | D,2 F,2 A,2 _E,2 | D,2 C,2 A,,2 ^C,2 | D,2 F,2 C,2 ^C,2 |
+D,2 C,2 A,,2 ^C,2 | D,2 A,,2 C,2 _E,2 | D,2 C,2 F,2 _E,2 | D,2 A,,2 C,2 ^C,2 |]
+
+X:1009
+T:Ex. K.8
+N:O ciclo de "Folhas no Bolso", em sol menor. Para o capítulo 9.
+N:id s_fx_fh
+N:Linha de contrabaixo: soa uma oitava abaixo do escrito. No áudio há bateria (swing), contagem e 8 voltas.
+M:4/4
+L:1/8
+Q:"Swing, 112" 1/4=112
+K:Gm
+"Cm7"C,2 B,,2 G,,2 _G,,2 | "F7"F,,2 A,,2 C,2 =B,,2 | "Bbmaj7"B,,2 D,2 F,2 =E,2 | "Ebmaj7"E,2 D,2 B,,2 ^G,,2 |
+"Am7b5"A,,2 G,,2 C,2 ^C,2 | "D7(b9)"D,2 C,2 A,,2 ^F,,2 | "Gm7"G,,2 F,,2 D,,2 ^F,,2 | G,,2 B,,2 D,2 _D,2 |]
+
+X:1010
+T:Ex. K.9
+N:A sequência de "Avenida". Para os capítulos 10 e 17.
+N:id s_fx_fi
+N:Linha de contrabaixo: soa uma oitava abaixo do escrito. No áudio há bateria (swing), contagem e 8 voltas.
+M:4/4
+L:1/8
+Q:"Swing, 116" 1/4=116
+K:F
+"Fmaj7"F,,2 A,,2 C,2 _A,,2 | "Gm7"G,,2 =B,,2 "C7"C,2 _G,,2 | "Fmaj7"F,,2 A,,2 C,2 _D,2 | "Cm7"C,2 G,,2 "F7"F,,2 _A,,2 |
+"Bbmaj7"B,,2 A,,2 F,,2 _A,,2 | "Bbm7"B,,2 D,2 "Eb7"_E,2 =B,,2 | "Am7"A,,2 ^C,2 "D7"D,2 _A,,2 | "Gm7"G,,2 _D,2 "C7"C,2 G,,2 |]
+
+X:1011
+T:Ex. K.10
+N:Bossa: a harmonia de "Varanda". Para o capítulo 26.
+N:id s_fx_fj
+N:Linha de contrabaixo: soa uma oitava abaixo do escrito. No áudio há bateria (bossa), contagem e 4 voltas.
+M:4/4
+L:1/8
+Q:"Bossa, 126, colcheias iguais" 1/4=126
+K:F
+[P:A]"Fmaj7"F,,3 C, C,3 F,, | F,,3 C, C,3 F,, | "Gm7"G,,3 D, D,3 G,, | "C7(b9)"C,3 G,, G,,3 C, |
+"Am7"A,,3 E, E,3 A,, | "Abdim7"_A,,3 D, D,3 _A,, | "Gm7"G,,3 D, D,3 G,, | "C7"C,3 G,, G,,3 C, |
+[P:B]"Fm7"F,,3 C, C,3 F,, | "Bb7"B,,3 F, F,3 B,, | "Ebmaj7"_E,3 B,, B,,3 _E, | _E,3 B,, B,,3 _E, |
+"Ebm7"_E,3 B,, B,,3 _E, | "Ab7"_A,,3 _E, _E,3 _A,, | "Dbmaj7"_D,3 _A,, _A,,3 _D, | "C7(b9)"C,3 G,, G,,3 C, |]
+
+X:1012
+T:Ex. K.11
+N:Samba: a harmonia de "Ladeira". Para o capítulo 26.
+N:id s_fx_fk
+N:Linha de contrabaixo: soa uma oitava abaixo do escrito. No áudio há bateria (samba), contagem e 6 voltas.
+M:2/4
+L:1/8
+Q:"Samba, 92, colcheias iguais" 1/4=92
+K:F
+"Fmaj7"F,,3/2F,,/2 !>!C,2 | "D7(b9)"D,3/2D,/2 !>!A,,2 | "Gm7"G,,3/2G,,/2 !>!D,2 | "C7"C,3/2C,/2 !>!G,,2 |
+"Am7"A,,3/2A,,/2 !>!E,2 | "D7(b9)"D,3/2D,/2 !>!A,,2 | "Gm7"G,,3/2G,,/2 !>!D,2 | "C7"C,3/2C,/2 !>!G,,2 |
+"F7"F,,3/2F,,/2 !>!C,2 | "Bbmaj7"B,,3/2B,,/2 !>!F,2 | "Bbm6"B,,3/2B,,/2 !>!F,2 | "Am7"A,,3/2A,,/2 !>!E,2 |
+"D7(b9)"D,3/2D,/2 !>!A,,2 | "Gm7"G,,!>!D, "C7"C,!>!G,, | "F6"F,,3/2F,,/2 !>!C,2 | F,,3/2F,,/2 !>!C,2 |]
+
+X:1013
+T:Ex. K.12
+N:Valsa: a harmonia de "Três Marias". Para o capítulo 26.
+N:id s_fx_fl
+N:Linha de contrabaixo: soa uma oitava abaixo do escrito. No áudio há bateria (valsa), contagem e 5 voltas.
+M:3/4
+L:1/8
+Q:"Jazz waltz, 138" 1/4=138
+K:F
+"Fmaj7"F,,2 A,,2 _A,,2 | "Gm7"G,,2 F,,2 ^G,,2 | "Am7"A,,2 C,2 _A,,2 | "Gm7"G,,2 F,,2 E,,2 |
+"Fmaj7"F,,2 A,,2 ^C,2 | "Dm7"D,2 C,2 _A,,2 | "Gm7"G,,2 B,,2 =B,,2 | "C7sus4"C,2 G,,2 A,,2 |
+"Bbmaj7"B,,2 A,,2 ^G,,2 | "Am7"A,,2 C,2 _A,,2 | "Gm7"G,,2 B,,2 _D,2 | "C7"C,2 B,,2 ^G,,2 |
+"Am7"A,,2 C,2 ^C,2 | "D7(b9)"D,2 C,2 _A,,2 | "Gm7"G,,2 F,,2 E,,2 | "F6"F,,2 A,,2 _G,,2 |]
+
+X:1014
+T:Ex. K.13
+N:Cinco tempos: a harmonia de "Passo de Cinco", com o segundo acorde no tempo 4. Para o capítulo 26.
+N:id s_fx_fm
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+N:Linha de contrabaixo: soa uma oitava abaixo do escrito. No áudio há bateria (cinco), contagem e 6 voltas.
+M:5/4
+L:1/8
+Q:"Swing, 144" 1/4=144
+K:Cm
+"Cm7"C,3 G,, C,2 "Gm7"G,,2 D,2 | "Cm7"C,3 G,, C,2 "Gm7"G,,2 D,2 | "Fm7"F,,3 C, F,,2 "Cm7"C,2 G,,2 | "Fm7"F,,3 C, F,,2 "Cm7"C,2 G,,2 |
+"Abmaj7"A,,3 E, A,,2 "Gm7"G,,2 D,2 | "Fm7"F,,3 C, F,,2 "Bb7"B,,2 F,2 | "Cm7"C,3 G,, C,2 "Gm7"G,,2 D,2 | "Dm7b5"D,3 A,, D,2 "G7(b9)"G,,2 D,2 |]
+
+X:1015
+T:Ex. K.14
+N:Balada: a harmonia do degrau 2 de "Quase Meia-Noite". Para o capítulo 27.
+N:id s_fx_fn
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+N:Linha de contrabaixo: soa uma oitava abaixo do escrito. No áudio há bateria (balada), contagem e 4 voltas.
+M:4/4
+L:1/8
+Q:"Balada, 60, com swing" 1/4=60
+K:Eb
+"Ebmaj7"E,,4 B,,3 B,, | "Cm7"C,4 "C7(#9)"C,3 G,, | "Fm7"F,,4 C,3 C, | "Bb7"B,,4 F,3 F, |
+"Ebmaj7"E,4 "Bbm7"B,,2 "Eb7"E,2 | "Abmaj7"A,,4 E,3 E, | "Fm7"F,,4 "Bb7"B,,3 F, | "Eb6"E,4 B,,3 B,, |]

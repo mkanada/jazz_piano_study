@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+<work><work-title>Ex. 15.2, Sol♭</work-title></work>
+<movement-title>ii–V–I em colcheias nos 12 tons: sobe o dórico, desce o mixolídio, pousa na 3ª.</movement-title>
+<identification><source>Piano Jazz do Zero, Ex. 15.2</source><miscellaneous><miscellaneous-field name="id">s_c15b_Gb</miscellaneous-field><miscellaneous-field name="aviso-1">No áudio as colcheias soam com swing; aqui estão escritas iguais.</miscellaneous-field></miscellaneous></identification>
+<part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list>
+<part id="P1">
+<measure number="1">
+<attributes><divisions>12</divisions><key><fifths>-6</fifths><mode>major</mode></key><time><beats>4</beats><beat-type>4</beat-type></time><staves>1</staves><clef number="1"><sign>G</sign><line>2</line></clef></attributes>
+<direction placement="above"><direction-type><words font-weight="bold">Swing</words></direction-type><staff>1</staff><sound tempo="92"><swing><first>2</first><second>1</second><swing-type>eighth</swing-type></swing></sound></direction>
+<harmony><root><root-step>A</root-step><root-alter>-1</root-alter></root><kind text="m7">minor-seventh</kind><staff>1</staff></harmony>
+<note><pitch><step>A</step><alter>-1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">begin</beam></note>
+<note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">continue</beam></note>
+<note><pitch><step>C</step><alter>-1</alter><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">continue</beam></note>
+<note><pitch><step>D</step><alter>-1</alter><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">end</beam></note>
+<note><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">begin</beam></note>
+<note><pitch><step>F</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">continue</beam></note>
+<note><pitch><step>G</step><alter>-1</alter><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">continue</beam></note>
+<note><pitch><step>A</step><alter>-1</alter><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">end</beam></note>
+</measure>
+<measure number="2">
+<harmony><root><root-step>D</root-step><root-alter>-1</root-alter></root><kind text="7">dominant</kind><staff>1</staff></harmony>
+<note><pitch><step>C</step><alter>-1</alter><octave>6</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">begin</beam></note>
+<note><pitch><step>B</step><alter>-1</alter><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">continue</beam></note>
+<note><pitch><step>A</step><alter>-1</alter><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">continue</beam></note>
+<note><pitch><step>G</step><alter>-1</alter><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">end</beam></note>
+<note><pitch><step>F</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">begin</beam></note>
+<note><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">continue</beam></note>
+<note><pitch><step>D</step><alter>-1</alter><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">continue</beam></note>
+<note><pitch><step>C</step><alter>-1</alter><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">end</beam></note>
+</measure>
+<measure number="3">
+<harmony><root><root-step>G</root-step><root-alter>-1</root-alter></root><kind text="maj7">major-seventh</kind><staff>1</staff></harmony>
+<note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>48</duration><voice>1</voice><type>whole</type><staff>1</staff></note>
+</measure>
+<measure number="4">
+<note><rest/><duration>48</duration><voice>1</voice><type>whole</type><staff>1</staff></note>
+<barline location="right"><bar-style>light-heavy</bar-style></barline>
+</measure>
+</part>
+</score-partwise>

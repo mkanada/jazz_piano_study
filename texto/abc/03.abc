@@ -1,0 +1,225 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 3
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:17
+T:Ex. 3.1
+N:Dó maior, uma oitava, mãos separadas. Observe onde o polegar passa (m.d.: depois do 3; m.e.: o dedo 3 passa por cima do polegar).
+N:id c3a
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+!1!C2 !2!D2 !3!E2 !1!F2 | !2!G2 !3!A2 !4!B2 !5!c2 |
+V:2 clef=bass name="Mão esquerda"
+!5!C,2 !4!D,2 !3!E,2 !2!F,2 | !1!G,2 !3!A,2 !2!B,2 !1!C2 |
+V:1
+c2 B2 A2 G2 | F2 E2 D2 C2 |]
+V:2
+C2 B,2 A,2 G,2 | F,2 E,2 D,2 C,2 |]
+
+X:18
+T:Ex. 3.2, Dó
+N:Escalas maiores em duas oitavas, mãos juntas. Dedilhado impresso na subida; na descida, use o mesmo ao contrário.
+N:id s_esc_C
+M:4/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+!1!C!2!D!3!E!1!F !2!G!3!A!4!B!1!c | !2!d!3!e!1!f!2!g !3!a!4!b!5!c'b | agfe dcBA | GFED C4 |]
+V:2 clef=bass name="Mão esquerda"
+!5!C,,!4!D,,!3!E,,!2!F,, !1!G,,!3!A,,!2!B,,!1!C, | !4!D,!3!E,!2!F,!1!G, !3!A,!2!B,!1!CB, | A,G,F,E, D,C,B,,A,, | G,,F,,E,,D,, C,,4 |]
+
+X:19
+T:Ex. 3.2, Sol
+N:Escalas maiores em duas oitavas, mãos juntas. Dedilhado impresso na subida; na descida, use o mesmo ao contrário.
+N:id s_esc_G
+M:4/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+!1!G,!2!A,!3!B,!1!C !2!D!3!E!4!F!1!G | !2!A!3!B!1!c!2!d !3!e!4!f!5!gf | edcB AGFE | DCB,A, G,4 |]
+V:2 clef=bass name="Mão esquerda"
+!5!G,,!4!A,,!3!B,,!2!C, !1!D,!3!E,!2!F,!1!G, | !4!A,!3!B,!2!C!1!D !3!E!2!F!1!GF | EDCB, A,G,F,E, | D,C,B,,A,, G,,4 |]
+
+X:20
+T:Ex. 3.2, Ré
+N:Escalas maiores em duas oitavas, mãos juntas. Dedilhado impresso na subida; na descida, use o mesmo ao contrário.
+N:id s_esc_D
+M:4/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:D
+V:1 clef=treble name="Mão direita"
+!1!D!2!E!3!F!1!G !2!A!3!B!4!c!1!d | !2!e!3!f!1!g!2!a !3!b!4!c'!5!d'c' | bagf edcB | AGFE D4 |]
+V:2 clef=bass name="Mão esquerda"
+!5!D,,!4!E,,!3!F,,!2!G,, !1!A,,!3!B,,!2!C,!1!D, | !4!E,!3!F,!2!G,!1!A, !3!B,!2!C!1!DC | B,A,G,F, E,D,C,B,, | A,,G,,F,,E,, D,,4 |]
+
+X:21
+T:Ex. 3.2, Lá
+N:Escalas maiores em duas oitavas, mãos juntas. Dedilhado impresso na subida; na descida, use o mesmo ao contrário.
+N:id s_esc_A
+M:4/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:A
+V:1 clef=treble name="Mão direita"
+!1!A,!2!B,!3!C!1!D !2!E!3!F!4!G!1!A | !2!B!3!c!1!d!2!e !3!f!4!g!5!ag | fedc BAGF | EDCB, A,4 |]
+V:2 clef=bass name="Mão esquerda"
+!5!A,,!4!B,,!3!C,!2!D, !1!E,!3!F,!2!G,!1!A, | !4!B,!3!C!2!D!1!E !3!F!2!G!1!AG | FEDC B,A,G,F, | E,D,C,B,, A,,4 |]
+
+X:22
+T:Ex. 3.3, Mi
+N:Escalas maiores em duas oitavas, mãos juntas. Dedilhado impresso na subida; na descida, use o mesmo ao contrário.
+N:id s_esc_E
+M:4/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:E
+V:1 clef=treble name="Mão direita"
+!1!E!2!F!3!G!1!A !2!B!3!c!4!d!1!e | !2!f!3!g!1!a!2!b !3!c'!4!d'!5!e'd' | c'bag fedc | BAGF E4 |]
+V:2 clef=bass name="Mão esquerda"
+!5!E,,!4!F,,!3!G,,!2!A,, !1!B,,!3!C,!2!D,!1!E, | !4!F,!3!G,!2!A,!1!B, !3!C!2!D!1!ED | CB,A,G, F,E,D,C, | B,,A,,G,,F,, E,,4 |]
+
+X:23
+T:Ex. 3.3, Si
+N:Escalas maiores em duas oitavas, mãos juntas. Dedilhado impresso na subida; na descida, use o mesmo ao contrário.
+N:id s_esc_B
+M:4/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:B
+V:1 clef=treble name="Mão direita"
+!1!B,!2!C!3!D!1!E !2!F!3!G!4!A!1!B | !2!c!3!d!1!e!2!f !3!g!4!a!5!ba | gfed cBAG | FEDC B,4 |]
+V:2 clef=bass name="Mão esquerda"
+!4!B,,!3!C,!2!D,!1!E, !4!F,!3!G,!2!A,!1!B, | !3!C!2!D!1!E!4!F !3!G!2!A!1!BA | GFED CB,A,G, | F,E,D,C, B,,4 |]
+
+X:24
+T:Ex. 3.3, Fá
+N:Escalas maiores em duas oitavas, mãos juntas. Dedilhado impresso na subida; na descida, use o mesmo ao contrário.
+N:id s_esc_F
+M:4/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+!1!F,!2!G,!3!A,!4!B, !1!C!2!D!3!E!1!F | !2!G!3!A!4!B!1!c !2!d!3!e!4!fe | dcBA GFED | CB,A,G, F,4 |]
+V:2 clef=bass name="Mão esquerda"
+!5!F,,!4!G,,!3!A,,!2!B,, !1!C,!3!D,!2!E,!1!F, | !4!G,!3!A,!2!B,!1!C !3!D!2!E!1!FE | DCB,A, G,F,E,D, | C,B,,A,,G,, F,,4 |]
+
+X:25
+T:Ex. 3.3, Si♭
+N:Escalas maiores em duas oitavas, mãos juntas. Dedilhado impresso na subida; na descida, use o mesmo ao contrário.
+N:id s_esc_Bb
+M:4/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:Bb
+V:1 clef=treble name="Mão direita"
+!2!B,!1!C!2!D!3!E !1!F!2!G!3!A!4!B | !1!c!2!d!3!e!1!f !2!g!3!a!4!ba | gfed cBAG | FEDC B,4 |]
+V:2 clef=bass name="Mão esquerda"
+!3!B,,!2!C,!1!D,!4!E, !3!F,!2!G,!1!A,!3!B, | !2!C!1!D!4!E!3!F !2!G!1!A!3!BA | GFED CB,A,G, | F,E,D,C, B,,4 |]
+
+X:26
+T:Ex. 3.4, Mi♭
+N:Escalas maiores em duas oitavas, mãos juntas. Dedilhado impresso na subida; na descida, use o mesmo ao contrário.
+N:id s_esc_Eb
+M:4/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+!3!E!1!F!2!G!3!A !4!B!1!c!2!d!3!e | !1!f!2!g!3!a!4!b !1!c'!2!d'!3!e'd' | c'bag fedc | BAGF E4 |]
+V:2 clef=bass name="Mão esquerda"
+!3!E,,!2!F,,!1!G,,!4!A,, !3!B,,!2!C,!1!D,!3!E, | !2!F,!1!G,!4!A,!3!B, !2!C!1!D!3!ED | CB,A,G, F,E,D,C, | B,,A,,G,,F,, E,,4 |]
+
+X:27
+T:Ex. 3.4, Lá♭
+N:Escalas maiores em duas oitavas, mãos juntas. Dedilhado impresso na subida; na descida, use o mesmo ao contrário.
+N:id s_esc_Ab
+M:4/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:Ab
+V:1 clef=treble name="Mão direita"
+!3!A,!4!B,!1!C!2!D !3!E!1!F!2!G!3!A | !4!B!1!c!2!d!3!e !1!f!2!g!3!ag | fedc BAGF | EDCB, A,4 |]
+V:2 clef=bass name="Mão esquerda"
+!3!A,,!2!B,,!1!C,!4!D, !3!E,!2!F,!1!G,!3!A, | !2!B,!1!C!4!D!3!E !2!F!1!G!3!AG | FEDC B,A,G,F, | E,D,C,B,, A,,4 |]
+
+X:28
+T:Ex. 3.4, Ré♭
+N:Escalas maiores em duas oitavas, mãos juntas. Dedilhado impresso na subida; na descida, use o mesmo ao contrário.
+N:id s_esc_Db
+M:4/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:Db
+V:1 clef=treble name="Mão direita"
+!2!D!3!E!1!F!2!G !3!A!4!B!1!c!2!d | !3!e!1!f!2!g!3!a !4!b!1!c'!2!d'c' | bagf edcB | AGFE D4 |]
+V:2 clef=bass name="Mão esquerda"
+!3!D,,!2!E,,!1!F,,!4!G,, !3!A,,!2!B,,!1!C,!3!D, | !2!E,!1!F,!4!G,!3!A, !2!B,!1!C!3!DC | B,A,G,F, E,D,C,B,, | A,,G,,F,,E,, D,,4 |]
+
+X:29
+T:Ex. 3.4, Sol♭
+N:Escalas maiores em duas oitavas, mãos juntas. Dedilhado impresso na subida; na descida, use o mesmo ao contrário.
+N:id s_esc_Gb
+M:4/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:Gb
+V:1 clef=treble name="Mão direita"
+!2!G,!3!A,!4!B,!1!C !2!D!3!E!1!F!2!G | !3!A!4!B!1!c!2!d !3!e!1!f!2!gf | edcB AGFE | DCB,A, G,4 |]
+V:2 clef=bass name="Mão esquerda"
+!4!G,,!3!A,,!2!B,,!1!C, !3!D,!2!E,!1!F,!4!G, | !3!A,!2!B,!1!C!3!D !2!E!1!F!4!GF | EDCB, A,G,F,E, | D,C,B,,A,, G,,4 |]
+
+X:30
+T:Ex. 3.5
+N:Em terças quebradas: a escala vira melodia.
+N:id c3b
+M:4/4
+L:1/8
+Q:1/4=92
+K:C
+CEDF EGFA | GBAc Bd c2 |
+cABG AFGE | FDEC DB, C2 |]
+
+X:31
+T:Ex. 3.6
+N:Em ritmos diferentes, com acento nos "e". Isto já é treino de swing.
+N:id c3c
+M:4/4
+L:1/8
+Q:1/4=92
+K:C
+C!>!DE!>!F G!>!AB!>!c | d!>!cB!>!A G!>!FE!>!D | C2 z !>!G z2 !>!c2 | z !>!G z2 C4 |]
+
+X:32
+T:Ex. 3.7
+N:Em grupos de quatro a partir de cada grau (sequência).
+N:id c3d
+M:4/4
+L:1/8
+Q:1/4=92
+K:C
+CDEF DEFG | EFGA FGAB | GABc ABcd | c8 |]

@@ -1,0 +1,656 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, apêndice A
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:490
+T:Ex. A.1, Fund.
+N:Dó: posição fundamental, rootless e duas mãos.
+N:id s_dic1_C
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Cmaj7"[CEGB]8 | "C6"[CEGA]8 | "Cm7"[C_EG_B]8 | "Cm6"[C_EGA]8 | "CmMaj7"[C_EGB]8 |
+
+X:491
+T:Ex. A.1, parte 2
+N:Dó: posição fundamental, rootless e duas mãos.
+N:id s_dic2_C
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"C7"[CEG_B]8 | "C7sus4"[CFG_B]8 | "C7#5"[CE^G_B]8 | "Cm7b5"[C_E_G_B]8 | "Cdim7"[C_E_GA]8 |
+
+X:492
+T:Ex. A.1, Rootless A
+N:Dó: posição fundamental, rootless e duas mãos.
+N:id s_dic3_C
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Cmaj7"[E,G,B,D]8 | "Cm7"[_E,G,_B,D]8 | "C13"[E,A,_B,D]8 | "C7alt"[E,_A,_B,^D]8 | "Cm7b5"[_E,_G,_B,C]8 | "Cm6"[_E,G,A,D]8 |
+
+X:493
+T:Ex. A.1, Rootless B
+N:Dó: posição fundamental, rootless e duas mãos.
+N:id s_dic4_C
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Cmaj7"[B,DEG]8 | "Cm7"[_B,D_EG]8 | "C13"[_B,DEA]8 | "C7alt"[_B,^DE_A]8 | "Cm7b5"[_B,C_E_G]8 | "Cm6"[A,D_EG]8 |
+
+X:494
+T:Ex. A.1, Duas mãos
+N:Dó: posição fundamental, rootless e duas mãos.
+N:id s_dic5_C
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Cmaj7"[EBd]8 | "Cm7"[_E_Bd]8 | "C13"[_B,EA]8 | "C7(b9)"[E_B_d]8 | "C7(#9)"[E_B^d]8 | "C7(#11)"[_B,E^F]8 |
+V:2 clef=bass name="Mão esquerda"
+C,,8 | C,,8 | C,,8 | C,,8 | C,,8 | C,,8 |
+
+X:495
+T:Ex. A.2, Fund.
+N:Fá: posição fundamental, rootless e duas mãos.
+N:id s_dic1_F
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Fmaj7"[FAce]8 | "F6"[FAcd]8 | "Fm7"[F_Ac_e]8 | "Fm6"[F_Acd]8 | "FmMaj7"[F_Ace]8 |
+
+X:496
+T:Ex. A.2, parte 2
+N:Fá: posição fundamental, rootless e duas mãos.
+N:id s_dic2_F
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"F7"[FAc_e]8 | "F7sus4"[F_Bc_e]8 | "F7#5"[FA^c_e]8 | "Fm7b5"[F_A_c_e]8 | "Fdim7"[F_A_cd]8 |
+
+X:497
+T:Ex. A.2, Rootless A
+N:Fá: posição fundamental, rootless e duas mãos.
+N:id s_dic3_F
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Fmaj7"[A,CEG]8 | "Fm7"[_A,C_EG]8 | "F13"[A,D_EG]8 | "F7alt"[A,_D_E^G]8 | "Fm7b5"[_A,_C_EF]8 | "Fm6"[_A,CDG]8 |
+
+X:498
+T:Ex. A.2, Rootless B
+N:Fá: posição fundamental, rootless e duas mãos.
+N:id s_dic4_F
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Fmaj7"[E,G,A,C]8 | "Fm7"[_E,G,_A,C]8 | "F13"[_E,G,A,D]8 | "F7alt"[_E,^G,A,_D]8 | "Fm7b5"[_E,F,_A,_C]8 | "Fm6"[D,G,_A,C]8 |
+
+X:499
+T:Ex. A.2, Duas mãos
+N:Fá: posição fundamental, rootless e duas mãos.
+N:id s_dic5_F
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Fmaj7"[Aeg]8 | "Fm7"[_A_eg]8 | "F13"[_EAd]8 | "F7(b9)"[A_e_g]8 | "F7(#9)"[A_e^g]8 | "F7(#11)"[_EAB]8 |
+V:2 clef=bass name="Mão esquerda"
+F,,8 | F,,8 | F,,8 | F,,8 | F,,8 | F,,8 |
+
+X:500
+T:Ex. A.3, Fund.
+N:Si♭: posição fundamental, rootless e duas mãos.
+N:id s_dic1_Bb
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Bbmaj7"[_B,DFA]8 | "Bb6"[_B,DFG]8 | "Bbm7"[_B,_DF_A]8 | "Bbm6"[_B,_DFG]8 | "BbmMaj7"[_B,_DFA]8 |
+
+X:501
+T:Ex. A.3, parte 2
+N:Si♭: posição fundamental, rootless e duas mãos.
+N:id s_dic2_Bb
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Bb7"[_B,DF_A]8 | "Bb7sus4"[_B,_EF_A]8 | "Bb7#5"[_B,D^F_A]8 | "Bbm7b5"[_B,_D_F_A]8 | "Bbdim7"[_B,_D_FG]8 |
+
+X:502
+T:Ex. A.3, Rootless A
+N:Si♭: posição fundamental, rootless e duas mãos.
+N:id s_dic3_Bb
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Bbmaj7"[D,F,A,C]8 | "Bbm7"[_D,F,_A,C]8 | "Bb13"[D,G,_A,C]8 | "Bb7alt"[D,_G,_A,^C]8 | "Bbm7b5"[_D,_F,_A,_B,]8 | "Bbm6"[_D,F,G,C]8 |
+
+X:503
+T:Ex. A.3, Rootless B
+N:Si♭: posição fundamental, rootless e duas mãos.
+N:id s_dic4_Bb
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Bbmaj7"[A,CDF]8 | "Bbm7"[_A,C_DF]8 | "Bb13"[_A,CDG]8 | "Bb7alt"[_A,^CD_G]8 | "Bbm7b5"[_A,_B,_D_F]8 | "Bbm6"[G,C_DF]8 |
+
+X:504
+T:Ex. A.3, Duas mãos
+N:Si♭: posição fundamental, rootless e duas mãos.
+N:id s_dic5_Bb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Bbmaj7"[DAc]8 | "Bbm7"[_D_Ac]8 | "Bb13"[_Adg]8 | "Bb7(b9)"[D_A_c]8 | "Bb7(#9)"[D_A^c]8 | "Bb7(#11)"[_Ade]8 |
+V:2 clef=bass name="Mão esquerda"
+_B,,8 | _B,,8 | _B,,8 | _B,,8 | _B,,8 | _B,,8 |
+
+X:505
+T:Ex. A.4, Fund.
+N:Mi♭: posição fundamental, rootless e duas mãos.
+N:id s_dic1_Eb
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Ebmaj7"[_EG_Bd]8 | "Eb6"[_EG_Bc]8 | "Ebm7"[_E_G_B_d]8 | "Ebm6"[_E_G_Bc]8 | "EbmMaj7"[_E_G_Bd]8 |
+
+X:506
+T:Ex. A.4, parte 2
+N:Mi♭: posição fundamental, rootless e duas mãos.
+N:id s_dic2_Eb
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Eb7"[_EG_B_d]8 | "Eb7sus4"[_E_A_B_d]8 | "Eb7#5"[_EGB_d]8 | "Ebm7b5"[_E_GA_d]8 | "Ebdim7"[_E_GAc]8 |
+
+X:507
+T:Ex. A.4, Rootless A
+N:Mi♭: posição fundamental, rootless e duas mãos.
+N:id s_dic3_Eb
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Ebmaj7"[G,_B,DF]8 | "Ebm7"[_G,_B,_DF]8 | "Eb13"[G,C_DF]8 | "Eb7alt"[G,_C_D^F]8 | "Ebm7b5"[_G,A,_D_E]8 | "Ebm6"[_G,_B,CF]8 |
+
+X:508
+T:Ex. A.4, Rootless B
+N:Mi♭: posição fundamental, rootless e duas mãos.
+N:id s_dic4_Eb
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Ebmaj7"[D,F,G,_B,]8 | "Ebm7"[_D,F,_G,_B,]8 | "Eb13"[_D,F,G,C]8 | "Eb7alt"[_D,^F,G,_C]8 | "Ebm7b5"[_D,_E,_G,A,]8 | "Ebm6"[C,F,_G,_B,]8 |
+
+X:509
+T:Ex. A.4, Duas mãos
+N:Mi♭: posição fundamental, rootless e duas mãos.
+N:id s_dic5_Eb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Ebmaj7"[Gdf]8 | "Ebm7"[_G_df]8 | "Eb13"[_DGc]8 | "Eb7(b9)"[G_d_f]8 | "Eb7(#9)"[G_d^f]8 | "Eb7(#11)"[_DGA]8 |
+V:2 clef=bass name="Mão esquerda"
+_E,,8 | _E,,8 | _E,,8 | _E,,8 | _E,,8 | _E,,8 |
+
+X:510
+T:Ex. A.5, Fund.
+N:Lá♭: posição fundamental, rootless e duas mãos.
+N:id s_dic1_Ab
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Abmaj7"[_A,C_EG]8 | "Ab6"[_A,C_EF]8 | "Abm7"[_A,_C_E_G]8 | "Abm6"[_A,_C_EF]8 | "AbmMaj7"[_A,_C_EG]8 |
+
+X:511
+T:Ex. A.5, parte 2
+N:Lá♭: posição fundamental, rootless e duas mãos.
+N:id s_dic2_Ab
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Ab7"[_A,C_E_G]8 | "Ab7sus4"[_A,_D_E_G]8 | "Ab7#5"[_A,CE_G]8 | "Abm7b5"[_A,_CD_G]8 | "Abdim7"[_A,_CDF]8 |
+
+X:512
+T:Ex. A.5, Rootless A
+N:Lá♭: posição fundamental, rootless e duas mãos.
+N:id s_dic3_Ab
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Abmaj7"[C,_E,G,_B,]8 | "Abm7"[_C_E_G_B]8 | "Ab13"[C,F,_G,_B,]8 | "Ab7alt"[C,_F,_G,B,]8 | "Abm7b5"[_CD_G_A]8 | "Abm6"[_C_EF_B]8 |
+
+X:513
+T:Ex. A.5, Rootless B
+N:Lá♭: posição fundamental, rootless e duas mãos.
+N:id s_dic4_Ab
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Abmaj7"[G,_B,C_E]8 | "Abm7"[_G,_B,_C_E]8 | "Ab13"[_G,_B,CF]8 | "Ab7alt"[_G,B,C_F]8 | "Abm7b5"[_G,_A,_CD]8 | "Abm6"[F,_B,_C_E]8 |
+
+X:514
+T:Ex. A.5, Duas mãos
+N:Lá♭: posição fundamental, rootless e duas mãos.
+N:id s_dic5_Ab
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Abmaj7"[CG_B]8 | "Abm7"[_c_g_b]8 | "Ab13"[_Gcf]8 | "Ab7(b9)"[C_GA]8 | "Ab7(#9)"[C_GB]8 | "Ab7(#11)"[_Gcd]8 |
+V:2 clef=bass name="Mão esquerda"
+_A,,8 | _A,,8 | _A,,8 | _A,,8 | _A,,8 | _A,,8 |
+
+X:515
+T:Ex. A.6, Fund.
+N:Ré♭: posição fundamental, rootless e duas mãos.
+N:id s_dic1_Db
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Dbmaj7"[_DF_Ac]8 | "Db6"[_DF_A_B]8 | "Dbm7"[_D_F_A_c]8 | "Dbm6"[_D_F_A_B]8 | "DbmMaj7"[_D_F_Ac]8 |
+
+X:516
+T:Ex. A.6, parte 2
+N:Ré♭: posição fundamental, rootless e duas mãos.
+N:id s_dic2_Db
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Db7"[_DF_A_c]8 | "Db7sus4"[_D_G_A_c]8 | "Db7#5"[_DFA_c]8 | "Dbm7b5"[_D_FG_c]8 | "Dbdim7"[_D_FG_B]8 |
+
+X:517
+T:Ex. A.6, Rootless A
+N:Ré♭: posição fundamental, rootless e duas mãos.
+N:id s_dic3_Db
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Dbmaj7"[F,_A,C_E]8 | "Dbm7"[_F,_A,_C_E]8 | "Db13"[F,_B,_C_E]8 | "Db7alt"[F,A,_CE]8 | "Dbm7b5"[_F,G,_C_D]8 | "Dbm6"[_F,_A,_B,_E]8 |
+
+X:518
+T:Ex. A.6, Rootless B
+N:Ré♭: posição fundamental, rootless e duas mãos.
+N:id s_dic4_Db
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Dbmaj7"[C,_E,F,_A,]8 | "Dbm7"[_C_E_F_A]8 | "Db13"[_C_EF_B]8 | "Db7alt"[_CEFA]8 | "Dbm7b5"[_C_D_FG]8 | "Dbm6"[_B,_E_F_A]8 |
+
+X:519
+T:Ex. A.6, Duas mãos
+N:Ré♭: posição fundamental, rootless e duas mãos.
+N:id s_dic5_Db
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dbmaj7"[Fc_e]8 | "Dbm7"[_F_c_e]8 | "Db13"[_CF_B]8 | "Db7(b9)"[F_cd]8 | "Db7(#9)"[F_ce]8 | "Db7(#11)"[_CFG]8 |
+V:2 clef=bass name="Mão esquerda"
+_D,,8 | _D,,8 | _D,,8 | _D,,8 | _D,,8 | _D,,8 |
+
+X:520
+T:Ex. A.7, Fund.
+N:Sol♭: posição fundamental, rootless e duas mãos.
+N:id s_dic1_Gb
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Gbmaj7"[_G_B_df]8 | "Gb6"[_G_B_d_e]8 | "Gbm7"[_GA_d_f]8 | "Gbm6"[_GA_d_e]8 | "GbmMaj7"[_GA_df]8 |
+
+X:521
+T:Ex. A.7, parte 2
+N:Sol♭: posição fundamental, rootless e duas mãos.
+N:id s_dic2_Gb
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Gb7"[_G_B_d_f]8 | "Gb7sus4"[_G_c_d_f]8 | "Gb7#5"[_G_Bd_f]8 | "Gbm7b5"[_GAc_f]8 | "Gbdim7"[_GAc_e]8 |
+
+X:522
+T:Ex. A.7, Rootless A
+N:Sol♭: posição fundamental, rootless e duas mãos.
+N:id s_dic3_Gb
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Gbmaj7"[_B,_DF_A]8 | "Gbm7"[A,_D_F_A]8 | "Gb13"[_B,_E_F_A]8 | "Gb7alt"[_B,D_FA]8 | "Gbm7b5"[A,C_F_G]8 | "Gbm6"[A,_D_E_A]8 |
+
+X:523
+T:Ex. A.7, Rootless B
+N:Sol♭: posição fundamental, rootless e duas mãos.
+N:id s_dic4_Gb
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Gbmaj7"[F,_A,_B,_D]8 | "Gbm7"[_F,_A,=A,_D]8 | "Gb13"[_F,_A,_B,_E]8 | "Gb7alt"[_F,A,_B,D]8 | "Gbm7b5"[_F,_G,A,C]8 | "Gbm6"[_E,_A,=A,_D]8 |
+
+X:524
+T:Ex. A.7, Duas mãos
+N:Sol♭: posição fundamental, rootless e duas mãos.
+N:id s_dic5_Gb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Gbmaj7"[_Bf_a]8 | "Gbm7"[A_f_a]8 | "Gb13"[_F_B_e]8 | "Gb7(b9)"[_B_fg]8 | "Gb7(#9)"[_B_fa]8 | "Gb7(#11)"[_F_Bc]8 |
+V:2 clef=bass name="Mão esquerda"
+_G,,8 | _G,,8 | _G,,8 | _G,,8 | _G,,8 | _G,,8 |
+
+X:525
+T:Ex. A.8, Fund.
+N:Si: posição fundamental, rootless e duas mãos.
+N:id s_dic1_B
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Bmaj7"[B,^D^F^A]8 | "B6"[B,^D^F^G]8 | "Bm7"[B,D^FA]8 | "Bm6"[B,D^F^G]8 | "BmMaj7"[B,D^F^A]8 |
+
+X:526
+T:Ex. A.8, parte 2
+N:Si: posição fundamental, rootless e duas mãos.
+N:id s_dic2_B
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"B7"[B,^D^FA]8 | "B7sus4"[B,E^FA]8 | "B7#5"[B,^DGA]8 | "Bm7b5"[B,DFA]8 | "Bdim7"[B,DF_A]8 |
+
+X:527
+T:Ex. A.8, Rootless A
+N:Si: posição fundamental, rootless e duas mãos.
+N:id s_dic3_B
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Bmaj7"[^D,^F,^A,^C]8 | "Bm7"[D,^F,A,^C]8 | "B13"[^D,^G,A,^C]8 | "B7alt"[^D,G,A,=D]8 | "Bm7b5"[D,F,A,B,]8 | "Bm6"[D,^F,^G,^C]8 |
+
+X:528
+T:Ex. A.8, Rootless B
+N:Si: posição fundamental, rootless e duas mãos.
+N:id s_dic4_B
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Bmaj7"[^A,^C^D^F]8 | "Bm7"[A,^CD^F]8 | "B13"[A,^C^D^G]8 | "B7alt"[A,D^DG]8 | "Bm7b5"[A,B,DF]8 | "Bm6"[^G,^CD^F]8 |
+
+X:529
+T:Ex. A.8, Duas mãos
+N:Si: posição fundamental, rootless e duas mãos.
+N:id s_dic5_B
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Bmaj7"[^D^A^c]8 | "Bm7"[DA^c]8 | "B13"[A^d^g]8 | "B7(b9)"[^DAc]8 | "B7(#9)"[^DA=d]8 | "B7(#11)"[A^d^e]8 |
+V:2 clef=bass name="Mão esquerda"
+B,,8 | B,,8 | B,,8 | B,,8 | B,,8 | B,,8 |
+
+X:530
+T:Ex. A.9, Fund.
+N:Mi: posição fundamental, rootless e duas mãos.
+N:id s_dic1_E
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Emaj7"[E^GB^d]8 | "E6"[E^GB^c]8 | "Em7"[EGBd]8 | "Em6"[EGB^c]8 | "EmMaj7"[EGB^d]8 |
+
+X:531
+T:Ex. A.9, parte 2
+N:Mi: posição fundamental, rootless e duas mãos.
+N:id s_dic2_E
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"E7"[E^GBd]8 | "E7sus4"[EABd]8 | "E7#5"[E^G^Bd]8 | "Em7b5"[EG_Bd]8 | "Edim7"[EG_B_d]8 |
+
+X:532
+T:Ex. A.9, Rootless A
+N:Mi: posição fundamental, rootless e duas mãos.
+N:id s_dic3_E
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Emaj7"[^G,B,^D^F]8 | "Em7"[G,B,D^F]8 | "E13"[^G,^CD^F]8 | "E7alt"[^G,CD=G]8 | "Em7b5"[G,_B,DE]8 | "Em6"[G,B,^C^F]8 |
+
+X:533
+T:Ex. A.9, Rootless B
+N:Mi: posição fundamental, rootless e duas mãos.
+N:id s_dic4_E
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Emaj7"[^D,^F,^G,B,]8 | "Em7"[D,^F,G,B,]8 | "E13"[D,^F,^G,^C]8 | "E7alt"[D,G,^G,C]8 | "Em7b5"[D,E,G,_B,]8 | "Em6"[^C,^F,G,B,]8 |
+
+X:534
+T:Ex. A.9, Duas mãos
+N:Mi: posição fundamental, rootless e duas mãos.
+N:id s_dic5_E
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Emaj7"[^G^d^f]8 | "Em7"[Gd^f]8 | "E13"[D^G^c]8 | "E7(b9)"[^Gdf]8 | "E7(#9)"[^Gd=g]8 | "E7(#11)"[D^G^A]8 |
+V:2 clef=bass name="Mão esquerda"
+E,,8 | E,,8 | E,,8 | E,,8 | E,,8 | E,,8 |
+
+X:535
+T:Ex. A.10, Fund.
+N:Lá: posição fundamental, rootless e duas mãos.
+N:id s_dic1_A
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Amaj7"[A,^CE^G]8 | "A6"[A,^CE^F]8 | "Am7"[A,CEG]8 | "Am6"[A,CE^F]8 | "AmMaj7"[A,CE^G]8 |
+
+X:536
+T:Ex. A.10, parte 2
+N:Lá: posição fundamental, rootless e duas mãos.
+N:id s_dic2_A
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"A7"[A,^CEG]8 | "A7sus4"[A,DEG]8 | "A7#5"[A,^C^EG]8 | "Am7b5"[A,C_EG]8 | "Adim7"[A,C_E_G]8 |
+
+X:537
+T:Ex. A.10, Rootless A
+N:Lá: posição fundamental, rootless e duas mãos.
+N:id s_dic3_A
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Amaj7"[^C,E,^G,B,]8 | "Am7"[C,E,G,B,]8 | "A13"[^C,^F,G,B,]8 | "A7alt"[^C,F,G,^B,]8 | "Am7b5"[C,_E,G,A,]8 | "Am6"[C,E,^F,B,]8 |
+
+X:538
+T:Ex. A.10, Rootless B
+N:Lá: posição fundamental, rootless e duas mãos.
+N:id s_dic4_A
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Amaj7"[^G,B,^CE]8 | "Am7"[G,B,CE]8 | "A13"[G,B,^C^F]8 | "A7alt"[G,^B,^CF]8 | "Am7b5"[G,A,C_E]8 | "Am6"[^F,B,CE]8 |
+
+X:539
+T:Ex. A.10, Duas mãos
+N:Lá: posição fundamental, rootless e duas mãos.
+N:id s_dic5_A
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Amaj7"[^C^GB]8 | "Am7"[CGB]8 | "A13"[G^c^f]8 | "A7(b9)"[^CG_B]8 | "A7(#9)"[^CG^B]8 | "A7(#11)"[G^c^d]8 |
+V:2 clef=bass name="Mão esquerda"
+A,,8 | A,,8 | A,,8 | A,,8 | A,,8 | A,,8 |
+
+X:540
+T:Ex. A.11, Fund.
+N:Ré: posição fundamental, rootless e duas mãos.
+N:id s_dic1_D
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Dmaj7"[D^FA^c]8 | "D6"[D^FAB]8 | "Dm7"[DFAc]8 | "Dm6"[DFAB]8 | "DmMaj7"[DFA^c]8 |
+
+X:541
+T:Ex. A.11, parte 2
+N:Ré: posição fundamental, rootless e duas mãos.
+N:id s_dic2_D
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"D7"[D^FAc]8 | "D7sus4"[DGAc]8 | "D7#5"[D^F^Ac]8 | "Dm7b5"[DF_Ac]8 | "Ddim7"[DF_A_c]8 |
+
+X:542
+T:Ex. A.11, Rootless A
+N:Ré: posição fundamental, rootless e duas mãos.
+N:id s_dic3_D
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Dmaj7"[^F,A,^CE]8 | "Dm7"[F,A,CE]8 | "D13"[^F,B,CE]8 | "D7alt"[^F,_B,C^E]8 | "Dm7b5"[F,_A,CD]8 | "Dm6"[F,A,B,E]8 |
+
+X:543
+T:Ex. A.11, Rootless B
+N:Ré: posição fundamental, rootless e duas mãos.
+N:id s_dic4_D
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Dmaj7"[^C,E,^F,A,]8 | "Dm7"[C,E,F,A,]8 | "D13"[C,E,^F,B,]8 | "D7alt"[C,^E,^F,_B,]8 | "Dm7b5"[C,D,F,_A,]8 | "Dm6"[B,EFA]8 |
+
+X:544
+T:Ex. A.11, Duas mãos
+N:Ré: posição fundamental, rootless e duas mãos.
+N:id s_dic5_D
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dmaj7"[^F^ce]8 | "Dm7"[Fce]8 | "D13"[C^FB]8 | "D7(b9)"[^Fc_e]8 | "D7(#9)"[^Fc^e]8 | "D7(#11)"[C^F^G]8 |
+V:2 clef=bass name="Mão esquerda"
+D,,8 | D,,8 | D,,8 | D,,8 | D,,8 | D,,8 |
+
+X:545
+T:Ex. A.12, Fund.
+N:Sol: posição fundamental, rootless e duas mãos.
+N:id s_dic1_G
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Gmaj7"[GBd^f]8 | "G6"[GBde]8 | "Gm7"[G_Bdf]8 | "Gm6"[G_Bde]8 | "GmMaj7"[G_Bd^f]8 |
+
+X:546
+T:Ex. A.12, parte 2
+N:Sol: posição fundamental, rootless e duas mãos.
+N:id s_dic2_G
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"G7"[GBdf]8 | "G7sus4"[Gcdf]8 | "G7#5"[GB^df]8 | "Gm7b5"[G_B_df]8 | "Gdim7"[G_B_d_f]8 |
+
+X:547
+T:Ex. A.12, Rootless A
+N:Sol: posição fundamental, rootless e duas mãos.
+N:id s_dic3_G
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Gmaj7"[B,D^FA]8 | "Gm7"[_B,DFA]8 | "G13"[B,EFA]8 | "G7alt"[B,_EF^A]8 | "Gm7b5"[_B,_DFG]8 | "Gm6"[_B,DEA]8 |
+
+X:548
+T:Ex. A.12, Rootless B
+N:Sol: posição fundamental, rootless e duas mãos.
+N:id s_dic4_G
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Gmaj7"[^F,A,B,D]8 | "Gm7"[F,A,_B,D]8 | "G13"[F,A,B,E]8 | "G7alt"[F,^A,B,_E]8 | "Gm7b5"[F,G,_B,_D]8 | "Gm6"[E,A,_B,D]8 |
+
+X:549
+T:Ex. A.12, Duas mãos
+N:Sol: posição fundamental, rootless e duas mãos.
+N:id s_dic5_G
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Gmaj7"[B^fa]8 | "Gm7"[_Bfa]8 | "G13"[FBe]8 | "G7(b9)"[Bf_a]8 | "G7(#9)"[Bf^a]8 | "G7(#11)"[FB^c]8 |
+V:2 clef=bass name="Mão esquerda"
+G,,8 | G,,8 | G,,8 | G,,8 | G,,8 | G,,8 |

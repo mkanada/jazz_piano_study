@@ -1,0 +1,467 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 14
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:212
+T:Ex. 14.1
+N:ii–V–I começando na forma A. Dedos 5-3-2-1 nas duas formas, em quase todos os tons; em mãos grandes, 4-3-2-1.
+N:id c14a
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Dm7"!5!!3!!2!!1![F,A,CE]8 | "G7"!5!!3!!2!!1![F,A,B,E]8 | "Cmaj7"!5!!3!!2!!1![E,G,B,D]8 | [E,G,B,D]8 |]
+w: A | B | A | *
+
+X:213
+T:Ex. 14.2
+N:ii–V–I começando na forma B (escrito em clave de sol para facilitar; é a mão esquerda).
+N:id c14b
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Dm7"!5!!3!!2!!1![CEFA]8 | "G7"!5!!3!!2!!1![B,EFA]8 | "Cmaj7"!5!!3!!2!!1![B,DEG]8 | [B,DEG]8 |]
+w: B | A | B | *
+
+X:214
+T:Ex. 14.3, Dó
+N:ii–V–I rootless, começando na forma A.
+N:id s_c14c_C
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Dm7"[F,A,CE]8 | "G7"[F,A,B,E]8 | "Cmaj7"[E,G,B,D]8 | [E,G,B,D]4 z4 |]
+
+X:215
+T:Ex. 14.3, Fá
+N:ii–V–I rootless, começando na forma A.
+N:id s_c14c_F
+M:4/4
+L:1/8
+Q:1/4=100
+K:F
+"Gm7"[B,DFA]8 | "C7"[B,DEA]8 | "Fmaj7"[A,CEG]8 | [A,CEG]4 z4 |]
+
+X:216
+T:Ex. 14.3, Si♭
+N:ii–V–I rootless, começando na forma A.
+N:id s_c14c_Bb
+M:4/4
+L:1/8
+Q:1/4=100
+K:Bb
+"Cm7"[E,G,B,D]8 | "F7"[E,G,A,D]8 | "Bbmaj7"[D,F,A,C]8 | [D,F,A,C]4 z4 |]
+
+X:217
+T:Ex. 14.3, Mi♭
+N:ii–V–I rootless, começando na forma A.
+N:id s_c14c_Eb
+M:4/4
+L:1/8
+Q:1/4=100
+K:Eb
+"Fm7"[A,CEG]8 | "Bb7"[A,CDG]8 | "Ebmaj7"[G,B,DF]8 | [G,B,DF]4 z4 |]
+
+X:218
+T:Ex. 14.3, Lá♭
+N:ii–V–I rootless, começando na forma A.
+N:id s_c14c_Ab
+M:4/4
+L:1/8
+Q:1/4=100
+K:Ab
+"Bbm7"[D,F,A,C]8 | "Eb7"[D,F,G,C]8 | "Abmaj7"[C,E,G,B,]8 | [C,E,G,B,]4 z4 |]
+
+X:219
+T:Ex. 14.3, Ré♭
+N:ii–V–I rootless, começando na forma A.
+N:id s_c14c_Db
+M:4/4
+L:1/8
+Q:1/4=100
+K:Db
+"Ebm7"[G,B,DF]8 | "Ab7"[G,B,CF]8 | "Dbmaj7"[F,A,CE]8 | [F,A,CE]4 z4 |]
+
+X:220
+T:Ex. 14.3, Sol♭
+N:ii–V–I rootless, começando na forma A.
+N:id s_c14c_Gb
+M:4/4
+L:1/8
+Q:1/4=100
+K:Gb
+"Abm7"[C,E,G,B,]8 | "Db7"[C,E,F,B,]8 | "Gbmaj7"[B,,D,F,A,]8 | [B,,D,F,A,]4 z4 |]
+
+X:221
+T:Ex. 14.3, Si
+N:ii–V–I rootless, começando na forma A.
+N:id s_c14c_B
+M:4/4
+L:1/8
+Q:1/4=100
+K:B
+"C#m7"[E,G,B,D]8 | "F#7"[E,G,A,D]8 | "Bmaj7"[D,F,A,C]8 | [D,F,A,C]4 z4 |]
+
+X:222
+T:Ex. 14.3, Mi
+N:ii–V–I rootless, começando na forma A.
+N:id s_c14c_E
+M:4/4
+L:1/8
+Q:1/4=100
+K:E
+"F#m7"[A,CEG]8 | "B7"[A,CDG]8 | "Emaj7"[G,B,DF]8 | [G,B,DF]4 z4 |]
+
+X:223
+T:Ex. 14.3, Lá
+N:ii–V–I rootless, começando na forma A.
+N:id s_c14c_A
+M:4/4
+L:1/8
+Q:1/4=100
+K:A
+"Bm7"[D,F,A,C]8 | "E7"[D,F,G,C]8 | "Amaj7"[C,E,G,B,]8 | [C,E,G,B,]4 z4 |]
+
+X:224
+T:Ex. 14.3, Ré
+N:ii–V–I rootless, começando na forma A.
+N:id s_c14c_D
+M:4/4
+L:1/8
+Q:1/4=100
+K:D
+"Em7"[G,B,DF]8 | "A7"[G,B,CF]8 | "Dmaj7"[F,A,CE]8 | [F,A,CE]4 z4 |]
+
+X:225
+T:Ex. 14.3, Sol
+N:ii–V–I rootless, começando na forma A.
+N:id s_c14c_G
+M:4/4
+L:1/8
+Q:1/4=100
+K:G
+"Am7"[C,E,G,B,]8 | "D7"[C,E,F,B,]8 | "Gmaj7"[B,,D,F,A,]8 | [B,,D,F,A,]4 z4 |]
+
+X:226
+T:Ex. 14.4, Dó
+N:ii–V–I rootless, começando na forma B.
+N:id s_c14d_C
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Dm7"[CEFA]8 | "G7"[B,EFA]8 | "Cmaj7"[B,DEG]8 | [B,DEG]4 z4 |]
+
+X:227
+T:Ex. 14.4, Fá
+N:ii–V–I rootless, começando na forma B.
+N:id s_c14d_F
+M:4/4
+L:1/8
+Q:1/4=100
+K:F
+"Gm7"[F,A,B,D]8 | "C7"[E,A,B,D]8 | "Fmaj7"[E,G,A,C]8 | [E,G,A,C]4 z4 |]
+
+X:228
+T:Ex. 14.4, Si♭
+N:ii–V–I rootless, começando na forma B.
+N:id s_c14d_Bb
+M:4/4
+L:1/8
+Q:1/4=100
+K:Bb
+"Cm7"[B,DEG]8 | "F7"[A,DEG]8 | "Bbmaj7"[A,CDF]8 | [A,CDF]4 z4 |]
+
+X:229
+T:Ex. 14.4, Mi♭
+N:ii–V–I rootless, começando na forma B.
+N:id s_c14d_Eb
+M:4/4
+L:1/8
+Q:1/4=100
+K:Eb
+"Fm7"[E,G,A,C]8 | "Bb7"[D,G,A,C]8 | "Ebmaj7"[D,F,G,B,]8 | [D,F,G,B,]4 z4 |]
+
+X:230
+T:Ex. 14.4, Lá♭
+N:ii–V–I rootless, começando na forma B.
+N:id s_c14d_Ab
+M:4/4
+L:1/8
+Q:1/4=100
+K:Ab
+"Bbm7"[A,CDF]8 | "Eb7"[G,CDF]8 | "Abmaj7"[G,B,CE]8 | [G,B,CE]4 z4 |]
+
+X:231
+T:Ex. 14.4, Ré♭
+N:ii–V–I rootless, começando na forma B.
+N:id s_c14d_Db
+M:4/4
+L:1/8
+Q:1/4=100
+K:Db
+"Ebm7"[D,F,G,B,]8 | "Ab7"[C,F,G,B,]8 | "Dbmaj7"[C,E,F,A,]8 | [C,E,F,A,]4 z4 |]
+
+X:232
+T:Ex. 14.4, Sol♭
+N:ii–V–I rootless, começando na forma B.
+N:id s_c14d_Gb
+M:4/4
+L:1/8
+Q:1/4=100
+K:Gb
+"Abm7"[G,B,CE]8 | "Db7"[F,B,CE]8 | "Gbmaj7"[F,A,B,D]8 | [F,A,B,D]4 z4 |]
+
+X:233
+T:Ex. 14.4, Si
+N:ii–V–I rootless, começando na forma B.
+N:id s_c14d_B
+M:4/4
+L:1/8
+Q:1/4=100
+K:B
+"C#m7"[B,DEG]8 | "F#7"[A,DEG]8 | "Bmaj7"[A,CDF]8 | [A,CDF]4 z4 |]
+
+X:234
+T:Ex. 14.4, Mi
+N:ii–V–I rootless, começando na forma B.
+N:id s_c14d_E
+M:4/4
+L:1/8
+Q:1/4=100
+K:E
+"F#m7"[E,G,A,C]8 | "B7"[D,G,A,C]8 | "Emaj7"[D,F,G,B,]8 | [D,F,G,B,]4 z4 |]
+
+X:235
+T:Ex. 14.4, Lá
+N:ii–V–I rootless, começando na forma B.
+N:id s_c14d_A
+M:4/4
+L:1/8
+Q:1/4=100
+K:A
+"Bm7"[A,CDF]8 | "E7"[G,CDF]8 | "Amaj7"[G,B,CE]8 | [G,B,CE]4 z4 |]
+
+X:236
+T:Ex. 14.4, Ré
+N:ii–V–I rootless, começando na forma B.
+N:id s_c14d_D
+M:4/4
+L:1/8
+Q:1/4=100
+K:D
+"Em7"[D,F,G,B,]8 | "A7"[C,F,G,B,]8 | "Dmaj7"[C,E,F,A,]8 | [C,E,F,A,]4 z4 |]
+
+X:237
+T:Ex. 14.4, Sol
+N:ii–V–I rootless, começando na forma B.
+N:id s_c14d_G
+M:4/4
+L:1/8
+Q:1/4=100
+K:G
+"Am7"[G,B,CE]8 | "D7"[F,B,CE]8 | "Gmaj7"[F,A,B,D]8 | [F,A,B,D]4 z4 |]
+
+X:238
+T:Ex. 14.5
+N:ii–V–i menor sem fundamental. No V, ♭9 e ♭13; no i, 6ª e 9ª.
+N:id c14e
+M:4/4
+L:1/8
+Q:1/4=100
+K:Cm
+"Dm7b5"[F,A,CD]8 | "G7alt"[F,A,=B,E]8 | "Cm6"[E,G,=A,D]8 | [E,G,=A,D]8 |]
+w: b3–b5–b7–1 | b7–b9–3–b13 | b3–5–6–9 | *
+
+X:239
+T:Ex. 14.6, Dó
+N:ii–V–i menor rootless nos 12 tons.
+N:id s_c14f_C
+M:4/4
+L:1/8
+Q:1/4=100
+K:Cm
+"Dm7b5"[F,A,CD]8 | "G7alt"[F,A,=B,E]8 | "Cm6"[E,G,=A,D]8 | [E,G,=A,D]4 z4 |]
+
+X:240
+T:Ex. 14.6, Fá
+N:ii–V–i menor rootless nos 12 tons.
+N:id s_c14f_F
+M:4/4
+L:1/8
+Q:1/4=100
+K:Fm
+"Gm7b5"[B,DFG]8 | "C7alt"[B,D=EA]8 | "Fm6"[A,C=DG]8 | [A,C=DG]4 z4 |]
+
+X:241
+T:Ex. 14.6, Si♭
+N:ii–V–i menor rootless nos 12 tons.
+N:id s_c14f_Bb
+M:4/4
+L:1/8
+Q:1/4=100
+K:Bbm
+"Cm7b5"[E,G,B,C]8 | "F7alt"[E,G,=A,D]8 | "Bbm6"[D,F,=G,C]8 | [D,F,=G,C]4 z4 |]
+
+X:242
+T:Ex. 14.6, Mi♭
+N:ii–V–i menor rootless nos 12 tons.
+N:id s_c14f_Eb
+M:4/4
+L:1/8
+Q:1/4=100
+K:Ebm
+"Fm7b5"[A,CEF]8 | "Bb7alt"[A,C=DG]8 | "Ebm6"[G,B,=CF]8 | [G,B,=CF]4 z4 |]
+
+X:243
+T:Ex. 14.6, Sol♯
+N:ii–V–i menor rootless nos 12 tons.
+N:id s_c14f_Ab
+M:4/4
+L:1/8
+Q:1/4=100
+K:G#m
+"A#m7b5"[C,E,G,A,]8 | "D#7alt"[C,E,=G,B,]8 | "G#m6"[B,,D,^E,A,]8 | [B,,D,^E,A,]4 z4 |]
+
+X:244
+T:Ex. 14.6, Dó♯
+N:ii–V–i menor rootless nos 12 tons.
+N:id s_c14f_Db
+M:4/4
+L:1/8
+Q:1/4=100
+K:C#m
+"D#m7b5"[F,A,CD]8 | "G#7alt"[F,A,^B,E]8 | "C#m6"[E,G,^A,D]8 | [E,G,^A,D]4 z4 |]
+
+X:245
+T:Ex. 14.6, Fá♯
+N:ii–V–i menor rootless nos 12 tons.
+N:id s_c14f_Gb
+M:4/4
+L:1/8
+Q:1/4=100
+K:F#m
+"G#m7b5"[B,DFG]8 | "C#7alt"[B,D^EA]8 | "F#m6"[A,C^DG]8 | [A,C^DG]4 z4 |]
+
+X:246
+T:Ex. 14.6, Si
+N:ii–V–i menor rootless nos 12 tons.
+N:id s_c14f_B
+M:4/4
+L:1/8
+Q:1/4=100
+K:Bm
+"C#m7b5"[E,G,B,C]8 | "F#7alt"[E,G,^A,D]8 | "Bm6"[D,F,^G,C]8 | [D,F,^G,C]4 z4 |]
+
+X:247
+T:Ex. 14.6, Mi
+N:ii–V–i menor rootless nos 12 tons.
+N:id s_c14f_E
+M:4/4
+L:1/8
+Q:1/4=100
+K:Em
+"F#m7b5"[A,CEF]8 | "B7alt"[A,C^DG]8 | "Em6"[G,B,^CF]8 | [G,B,^CF]4 z4 |]
+
+X:248
+T:Ex. 14.6, Lá
+N:ii–V–i menor rootless nos 12 tons.
+N:id s_c14f_A
+M:4/4
+L:1/8
+Q:1/4=100
+K:Am
+"Bm7b5"[D,F,A,B,]8 | "E7alt"[D,F,^G,C]8 | "Am6"[C,E,^F,B,]8 | [C,E,^F,B,]4 z4 |]
+
+X:249
+T:Ex. 14.6, Ré
+N:ii–V–i menor rootless nos 12 tons.
+N:id s_c14f_D
+M:4/4
+L:1/8
+Q:1/4=100
+K:Dm
+"Em7b5"[G,B,DE]8 | "A7alt"[G,B,^CF]8 | "Dm6"[F,A,=B,E]8 | [F,A,=B,E]4 z4 |]
+
+X:250
+T:Ex. 14.6, Sol
+N:ii–V–i menor rootless nos 12 tons.
+N:id s_c14f_G
+M:4/4
+L:1/8
+Q:1/4=100
+K:Gm
+"Am7b5"[C,E,G,A,]8 | "D7alt"[C,E,^F,B,]8 | "Gm6"[B,,D,=E,A,]8 | [B,,D,=E,A,]4 z4 |]
+
+X:251
+T:Ex. 14.7
+N:Três notas: a 3ª, a 7ª e uma cor.
+N:id c14g
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Dm7"!5!!2!!1![F,CE]8 | "G7"!5!!2!!1![F,B,E]8 | "Cmaj7"!5!!2!!1![E,B,D]8 | [E,B,D]8 |]
+w: b3–b7–9 | b7–3–13 | 3–7–9 | *
+
+X:252
+T:Ex. 14.8
+N:Blues em fá só com a esquerda. A direita está livre: improvise.
+N:id c14h
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+K:F
+"F7"[_E,G,A,D]8 | "Bb7"[D,G,_A,C]8 | "F7"[_E,G,A,D]8 | "Cm7"[_E,G,B,D]4 "F7"[_E,G,A,D]4 |
+"Bb7"[D,G,_A,C]8 | "Bdim7"[D,F,_A,=B,]8 | "F7"[_E,G,A,D]8 | "Am7b5"[G,A,C_E]4 "D7alt"[^F,B,C=F]4 |
+"Gm7"[F,A,B,D]8 | "C7"[E,A,B,D]8 | "F7"[_E,G,A,D]4 "D7alt"[^F,B,C=F]4 | "Gm7"[F,A,B,D]4 "C7alt"[E,_A,B,_E]4 |]
+
+X:253
+T:Ex. 14.9
+N:Solo de piano: fundamental no 1, rootless no 2, pedal ligando os dois.
+N:id c14i
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+N:Pedal direito: um por acorde, trocado a cada cifra.
+M:4/4
+L:1/8
+Q:"Balada ou swing lento" 1/4=76
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"!p!z A ce- e4 | "G7"dBAG- G4 | "Cmaj7"z E GB d2 c2 | "A7alt"_BcAG- G4 |]
+V:2 clef=bass name="Mão esquerda"
+D,,2 [F,A,CE]6 | G,,2 [F,A,B,E]6 | C,,2 [E,G,B,D]6 | A,,2 [G,_B,^CF]6 |]
+
+X:254
+T:Ex. 14.10
+N:"Sem Raiz", estudo original. A esquerda acompanha com Charleston e contratempos.
+N:id c14j
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing médio, 120" 1/4=120
+%%score {1 | 2}
+K:Bb
+V:1 clef=treble name="Mão direita"
+|: "Cm7"!mf!GBdc z B G2 | "F7"Aced- d2 c2 | "Bbmaj7"dBAF z D F2 | "G7alt"=B_AGE- E4 |
+V:2 clef=bass name="Mão esquerda"
+|: [E,G,B,D]3 [E,G,B,D] z4 | [E,G,A,D]3 [E,G,A,D] z4 | [D,F,A,C]3 [D,F,A,C] z4 | [F,_A,=B,E]3 [F,_A,=B,] z4 |
+V:1
+"Cm7"z E GB d2 cB | "F7"AGFE D2 C2 | "Bbmaj7"DFAc- c2 B2 | F4 z4 |
+V:2
+z [E,G,B,D]3 z4 | z [E,G,A,D]3 z4 | z [D,F,A,C]3 z4 | z8 |
+V:1
+"Fm7"!f!_Aceg z f e2 | "Bb7"dcB_A G2 F2 | "Ebmaj7"GBdf- f2 e2 | "Ab7"cB_GE- E4 |
+V:2
+[_A,CEG]3 [_A,CEG] z4 | [_A,CDG]3 [_A,CDG] z4 | [G,B,DF]3 [G,B,DF] z4 | [_G,B,CF]3 [_G,B,CF] z4 |
+V:1
+"Bbmaj7"!>(!d2 fd "G7alt"=B_AGF | "Cm7"EGBd "F7"cAFG | "Bbmaj7"!>)!B6 D2 | F4 z4 :|
+V:2
+[D,F,A,C]4 [F,_A,=B,E]4 | [E,G,B,D]4 [E,G,A,D]4 | [D,F,A,C]3 [D,-F,-A,-C-] [D,F,A,C]4 | z8 :|

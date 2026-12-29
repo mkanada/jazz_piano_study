@@ -1,0 +1,136 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 20
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:361
+T:Ex. 20.1
+N:ii–V–I–VI. Os graus mostram a tarefa de cada nota; "ap." é aproximação. Os dedos são da mão esquerda.
+N:id c20a
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+K:C
+"Dm7"!5!D,,2 !3!F,,2 !1!A,,2 !2!_A,,2 | "G7"!3!G,,2 !2!B,,2 !1!D,2 !2!_D,2 | "Cmaj7"!1!C,2 !2!B,,2 !5!G,,2 !4!^G,,2 | "A7"!3!A,,2 !2!^C,2 !1!E,2 !2!_E,2 |]
+w: 1 b3 5 ap. | 1 3 5 ap. | 1 7 5 ap. | 1 3 5 ap.
+
+X:362
+T:Ex. 20.2
+N:Cinco modelos. O terceiro chega ao fá por tom (sol); os outros, por semitom, de cima ou de baixo.
+N:id c20b
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"C7"C,,2 E,,2 G,,2 _G,,2 | "C7"C,,2 D,,2 ^D,,2 E,,2 | "C7"C,2 _B,,2 A,,2 G,,2 | "C7"C,,2 G,,2 A,,2 _G,,2 | "C7"C,2 G,,2 E,,2 _G,,2 |]
+
+X:363
+T:Ex. 20.3
+N:Um chorus de walking em fá, para tocar com a esquerda e depois inventar o seu.
+N:id c20c
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+K:F
+"F7"F,,2 A,,2 C,2 =B,,2 | "Bb7"B,,2 D,2 F,2 E,2 | "F7"_E,2 C,2 A,,2 F,,2 | "Cm7"C,2 G,,2 "F7"F,,2 A,,2 |
+"Bb7"B,,2 _A,,2 F,,2 B,,2 | "Bdim7"=B,,2 D,2 F,2 _A,2 | "F7"F,2 _E,2 C,2 B,,2 | "Am7b5"A,,2 _E,2 "D7"D,2 _A,,2 |
+"Gm7"G,,2 B,,2 D,2 _D,2 | "C7"C,2 B,,2 G,,2 E,,2 | "F7"F,,2 A,,2 "D7"D,,2 ^F,,2 | "Gm7"G,,2 B,,2 "C7"C,2 E,,2 |]
+
+X:364
+T:Ex. 20.4
+N:O mesmo baixo, com Charleston na direita. É assim que se acompanha um cantor sem banda.
+N:id c20d
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"F7"[_EGAd]3 [_EGAd] z4 | "Bb7"z [DG_Ac]3 z4 | "F7"[_EGAd]3 [_EGAd] z4 | "Cm7"!^![_EGB]2 z2 "F7"!^![_EGA]2 z2 |
+V:2 clef=bass name="Mão esquerda"
+F,,2 A,,2 C,2 =B,,2 | B,,2 D,2 F,2 E,2 | _E,2 C,2 A,,2 F,,2 | C,2 G,,2 F,,2 A,,2 |
+V:1
+"Bb7"z [DG_Ac]3 z4 | "Bdim7"z3 [DF_A=B] z4 | "F7"[_EGAd]3 [_EGAd] z4 | "Am7b5"!^![Gc_e]2 z2 "D7"!^![^Fc=e]2 z2 |
+V:2
+B,,2 _A,,2 F,,2 B,,2 | =B,,2 D,2 F,2 _A,2 | F,2 _E,2 C,2 B,,2 | A,,2 _E,2 D,2 _A,,2 |
+V:1
+"Gm7"z [FABd]3 z4 | "C7"[EABd]3 [EABd] z4 | "F7"!^![_EGAd]2 z2 "D7"!^![^Fc=e]2 z2 | "Gm7"!^![FABd]2 z2 "C7"!^![EABd]2 z2 |]
+V:2
+G,,2 B,,2 D,2 _D,2 | C,2 B,,2 G,,2 E,,2 | F,,2 A,,2 D,,2 ^F,,2 | G,,2 B,,2 C,2 E,,2 |]
+
+X:365
+T:Ex. 20.5
+N:Two-feel com pequenas passagens.
+N:id c20e
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing em dois" 1/4=112
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"F6"c4 A2 F2 | "D7"^F3 A- A4 | "Gm7"B4 G2 D2 | "C7"E3 G- G4 |]
+V:2 clef=bass name="Mão esquerda"
+F,,4 C,2 ^C,2 | D,4 A,,2 _A,,2 | G,,4 D,2 _D,2 | C,4 G,,2 E,,2 |]
+
+X:366
+T:Ex. 20.6
+N:Stride básico: fundamental e quinta no baixo, acorde fechado perto do dó central.
+N:id c20f
+M:4/4
+L:1/8
+Q:"Stride, 60 a 100" 1/4=80
+K:C
+"C6"!5!C,,2 !4!!2!!1![E,G,A,]2 !5!G,,2 !4!!2!!1![E,G,A,]2 | "A7"!5!A,,2 !5!!2!!1![G,^CE]2 !5!E,,2 !5!!2!!1![G,^CE]2 | "Dm7"!5!D,,2 !4!!2!!1![F,A,C]2 !5!A,,2 !4!!2!!1![F,A,C]2 | "G7"!5!G,,2 !4!!2!!1![F,G,B,]2 !5!D,,2 !4!!2!!1![F,G,B,]2 |]
+
+X:367
+T:Ex. 20.7
+N:Salto silencioso: toque o baixo, pouse sobre o acorde sem tocá-lo, confira, só então toque.
+N:id c20g
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+C,,2 z2 [E,G,A,]2 z2 | G,,2 z2 [E,G,A,]2 z2 | C,,2 [E,G,A,]2 G,,2 [E,G,A,]2 | C,,4 z4 |]
+
+X:368
+T:Ex. 20.8
+N:Décimas em sequência, um clichê delicioso. Toque quebradas se preciso.
+N:id c20h
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"C6"!arpeggio![C,,E,]4 G,,4 | "Cdim7"!arpeggio![C,,_E,]4 _G,,4 | "Dm7"!arpeggio![D,,F,]4 A,,4 | "G7"!arpeggio![G,,B,]8 |]
+
+X:369
+T:Ex. 20.9
+N:"Uma Página" em versão solo: two-feel, stride e walking em sequência.
+N:id c20i
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Solo, 100, com swing" 1/4=100
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"F6"!mp!c4 A2 F2 | "D7"^F3 A- A4 | "Gm7"B4 G2 D2 | "C7"E3 G- G4 |
+V:2 clef=bass name="Mão esquerda"
+F,,4 C,2 ^C,2 | D,4 A,,2 _A,,2 | G,,4 D,2 _D,2 | C,4 G,,2 E,,2 |
+V:1
+"F6"!mf![Ac]4 A2 F2 | "D7"^FAc[^F-d-] [^Fd]4 | "Gm7"BAGF "C7"E2 G2 | "F6"F6 z2 |
+V:2
+F,,2 [F,A,D]2 C,,2 [F,A,D]2 | D,,2 [^F,A,C]2 A,,2 [^F,A,C]2 | G,,2 [F,B,D]2 C,,2 [E,B,D]2 | F,,2 [F,A,D]2 F,,2 z2 |
+V:1
+"F7"!f!z c Ac _ec A2 | "Bb7"_ABdf- f2 d2 | "F7"cAFA c2 A2 | "D7"^FAce d2 c2 |
+V:2
+F,,2 A,,2 C,2 =B,,2 | B,,2 D,2 F,2 E,2 | _E,2 C,2 A,,2 _E,,2 | D,,2 ^F,,2 A,,2 _A,,2 |
+V:1
+"Gm7"BdAB G2 F2 | "C7"EGBd c2 B2 | "F6"!>(!Acdc f2 z2 | !>)![FAd]4 z4 |]
+V:2
+G,,2 B,,2 D,2 _D,2 | C,2 B,,2 G,,2 E,,2 | F,,2 A,,2 C,2 A,,2 | [F,,C,]4 z4 |]

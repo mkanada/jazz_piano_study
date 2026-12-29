@@ -1,0 +1,374 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 9
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:85
+T:Ex. 9.1
+N:Shells 1–7 sobre dó. O último usa a 6ª no lugar da 7ª.
+N:id c9a
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Cmaj7"[C,B,]8 | "C7"[C,_B,]8 | "Cm7"[C,_B,]8 | "Cm7b5"[C,_B,]8 | "C6"[C,A,]8 |]
+w: 1–7 | 1–b7 | 1–b7 | 1–b7 | 1–6
+
+X:86
+T:Ex. 9.2
+N:ii–V–I, forma A: 1–7, 1–3, 1–7. A voz de cima desce dó, si, si.
+N:id c9b
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Dm7"[D,C]8 | "G7"[G,B,]8 | "Cmaj7"[C,B,]8 | [C,B,]8 |]
+w: 1–b7 | 1–3 | 1–7 | *
+
+X:87
+T:Ex. 9.3
+N:ii–V–I, forma B: 1–3, 1–7, 1–3. A voz de cima faz fá, fá, mi.
+N:id c9c
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Dm7"[D,F,]8 | "G7"[G,,F,]8 | "Cmaj7"[C,E,]8 | [C,E,]8 |]
+w: 1–b3 | 1–b7 | 1–3 | *
+
+X:88
+T:Ex. 9.4, Dó
+N:ii–V–I com shells, forma A, nos 12 tons.
+N:id s_c9d_C
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Dm7"[D,C]8 | "G7"[G,B,]8 | "Cmaj7"[C,B,]8 | [C,B,]4 z4 |]
+
+X:89
+T:Ex. 9.4, Fá
+N:ii–V–I com shells, forma A, nos 12 tons.
+N:id s_c9d_F
+M:4/4
+L:1/8
+Q:1/4=100
+K:F
+"Gm7"[G,,F,]8 | "C7"[C,E,]8 | "Fmaj7"[F,,E,]8 | [F,,E,]4 z4 |]
+
+X:90
+T:Ex. 9.4, Si♭
+N:ii–V–I com shells, forma A, nos 12 tons.
+N:id s_c9d_Bb
+M:4/4
+L:1/8
+Q:1/4=100
+K:Bb
+"Cm7"[C,B,]8 | "F7"[F,A,]8 | "Bbmaj7"[B,,A,]8 | [B,,A,]4 z4 |]
+
+X:91
+T:Ex. 9.4, Mi♭
+N:ii–V–I com shells, forma A, nos 12 tons.
+N:id s_c9d_Eb
+M:4/4
+L:1/8
+Q:1/4=100
+K:Eb
+"Fm7"[F,,E,]8 | "Bb7"[B,,D,]8 | "Ebmaj7"[E,,D,]8 | [E,,D,]4 z4 |]
+
+X:92
+T:Ex. 9.4, Lá♭
+N:ii–V–I com shells, forma A, nos 12 tons.
+N:id s_c9d_Ab
+M:4/4
+L:1/8
+Q:1/4=100
+K:Ab
+"Bbm7"[B,,A,]8 | "Eb7"[E,G,]8 | "Abmaj7"[A,,G,]8 | [A,,G,]4 z4 |]
+
+X:93
+T:Ex. 9.4, Ré♭
+N:ii–V–I com shells, forma A, nos 12 tons.
+N:id s_c9d_Db
+M:4/4
+L:1/8
+Q:1/4=100
+K:Db
+"Ebm7"[E,D]8 | "Ab7"[A,C]8 | "Dbmaj7"[D,C]8 | [D,C]4 z4 |]
+
+X:94
+T:Ex. 9.4, Sol♭
+N:ii–V–I com shells, forma A, nos 12 tons.
+N:id s_c9d_Gb
+M:4/4
+L:1/8
+Q:1/4=100
+K:Gb
+"Abm7"[A,,G,]8 | "Db7"[D,F,]8 | "Gbmaj7"[G,,F,]8 | [G,,F,]4 z4 |]
+
+X:95
+T:Ex. 9.4, Si
+N:ii–V–I com shells, forma A, nos 12 tons.
+N:id s_c9d_B
+M:4/4
+L:1/8
+Q:1/4=100
+K:B
+"C#m7"[C,B,]8 | "F#7"[F,A,]8 | "Bmaj7"[B,,A,]8 | [B,,A,]4 z4 |]
+
+X:96
+T:Ex. 9.4, Mi
+N:ii–V–I com shells, forma A, nos 12 tons.
+N:id s_c9d_E
+M:4/4
+L:1/8
+Q:1/4=100
+K:E
+"F#m7"[F,,E,]8 | "B7"[B,,D,]8 | "Emaj7"[E,,D,]8 | [E,,D,]4 z4 |]
+
+X:97
+T:Ex. 9.4, Lá
+N:ii–V–I com shells, forma A, nos 12 tons.
+N:id s_c9d_A
+M:4/4
+L:1/8
+Q:1/4=100
+K:A
+"Bm7"[B,,A,]8 | "E7"[E,G,]8 | "Amaj7"[A,,G,]8 | [A,,G,]4 z4 |]
+
+X:98
+T:Ex. 9.4, Ré
+N:ii–V–I com shells, forma A, nos 12 tons.
+N:id s_c9d_D
+M:4/4
+L:1/8
+Q:1/4=100
+K:D
+"Em7"[E,D]8 | "A7"[A,C]8 | "Dmaj7"[D,C]8 | [D,C]4 z4 |]
+
+X:99
+T:Ex. 9.4, Sol
+N:ii–V–I com shells, forma A, nos 12 tons.
+N:id s_c9d_G
+M:4/4
+L:1/8
+Q:1/4=100
+K:G
+"Am7"[A,,G,]8 | "D7"[D,F,]8 | "Gmaj7"[G,,F,]8 | [G,,F,]4 z4 |]
+
+X:100
+T:Ex. 9.5, Dó
+N:ii–V–I com shells, forma B, nos 12 tons.
+N:id s_c9e_C
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Dm7"[D,F,]8 | "G7"[G,,F,]8 | "Cmaj7"[C,E,]8 | [C,E,]4 z4 |]
+
+X:101
+T:Ex. 9.5, Fá
+N:ii–V–I com shells, forma B, nos 12 tons.
+N:id s_c9e_F
+M:4/4
+L:1/8
+Q:1/4=100
+K:F
+"Gm7"[G,B,]8 | "C7"[C,B,]8 | "Fmaj7"[F,A,]8 | [F,A,]4 z4 |]
+
+X:102
+T:Ex. 9.5, Si♭
+N:ii–V–I com shells, forma B, nos 12 tons.
+N:id s_c9e_Bb
+M:4/4
+L:1/8
+Q:1/4=100
+K:Bb
+"Cm7"[C,E,]8 | "F7"[F,,E,]8 | "Bbmaj7"[B,,D,]8 | [B,,D,]4 z4 |]
+
+X:103
+T:Ex. 9.5, Mi♭
+N:ii–V–I com shells, forma B, nos 12 tons.
+N:id s_c9e_Eb
+M:4/4
+L:1/8
+Q:1/4=100
+K:Eb
+"Fm7"[F,A,]8 | "Bb7"[B,,A,]8 | "Ebmaj7"[E,G,]8 | [E,G,]4 z4 |]
+
+X:104
+T:Ex. 9.5, Lá♭
+N:ii–V–I com shells, forma B, nos 12 tons.
+N:id s_c9e_Ab
+M:4/4
+L:1/8
+Q:1/4=100
+K:Ab
+"Bbm7"[B,,D,]8 | "Eb7"[E,,D,]8 | "Abmaj7"[A,,C,]8 | [A,,C,]4 z4 |]
+
+X:105
+T:Ex. 9.5, Ré♭
+N:ii–V–I com shells, forma B, nos 12 tons.
+N:id s_c9e_Db
+M:4/4
+L:1/8
+Q:1/4=100
+K:Db
+"Ebm7"[E,G,]8 | "Ab7"[A,,G,]8 | "Dbmaj7"[D,F,]8 | [D,F,]4 z4 |]
+
+X:106
+T:Ex. 9.5, Sol♭
+N:ii–V–I com shells, forma B, nos 12 tons.
+N:id s_c9e_Gb
+M:4/4
+L:1/8
+Q:1/4=100
+K:Gb
+"Abm7"[A,C]8 | "Db7"[D,C]8 | "Gbmaj7"[G,B,]8 | [G,B,]4 z4 |]
+
+X:107
+T:Ex. 9.5, Si
+N:ii–V–I com shells, forma B, nos 12 tons.
+N:id s_c9e_B
+M:4/4
+L:1/8
+Q:1/4=100
+K:B
+"C#m7"[C,E,]8 | "F#7"[F,,E,]8 | "Bmaj7"[B,,D,]8 | [B,,D,]4 z4 |]
+
+X:108
+T:Ex. 9.5, Mi
+N:ii–V–I com shells, forma B, nos 12 tons.
+N:id s_c9e_E
+M:4/4
+L:1/8
+Q:1/4=100
+K:E
+"F#m7"[F,A,]8 | "B7"[B,,A,]8 | "Emaj7"[E,G,]8 | [E,G,]4 z4 |]
+
+X:109
+T:Ex. 9.5, Lá
+N:ii–V–I com shells, forma B, nos 12 tons.
+N:id s_c9e_A
+M:4/4
+L:1/8
+Q:1/4=100
+K:A
+"Bm7"[B,,D,]8 | "E7"[E,,D,]8 | "Amaj7"[A,,C,]8 | [A,,C,]4 z4 |]
+
+X:110
+T:Ex. 9.5, Ré
+N:ii–V–I com shells, forma B, nos 12 tons.
+N:id s_c9e_D
+M:4/4
+L:1/8
+Q:1/4=100
+K:D
+"Em7"[E,G,]8 | "A7"[A,,G,]8 | "Dmaj7"[D,F,]8 | [D,F,]4 z4 |]
+
+X:111
+T:Ex. 9.5, Sol
+N:ii–V–I com shells, forma B, nos 12 tons.
+N:id s_c9e_G
+M:4/4
+L:1/8
+Q:1/4=100
+K:G
+"Am7"[A,,C,]8 | "D7"[D,,C,]8 | "Gmaj7"[G,,B,,]8 | [G,,B,,]4 z4 |]
+
+X:112
+T:Ex. 9.6
+N:Notas-guia no ii–V–I. Duas vozes, movimento mínimo.
+N:id c9f
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"[Fc]8 | "G7"[FB]8 | "Cmaj7"[EB]8 | [EB]8 |]
+w: b3–b7 | b7–3 | 3–7 | *
+V:2 clef=bass name="Mão esquerda"
+D,8 | G,,8 | C,8 | C,8 |]
+
+X:113
+T:Ex. 9.7
+N:Da nota-guia à melodia: nos quatro primeiros compassos a linha nua, nos seguintes enfeitada.
+N:id c9g
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"c8 | "G7"B8 | "Cmaj7"B8 | z8 |
+V:2 clef=bass name="Mão esquerda"
+[D,F,]8 | [G,,F,]8 | [C,E,]8 | [C,E,]8 |
+V:1
+"Dm7"c3 d c2 A2 | "G7"BcBG F2 D2 | "Cmaj7"EG B6 | z8 |]
+V:2
+[D,F,]8 | [G,,F,]8 | [C,E,]8 | [C,E,]8 |]
+
+X:114
+T:Ex. 9.8
+N:"Saints" com shells, versão abreviada.
+N:id c9h
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+z2 F2 A2 B2 | "F6"c8 | z2 F2 A2 B2 | c8 | "F7"z2 F2 A2 B2 |
+V:2 clef=bass name="Mão esquerda"
+z8 | [F,,D,]8 | [F,,D,]8 | [F,,D,]8 | [F,,_E,]8 |
+V:1
+"Bb6"c4 A4 | "Dm7"F4 A4 | "G7"G6 AG | "Gm7"F4 "C7"E4 | "F6"F8 |]
+V:2
+[B,,G,]8 | [D,C]8 | [G,,F,]8 | [G,,F,]4 [C,E,]4 | [F,,D,]8 |]
+
+X:115
+T:Ex. 9.9
+N:Ciclo diatônico em sol menor com shells alternados. Observe a voz de cima descendo por grau.
+N:id c9i
+M:4/4
+L:1/8
+Q:1/4=100
+K:Gm
+"Cm7"[C,B,]8 | "F7"[F,A,]8 | "Bbmaj7"[B,,A,]8 | "Ebmaj7"[E,G,]8 |
+w: 1–b7 | 1–3 | 1–7 | 1–3
+"Am7b5"[A,,G,]8 | "D7"[D,^F,]8 | "Gm7"[G,,F,]8 | [G,,F,]8 |]
+w: 1–b7 | 1–3 | 1–b7 | *
+
+X:116
+T:Ex. 9.10
+N:"Folhas no Bolso", estudo original sobre esse ciclo.
+N:id c9j
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing médio, 100" 1/4=100
+%%score {1 | 2}
+K:Gm
+V:1 clef=treble name="Mão direita"
+|: "Cm7"!mp!z2 EG B2 G2 | "F7"A3 G F4 | "Bbmaj7"z2 DF A2 F2 | "Ebmaj7"G6 z2 |
+V:2 clef=bass name="Mão esquerda"
+|: [C,B,]8 | [F,A,]8 | [B,,A,]8 | [E,G,]8 |
+V:1
+"Am7b5"z2 CE G2 E2 | "D7"^F3 E D4 | "Gm7"z D FG B2 A2 | G6 z2 |
+V:2
+[A,,G,]8 | [D,^F,]8 | [G,,F,]8 | [G,,F,]8 |
+V:1
+"Cm7"!mf!z E GB d2 c2 | "F7"Ac z A F4 | "Bbmaj7"z D FA c2 B2 | "Ebmaj7"GB z G E4 |
+V:2
+[C,B,]4 z [C,B,]3 | [F,A,]4 z [F,A,]3 | [B,,A,]4 z [B,,A,]3 | [E,G,]4 z [E,G,]3 |
+V:1
+"Am7b5"!>(!z C EG c2 A2 | "D7"^FAcA E2 D2 | "Gm7"!>)!DFGB- B2 A2 | G6 z2 :|
+V:2
+[A,,G,]4 z [A,,G,]3 | [D,^F,]4 z [D,^F,]3 | [G,,F,]8 | [G,,F,]4 z4 :|

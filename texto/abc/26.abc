@@ -1,0 +1,291 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 26
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:453
+T:Ex. 26.1
+N:Esquerda: baixo no 1. Direita: acordes no "2 e" ou no 2 e 3.
+N:id c26a
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:3/4
+L:1/8
+Q:"Jazz waltz, 132, com swing" 1/4=132
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"z2 z [FAce]3 | "G7"z2 .[FABe]2 .[FABe]2 | "Cmaj7"z2 z [EGBd]3 | "A7"z2 .[EGB^c]2 .[EGB^c]2 |]
+V:2 clef=bass name="Mão esquerda"
+D,6 | G,,6 | C,6 | A,,6 |]
+
+X:454
+T:Ex. 26.2
+N:"Três Marias", valsa original.
+N:id c26b
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:3/4
+L:1/8
+Q:"Jazz waltz, 138, com swing" 1/4=138
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+|: "Fmaj7"!p!c3 A E2 | "Gm7"F6 | "Am7"E3 G c2 | "Gm7"B6 |
+V:2 clef=bass name="Mão esquerda"
+|: F,,2 z [E,A,C]3 | G,,2 z [F,B,D]3 | A,,2 z [G,CE]3 | G,,2 z [F,B,D]3 |
+V:1
+"Fmaj7"AG Ac e2 | "Dm7"d4 c2 | "Gm7"BA Bd f2 | "C7sus4"f4 d2 |
+V:2
+F,,2 .[E,A,C]2 .[E,A,C]2 | D,,2 .[F,A,C]2 .[F,A,C]2 | G,,2 .[F,B,D]2 .[F,B,D]2 | C,2 .[F,B,D]2 .[F,B,D]2 |
+V:1
+"Bbmaj7"!mf!d3 c A2 | "Am7"c4 G2 | "Gm7"B3 A F2 | "C7"E6 |
+V:2
+B,,2 z [D,F,A,]3 | A,,2 z [E,G,C]3 | G,,2 z [D,F,B,]3 | C,2 z [E,A,B,]3 |
+V:1
+"Am7"!>(!GE Gc =B2 | "D7(b9)"c3 A ^F2 | "Gm7"BA GF "C7"E2 | "F6"!>)!F6 :|
+V:2
+A,,2 .[G,CE]2 .[G,CE]2 | D,2 .[^F,C_E]2 .[^F,C_E]2 | G,,4 [C,E,B,]2 | [F,,C,]4 z2 :|
+
+X:455
+T:Ex. 26.3
+N:Baixo de bossa.
+N:id c26c
+M:4/4
+L:1/8
+Q:"Bossa, 120 a 140, colcheias iguais" 1/4=130
+K:C
+"Dm7"D,3 A,, A,,3 D, | "G7"G,,3 D, D,3 G,, | "Cmaj7"C,3 G,, G,,3 C, | C,3 G,, G,,3 C, |]
+
+X:456
+T:Ex. 26.4
+N:Ritmo de base: ataques no 1, "2 e", 4 | 2, "3 e".
+N:id c26d
+N:As notas em si4 com !style=rhythm! (cabeça em barra) são só ritmo, sem altura definida.
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"Dm7"!style=rhythm!B3 !style=rhythm!B3 !style=rhythm!B2 | "G7"z2 !style=rhythm!B3 !style=rhythm!B3 |]
+
+X:457
+T:Ex. 26.5
+N:As duas mãos juntas. Estude a dois compassos, muito lento, até o corpo entender.
+N:id c26e
+M:4/4
+L:1/8
+Q:"Bossa, 126" 1/4=126
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"[FAce]3 [FAce]3 [FAce]2 | "G7"z2 [FABe]3 [FABe]3 | "Cmaj7"[EGBd]3 [EGBd]3 [EGBd]2 | "A7(b9)"z2 [G_B^ce]3 [G_B^ce]3 |]
+V:2 clef=bass name="Mão esquerda"
+D,3 A,, A,,3 D, | G,,3 D, D,3 G,, | C,3 G,, G,,3 C, | A,,3 E, E,3 A,, |]
+
+X:458
+T:Ex. 26.6
+N:"Varanda", bossa original. Harmonia de Jobim no espírito: diminuto descendente e ii–Vs que caem de tom.
+N:id c26f
+M:4/4
+L:1/8
+Q:"Bossa, 132, colcheias iguais" 1/4=132
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+|: [P:A]"Fmaj7"!p!E2 GA- A2 c2 | =BAGA- A4 | "Gm7"d3 B- B2 A2 | "C7(b9)"G2 B_d- _d4 |
+V:2 clef=bass name="Mão esquerda"
+|: F,,3 [C,-E,-A,-] [C,E,A,]2 C,2 | F,,2 [C,E,A,]3 [C,E,A,]3 | G,,3 [D,-F,-B,-] [D,F,B,]2 D,2 | C,2 [E,B,]3 [E,B,]3 |
+V:1
+"Am7"c3 =B- =B2 G2 | "Abdim7"=B3 _A- _A2 F2 | "Gm7"A2 Bd- d2 F2 | "C7"E4 z4 |
+V:2
+A,,3 [E,-G,-C-] [E,G,C]2 E,2 | _A,,2 [D,F,=B,]3 [D,F,=B,]3 | G,,3 [D,-F,-B,-] [D,F,B,]2 D,2 | C,2 [E,A,B,]3 [E,A,B,]3 |
+V:1
+[P:B]"Fm7"!mp!_e3 c- c2 _A2 | "Bb7"G2 _Ad- d2 c2 | "Ebmaj7"B3 G- G2 D2 | F4 z4 |
+V:2
+F,,3 [C,-_E,-_A,-] [C,_E,_A,]2 C,2 | B,,2 [D,_A,]3 [D,_A,]3 | _E,3 [G,-D-] [G,D]2 B,,2 | _E,2 [G,D]3 [G,D]3 |
+V:1
+"Ebm7"!>(!_d3 B- B2 _G2 | "Ab7"F2 _Gc- c2 B2 | "Dbmaj7"_A3 F- F2 C2 | "C7(b9)"!>)!_D2 EG- G2 B2 :|
+V:2
+_E,3 [_G,-_D-] [_G,_D]2 B,,2 | _A,,2 [C,_G,]3 [C,_G,]3 | _D,3 [F,-C-] [F,C]2 _A,,2 | C,2 [E,B,]3 [E,B,]3 :|
+
+X:459
+T:Ex. 26.7
+N:Tamborim em dois compassos. Diga "te-le-co-te-co" enquanto bate o pé no 1 e no 2.
+N:id c26g
+N:As notas em si4 com !style=rhythm! (cabeça em barra) são só ritmo, sem altura definida.
+M:2/4
+L:1/8
+Q:1/4=92
+K:C
+!style=rhythm!B!style=rhythm!B !style=rhythm!B/2!style=rhythm!B!style=rhythm!B/2 | z/2 !style=rhythm!B!style=rhythm!B !style=rhythm!B/2!style=rhythm!B |]
+
+X:460
+T:Ex. 26.8
+N:Samba ao piano: surdo na esquerda, tamborim na direita.
+N:id c26h
+M:2/4
+L:1/8
+Q:"Samba, 90 a 110" 1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Cmaj7"[EGBd][EGBd] [EGBd]/2[EGBd][G-_B-^c-e-]/2 | "A7(b9)"[G_B^ce]/2[G_B^ce][G_B^ce] [G_B^ce]/2[G_B^ce] | "Dm7"[FAce][FAce] [FAce]/2[FAce][F-A-B-e-]/2 | "G7"[FABe]/2[FABe][FABe] [FABe]/2[FABe] |]
+V:2 clef=bass name="Mão esquerda"
+C,2 !>!G,,2 | A,,2 !>!E,,2 | D,2 !>!A,,2 | G,,2 !>!D,2 |]
+
+X:461
+T:Ex. 26.9
+N:"Ladeira", samba original.
+N:id c26o
+M:2/4
+L:1/8
+Q:"Samba, 84 a 100" 1/4=92
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+|: "Fmaj7"!mf!c/2Ac/2 ed/2c/2- | "D7(b9)"cA/2^F A/2c | "Gm7"B/2df/2 dc/2B/2- | "C7"BG/2E G/2B |
+V:2 clef=bass name="Mão esquerda"
+|: F,,3/2[E,A,]/2 !>!C,[E,A,] | D,3/2[^F,C]/2 !>!A,,[^F,C] | G,,3/2[F,B,]/2 !>!D,[F,B,] | C,3/2[E,B,]/2 !>!G,,[E,B,] |
+V:1
+"Am7"c/2eg/2 ed/2c/2- | "D7(b9)"c_e/2c A/2^F | "Gm7"G/2Bd/2 fe/2d/2- | "C7"dB/2A G/2E |
+V:2
+A,,3/2[G,C]/2 !>!E,[G,C] | D,3/2[^F,C]/2 !>!A,,[^F,C] | G,,3/2[F,B,]/2 !>!D,[F,B,] | C,3/2[E,B,]/2 !>!G,,[E,B,] |
+V:1
+"F7"!f!F/2Ac/2 _ec/2A/2- | "Bbmaj7"AB/2d c/2B | "Bbm6"_d/2BG/2 FG/2c/2- | "Am7"c=B/2c e/2c |
+V:2
+F,,3/2[_E,A,]/2 !>!C,[_E,A,] | B,,3/2[D,A,]/2 !>!F,,[D,A,] | B,,3/2[_D,G,]/2 !>!F,,[_D,G,] | A,,3/2[G,C]/2 !>!E,[G,C] |
+V:1
+"D7(b9)"!>(!_e/2cA/2 ^FA/2B/2- | Bd/2B G/2E & "Gm7"x2 "C7"x2 | "F6"!>)!!mp!F/2Ac/2 F2 | z c/2d c/2F :|
+V:2
+D,3/2[^F,C]/2 !>!A,,[^F,C] | G,,[F,B,] !>!C,[E,B,] | F,,3/2[D,A,]/2 !>!C,[D,A,] | F,,C, F,,2 :|
+
+X:462
+T:Ex. 26.10
+N:"Quintal", choro original em lá menor.
+N:id c26i
+M:2/4
+L:1/8
+Q:"Choro, 66 a 80" 1/4=73
+%%score {1 | 2}
+K:Am
+V:1 clef=treble name="Mão direita"
+|: "Am"!mp!z/2 E/2A/2B/2 c/2B/2A/2e/2 | "E7"d/2cB/2 ^GE | "Am"z/2 A/2c/2e/2 a/2g/2e/2c/2 | "A7"^c/2eg/2 _BA |
+V:2 clef=bass name="Mão esquerda"
+|: A,,[E,A,C]/2[E,A,C]/2 E,,[E,A,C] | E,,[E,^G,D]/2[E,^G,D]/2 B,,[E,^G,D] | A,,[E,A,C]/2[E,A,C]/2 C,[E,A,C] | ^C,[E,G,A,]/2[E,G,A,]/2 A,,[E,G,A,] |
+V:1
+"Dm"!mf!z/2 d/2f/2e/2 d/2c/2A/2F/2 | "Am"E/2Ac/2 ec | "B7"z/2 B/2A/2^F/2 ^D/2^F/2A/2c/2 | "E7"B^G E z |
+V:2
+D,[F,A,D]/2[F,A,D]/2 F,,[F,A,D] | E,,[E,A,C]/2[E,A,C]/2 A,,[E,A,C] | B,,[^F,A,^D]/2[^F,A,^D]/2 ^F,,[^F,A,^D] | E,,^G,, B,,D, |
+V:1
+"Am"!mp!z/2 E/2A/2B/2 c/2B/2A/2e/2 | "E7"d/2cB/2 ^GE | "Am"z/2 A/2c/2e/2 a/2g/2e/2c/2 | "A7"^c/2eg/2 _BA |
+V:2
+A,,[E,A,C]/2[E,A,C]/2 E,,[E,A,C] | E,,[E,^G,D]/2[E,^G,D]/2 B,,[E,^G,D] | A,,[E,A,C]/2[E,A,C]/2 C,[E,A,C] | ^C,[E,G,A,]/2[E,G,A,]/2 A,,[E,G,A,] |
+V:1
+"Dm"!f!z/2 d/2f/2e/2 d/2c/2A/2F/2 | "Am"E/2Ac/2 ec | "E7"B/2d/2c/2B/2 A/2^G/2F/2E/2 | "Am"A2 z2 :|
+V:2
+D,[F,A,D]/2[F,A,D]/2 F,,[F,A,D] | E,,[E,A,C]/2[E,A,C]/2 A,,[E,A,C] | E,,[E,^G,D] E,,[E,^G,D] | A,,E,, A,, z :|
+
+X:463
+T:Ex. 26.11
+N:"Flor de Zinco", choro original em sol maior.
+N:id c26q
+M:2/4
+L:1/8
+Q:"Choro, 72 a 88" 1/4=80
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+|: "G"!mp!z/2 D/2G/2B/2 d/2B/2A/2G/2 | "G#dim7"^G/2Bd/2 =fd | "Am7"z/2 e/2c/2A/2 E/2A/2c/2e/2 | "D7"d/2cA/2 FD |
+V:2 clef=bass name="Mão esquerda"
+|: G,,[G,B,]/2[G,B,]/2 D,[G,B,] | ^G,,[=F,B,]/2[=F,B,]/2 D,[=F,B,] | A,,[G,C]/2[G,C]/2 E,[G,C] | D,[F,C]/2[F,C]/2 A,,[F,C] |
+V:1
+"G"!mf!z/2 B/2d/2g/2 f/2g/2d/2B/2 | "E7"^G/2Be/2 dB | "A7"z/2 ^c/2e/2g/2 e/2^c/2A/2G/2 | "D7"!>(!FA c z |
+V:2
+G,,[G,B,]/2[G,B,]/2 D,[G,B,] | E,[^G,D]/2[^G,D]/2 B,,[^G,D] | A,,[G,^C]/2[G,^C]/2 E,[G,^C] | D,C, B,,A,, |
+V:1
+"G"!>)!!mp!z/2 D/2G/2B/2 d/2B/2A/2G/2 | "G7"B/2d=f/2 dB | "C"!f!z/2 c/2e/2g/2 e/2c/2G/2E/2 | "Cm6"_E/2Gc/2 _ec |
+V:2
+G,,[G,B,]/2[G,B,]/2 D,[G,B,] | G,,[=F,B,]/2[=F,B,]/2 D,[=F,B,] | C,[G,C]/2[G,C]/2 G,,[G,C] | C,[G,A,]/2[G,A,]/2 _E,[G,A,] |
+V:1
+"G"z/2 d/2B/2G/2 D/2G/2B/2d/2 | "E7"e/2dB/2 ^GE | "A7"!>(!^c/2A/2G/2E/2 "D7"F/2A/2=c/2d/2 | "G"!>)!BG G z :|
+V:2
+G,,[G,B,]/2[G,B,]/2 D,[G,B,] | E,[^G,D]/2[^G,D]/2 B,,[^G,D] | A,,[G,^C] D,[F,=C] | G,,D, G,, z :|
+
+X:464
+T:Ex. 26.12
+N:Um vamp em 5/4, agrupado em 3 + 2. O segundo baixo cai no tempo 4: ele é o seu farol.
+N:id c26l
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:5/4
+L:1/8
+Q:"Swing em cinco, 144" 1/4=144
+%%score {1 | 2}
+K:Cm
+V:1 clef=treble name="Mão direita"
+"Cm7"z2 z [EGB]3 "Gm7"z2 [DFB]2 | "Cm7"z2 z [EGB]3 "Gm7"z2 [DFB]2 |]
+V:2 clef=bass name="Mão esquerda"
+C,6 G,,4 | C,6 G,,4 |]
+
+X:465
+T:Ex. 26.13
+N:"Passo de Cinco", original em 5/4.
+N:id c26m
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:5/4
+L:1/8
+Q:"Swing em cinco, 144" 1/4=144
+%%score {1 | 2}
+K:Cm
+V:1 clef=treble name="Mão direita"
+|: "Cm7"!mf!G3 B c2 "Gm7"d2 B2 | "Cm7"c6 "Gm7"z4 | "Fm7"A3 c e2 "Cm7"d2 G2 |
+V:2 clef=bass name="Mão esquerda"
+|: C,2 [E,B,]4 G,,2 [F,B,]2 | C,2 [E,B,]4 G,,2 [F,B,]2 | F,,2 [E,A,]4 C,2 [E,B,]2 |
+V:1
+"Fm7"B6 "Cm7"z4 | "Abmaj7"!f!c3 e g2 "Gm7"f2 d2 | "Fm7"e3 c A2 "Bb7"G2 F2 |
+V:2
+F,,2 [E,A,]4 C,2 [E,B,]2 | A,,2 [E,G,]4 G,,2 [F,B,]2 | F,,2 [E,A,]4 B,,2 [D,A,]2 |
+V:1
+"Cm7"!>(!E3 G B2 "Gm7"B4 | "Dm7b5"A3 F D2 "G7(b9)"=B,4 :| "Cm6"!>)!!p!C6- C4 |]
+V:2
+C,2 [E,B,]4 G,,2 [F,B,]2 | D,2 [F,C]4 G,,2 F,2 :| [C,-G,-]6 [C,G,]4 |]
+
+X:466
+T:Ex. 26.14
+N:Sete, agrupado em 2 + 2 + 3. Diga "um-dois, um-dois, um-dois-três" enquanto toca só a esquerda.
+N:id c26n
+M:7/4
+L:1/8
+Q:"Swing em sete, 152" 1/4=152
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"z2 [FAc]2 z2 [FAc]2 z2 [FAc]4 | "G7"z2 [FAB]2 z2 [FAB]2 z2 [FAB]4 |]
+V:2 clef=bass name="Mão esquerda"
+D,4 A,,4 D,2 A,,4 | G,,4 D,4 G,,2 D,4 |]
+
+X:467
+T:Ex. 26.15
+N:Clave de son 2–3 (primeiro o lado de duas batidas).
+N:id c26j
+N:As notas em si4 com !style=rhythm! (cabeça em barra) são só ritmo, sem altura definida.
+M:4/4
+L:1/8
+Q:1/4=92
+K:C
+z2 !style=rhythm!B2 !style=rhythm!B2 z2 | !style=rhythm!B3 !style=rhythm!B z2 !style=rhythm!B2 |]
+
+X:468
+T:Ex. 26.16
+N:Um montuno simples, dobrado em oitavas pelas duas mãos.
+N:id c26k
+M:4/4
+L:1/8
+Q:"Latin, 160 a 190" 1/4=175
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"dFAd "G7"z c z B- | BGBd z B z d |]
+V:2 clef=bass name="Mão esquerda"
+DF,A,D z C z B,- | B,G,B,D z B, z D |]

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+<work><work-title>Ex. 16.1</work-title></work>
+<movement-title>As mesmas cinco notas, dois pontos de partida.</movement-title>
+<identification><source>Piano Jazz do Zero, Ex. 16.1</source><miscellaneous><miscellaneous-field name="id">c16a</miscellaneous-field><miscellaneous-field name="aviso-1">No áudio as colcheias soam com swing; aqui estão escritas iguais.</miscellaneous-field></miscellaneous></identification>
+<part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list>
+<part id="P1">
+<measure number="1">
+<attributes><divisions>12</divisions><key><fifths>0</fifths><mode>major</mode></key><time><beats>4</beats><beat-type>4</beat-type></time><staves>1</staves><clef number="1"><sign>G</sign><line>2</line></clef></attributes>
+<direction placement="above"><direction-type><words font-weight="bold">Swing</words></direction-type><staff>1</staff><sound tempo="92"><swing><first>2</first><second>1</second><swing-type>eighth</swing-type></swing></sound></direction>
+<harmony><root><root-step>C</root-step></root><kind text="maj7">major-seventh</kind><staff>1</staff></harmony>
+<note><pitch><step>C</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">begin</beam><lyric number="1"><syllabic>single</syllabic><text>1</text></lyric></note>
+<note><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">continue</beam><lyric number="1"><syllabic>single</syllabic><text>2</text></lyric></note>
+<note><pitch><step>E</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">continue</beam><lyric number="1"><syllabic>single</syllabic><text>3</text></lyric></note>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">end</beam><lyric number="1"><syllabic>single</syllabic><text>5</text></lyric></note>
+<note><pitch><step>A</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">begin</beam><lyric number="1"><syllabic>single</syllabic><text>6</text></lyric></note>
+<note><pitch><step>C</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">continue</beam><lyric number="1"><syllabic>single</syllabic><text>1</text></lyric></note>
+<note><pitch><step>A</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">continue</beam><lyric number="1"><syllabic>single</syllabic><text>6</text></lyric></note>
+<note><pitch><step>G</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">end</beam><lyric number="1"><syllabic>single</syllabic><text>5</text></lyric></note>
+</measure>
+<measure number="2">
+<harmony><root><root-step>A</root-step></root><kind text="m7">minor-seventh</kind><staff>1</staff></harmony>
+<note><pitch><step>A</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">begin</beam><lyric number="1"><syllabic>single</syllabic><text>1</text></lyric></note>
+<note><pitch><step>C</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">continue</beam><lyric number="1"><syllabic>single</syllabic><text>b3</text></lyric></note>
+<note><pitch><step>D</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">continue</beam><lyric number="1"><syllabic>single</syllabic><text>4</text></lyric></note>
+<note><pitch><step>E</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">end</beam><lyric number="1"><syllabic>single</syllabic><text>5</text></lyric></note>
+<note><pitch><step>G</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">begin</beam><lyric number="1"><syllabic>single</syllabic><text>b7</text></lyric></note>
+<note><pitch><step>E</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">continue</beam><lyric number="1"><syllabic>single</syllabic><text>5</text></lyric></note>
+<note><pitch><step>D</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">continue</beam><lyric number="1"><syllabic>single</syllabic><text>4</text></lyric></note>
+<note><pitch><step>C</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">end</beam><lyric number="1"><syllabic>single</syllabic><text>b3</text></lyric></note>
+<barline location="right"><bar-style>light-heavy</bar-style></barline>
+</measure>
+</part>
+</score-partwise>

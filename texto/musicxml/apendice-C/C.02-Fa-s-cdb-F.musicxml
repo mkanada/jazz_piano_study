@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+<work><work-title>Ex. C.2, Fá</work-title></work>
+<movement-title>I–VI–ii–V rootless: a esquerda quase não anda.</movement-title>
+<identification><source>Piano Jazz do Zero, Ex. C.2</source><miscellaneous><miscellaneous-field name="id">s_cdb_F</miscellaneous-field></miscellaneous></identification>
+<part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list>
+<part id="P1">
+<measure number="1">
+<attributes><divisions>12</divisions><key><fifths>-1</fifths><mode>major</mode></key><time><beats>4</beats><beat-type>4</beat-type></time><staves>1</staves><clef number="1"><sign>F</sign><line>4</line></clef></attributes>
+<sound tempo="100"></sound>
+<harmony><root><root-step>A</root-step></root><kind text="m7">minor-seventh</kind><staff>1</staff></harmony>
+<note><pitch><step>G</step><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note><chord/><pitch><step>B</step><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><accidental>natural</accidental><staff>1</staff></note>
+<note><chord/><pitch><step>C</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note><chord/><pitch><step>E</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<harmony><root><root-step>D</root-step></root><kind text="7alt">dominant</kind><degree print-object="no"><degree-value>5</degree-value><degree-alter>-1</degree-alter><degree-type>alter</degree-type></degree><degree print-object="no"><degree-value>5</degree-value><degree-alter>1</degree-alter><degree-type>add</degree-type></degree><degree print-object="no"><degree-value>9</degree-value><degree-alter>-1</degree-alter><degree-type>add</degree-type></degree><degree print-object="no"><degree-value>9</degree-value><degree-alter>1</degree-alter><degree-type>add</degree-type></degree><staff>1</staff></harmony>
+<note><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><accidental>sharp</accidental><staff>1</staff></note>
+<note><chord/><pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><accidental>flat</accidental><staff>1</staff></note>
+<note><chord/><pitch><step>C</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note><chord/><pitch><step>F</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+</measure>
+<measure number="2">
+<harmony><root><root-step>G</root-step></root><kind text="m7">minor-seventh</kind><staff>1</staff></harmony>
+<note><pitch><step>F</step><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><accidental>natural</accidental><staff>1</staff></note>
+<note><chord/><pitch><step>A</step><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note><chord/><pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><accidental>flat</accidental><staff>1</staff></note>
+<note><chord/><pitch><step>D</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<harmony><root><root-step>C</root-step></root><kind text="7">dominant</kind><staff>1</staff></harmony>
+<note><pitch><step>E</step><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note><chord/><pitch><step>A</step><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note><chord/><pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note><chord/><pitch><step>D</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+</measure>
+<measure number="3">
+<harmony><root><root-step>F</root-step></root><kind text="maj7">major-seventh</kind><staff>1</staff></harmony>
+<note><pitch><step>E</step><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note><chord/><pitch><step>G</step><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note><chord/><pitch><step>A</step><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note><chord/><pitch><step>C</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<harmony><root><root-step>D</root-step></root><kind text="7alt">dominant</kind><degree print-object="no"><degree-value>5</degree-value><degree-alter>-1</degree-alter><degree-type>alter</degree-type></degree><degree print-object="no"><degree-value>5</degree-value><degree-alter>1</degree-alter><degree-type>add</degree-type></degree><degree print-object="no"><degree-value>9</degree-value><degree-alter>-1</degree-alter><degree-type>add</degree-type></degree><degree print-object="no"><degree-value>9</degree-value><degree-alter>1</degree-alter><degree-type>add</degree-type></degree><staff>1</staff></harmony>
+<note><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><accidental>sharp</accidental><staff>1</staff></note>
+<note><chord/><pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note><chord/><pitch><step>C</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note><chord/><pitch><step>F</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+</measure>
+<measure number="4">
+<harmony><root><root-step>G</root-step></root><kind text="m7">minor-seventh</kind><staff>1</staff></harmony>
+<note><pitch><step>F</step><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><accidental>natural</accidental><staff>1</staff></note>
+<note><chord/><pitch><step>A</step><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note><chord/><pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note><chord/><pitch><step>D</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<harmony><root><root-step>C</root-step></root><kind text="7alt">dominant</kind><degree print-object="no"><degree-value>5</degree-value><degree-alter>-1</degree-alter><degree-type>alter</degree-type></degree><degree print-object="no"><degree-value>5</degree-value><degree-alter>1</degree-alter><degree-type>add</degree-type></degree><degree print-object="no"><degree-value>9</degree-value><degree-alter>-1</degree-alter><degree-type>add</degree-type></degree><degree print-object="no"><degree-value>9</degree-value><degree-alter>1</degree-alter><degree-type>add</degree-type></degree><staff>1</staff></harmony>
+<note><pitch><step>E</step><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note><chord/><pitch><step>A</step><alter>-1</alter><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><accidental>flat</accidental><staff>1</staff></note>
+<note><chord/><pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note><chord/><pitch><step>D</step><alter>-1</alter><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><accidental>flat</accidental><staff>1</staff></note>
+<barline location="right"><bar-style>light-heavy</bar-style></barline>
+</measure>
+</part>
+</score-partwise>

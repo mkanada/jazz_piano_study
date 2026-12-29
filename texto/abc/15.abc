@@ -1,0 +1,204 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 15
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:255
+T:Ex. 15.1
+N:Dórico, mixolídio e jônio no ii–V–I: sete notas, três pontos de partida.
+N:id c15a
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Dm7"DEFG ABcd | "G7"GABc defg | "Cmaj7"CDEF GABc |]
+w: 1 2 b3 4 5 6 b7 1 | 1 2 3 4 5 6 b7 1 | 1 2 3 4 5 6 7 1
+
+X:256
+T:Ex. 15.2, Dó
+N:ii–V–I em colcheias nos 12 tons: sobe o dórico, desce o mixolídio, pousa na 3ª.
+N:id s_c15b_C
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Dm7"DEFG ABcd | "G7"fedc BAGF | "Cmaj7"E8 | z8 |]
+
+X:257
+T:Ex. 15.2, Fá
+N:ii–V–I em colcheias nos 12 tons: sobe o dórico, desce o mixolídio, pousa na 3ª.
+N:id s_c15b_F
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:F
+"Gm7"GABc defg | "C7"bagf edcB | "Fmaj7"A8 | z8 |]
+
+X:258
+T:Ex. 15.2, Si♭
+N:ii–V–I em colcheias nos 12 tons: sobe o dórico, desce o mixolídio, pousa na 3ª.
+N:id s_c15b_Bb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:Bb
+"Cm7"CDEF GABc | "F7"edcB AGFE | "Bbmaj7"D8 | z8 |]
+
+X:259
+T:Ex. 15.2, Mi♭
+N:ii–V–I em colcheias nos 12 tons: sobe o dórico, desce o mixolídio, pousa na 3ª.
+N:id s_c15b_Eb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:Eb
+"Fm7"FGAB cdef | "Bb7"agfe dcBA | "Ebmaj7"G8 | z8 |]
+
+X:260
+T:Ex. 15.2, Lá♭
+N:ii–V–I em colcheias nos 12 tons: sobe o dórico, desce o mixolídio, pousa na 3ª.
+N:id s_c15b_Ab
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:Ab
+"Bbm7"B,CDE FGAB | "Eb7"dcBA GFED | "Abmaj7"C8 | z8 |]
+
+X:261
+T:Ex. 15.2, Ré♭
+N:ii–V–I em colcheias nos 12 tons: sobe o dórico, desce o mixolídio, pousa na 3ª.
+N:id s_c15b_Db
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:Db
+"Ebm7"EFGA Bcde | "Ab7"gfed cBAG | "Dbmaj7"F8 | z8 |]
+
+X:262
+T:Ex. 15.2, Sol♭
+N:ii–V–I em colcheias nos 12 tons: sobe o dórico, desce o mixolídio, pousa na 3ª.
+N:id s_c15b_Gb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:Gb
+"Abm7"ABcd efga | "Db7"c'bag fedc | "Gbmaj7"B8 | z8 |]
+
+X:263
+T:Ex. 15.2, Si
+N:ii–V–I em colcheias nos 12 tons: sobe o dórico, desce o mixolídio, pousa na 3ª.
+N:id s_c15b_B
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:B
+"C#m7"CDEF GABc | "F#7"edcB AGFE | "Bmaj7"D8 | z8 |]
+
+X:264
+T:Ex. 15.2, Mi
+N:ii–V–I em colcheias nos 12 tons: sobe o dórico, desce o mixolídio, pousa na 3ª.
+N:id s_c15b_E
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:E
+"F#m7"FGAB cdef | "B7"agfe dcBA | "Emaj7"G8 | z8 |]
+
+X:265
+T:Ex. 15.2, Lá
+N:ii–V–I em colcheias nos 12 tons: sobe o dórico, desce o mixolídio, pousa na 3ª.
+N:id s_c15b_A
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:A
+"Bm7"B,CDE FGAB | "E7"dcBA GFED | "Amaj7"C8 | z8 |]
+
+X:266
+T:Ex. 15.2, Ré
+N:ii–V–I em colcheias nos 12 tons: sobe o dórico, desce o mixolídio, pousa na 3ª.
+N:id s_c15b_D
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:D
+"Em7"EFGA Bcde | "A7"gfed cBAG | "Dmaj7"F8 | z8 |]
+
+X:267
+T:Ex. 15.2, Sol
+N:ii–V–I em colcheias nos 12 tons: sobe o dórico, desce o mixolídio, pousa na 3ª.
+N:id s_c15b_G
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:G
+"Am7"A,B,CD EFGA | "D7"cBAG FEDC | "Gmaj7"B,8 | z8 |]
+
+X:268
+T:Ex. 15.3
+N:O fá de passagem (primeiro compasso) e o fá parado (segundo). Ouça a diferença.
+N:id c15c
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Cmaj7"GFED E4 | "Cmaj7"G2 F6 |]
+V:2 clef=bass name="Mão esquerda"
+[C,E,B,]8 | [C,E,B,]8 |]
+
+X:269
+T:Ex. 15.4
+N:O ii–V–i menor com três melódicas: fá, lá♭ e dó.
+N:id c15d
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7b5"FG_A_B cdef | "G7alt"_e_d_c_B _AGF_E | "Cm6"D_EFG ABcd | _e8 |]
+V:2 clef=bass name="Mão esquerda"
+[D,C]8 | [G,B,]8 | [C,A,]8 | [C,A,]8 |]
+
+X:270
+T:Ex. 15.5
+N:Diminuta semitom–tom, tons inteiros e diminuta tom–semitom, todas sobre dó.
+N:id c15e
+M:4/4
+L:1/8
+Q:1/4=92
+K:C
+"C7(b9)"C_D_E=E ^FGA_B | "C7#5"C2 DE ^F^G _B2 | "Cdim7"CD_EF _G_A=AB |]
+w: 1 b9 #9 3 #11 5 13 b7 | 1 9 3 #11 #5 b7 | 1 2 b3 4 b5 b6 6 7
+
+X:271
+T:Ex. 15.6
+N:Ré dórico em quatro roupas: saltos de terça, tétrades, mudança de direção, com espaço.
+N:id c15f
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+K:C
+"Dm7"DFEG FAGB | DFAc BGEG | ABcA GFGE | D2 z A z c !^!B2 |]

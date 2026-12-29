@@ -1,0 +1,168 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 27
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:469
+T:Ex. 27.1
+N:Treino de timbre e pedal. Os colchetes marcam o pedal: troque-o logo após cada baixo. A nota superior canta.
+N:id c27a
+N:Pedal direito: um por acorde, trocado a cada cifra.
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Cmaj7"!p![EGBd]8 | "Am7"!<(![EGc]8 | "Dm7"!<)!!mp![FAe]8 | "G7"!p![FAB]8 |]
+V:2 clef=bass name="Mão esquerda"
+[C,G,]8 | [A,,G,]8 | [D,C]8 | [G,,D,]8 |]
+
+X:470
+T:Ex. 27.2
+N:Quatro acompanhamentos de esquerda: décima arpejada; fundamental e rootless; quebrado amplo; linha interna.
+N:id c27b
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Balada, 60, com swing" 1/4=60
+K:C
+"Dm7"D,,A,,F,C A,F, A,,2 | "G7"G,,2 [F,A,B,E]6 | "Cmaj7"C,,G,,E,G, B,G,E,G,, | "A7(b9)"A,,2 G,2 ^C,2 _B,,2 |]
+
+X:471
+T:Ex. 27.3
+N:Voz interna descendente: dó, si, si♭, lá. O clichê mais elegante da balada menor.
+N:id c27c
+N:Pedal direito: um por acorde, trocado a cada cifra.
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Cm
+V:1 clef=treble name="Mão direita"
+"Cm"[EGc]8 | "CmMaj7"[EG=B]8 | "Cm7"[EGB]8 | "Cm6"[EG=A]8 |]
+V:2 clef=bass name="Mão esquerda"
+[C,G,]8 | [C,G,]8 | [C,G,]8 | [C,G,]8 |]
+
+X:472
+T:Ex. 27.4
+N:Preenchimento com arpejo no fim da frase. O arpejo é mais fraco que a melodia.
+N:id c27d
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Balada, com swing" 1/4=62
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"!mp!A3 G "G7"F2 D2 | "Cmaj7"!p!E2 (3GBd (3egb d'2 |]
+V:2 clef=bass name="Mão esquerda"
+[D,,A,,]2 [F,C]2 G,,2 [F,B,]2 | [C,,G,,]8 |]
+
+X:473
+T:Ex. 27.5
+N:Melodia e tríades.
+N:id c27e
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Balada, 60, com swing" 1/4=60
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+"Eb"G6 FG | "Cm"e6 dc | "Fm"c4 A2 F2 | "Bb7"D6 z2 |
+V:2 clef=bass name="Mão esquerda"
+[E,G,B,]8 | [C,E,G,]8 | [F,A,C]8 | [B,,D,F,]8 |
+V:1
+"Eb"G6 FG | "Ab"c6 BA | "Fm"A2 G2 "Bb7"F2 D2 | "Eb"E6 z2 |]
+V:2
+[E,G,B,]8 | [A,,C,E,]8 | [F,A,C]4 [B,,D,F,]4 | [E,G,B,]8 |]
+
+X:474
+T:Ex. 27.6
+N:Degrau 2. A melodia não mudou; a harmonia ganhou direção.
+N:id c27h
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Balada, 60, com swing" 1/4=60
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+"Ebmaj7"[B,DG]6 FG | "Cm7"[EBe]4 "C7(#9)"[=EB_e]2 dc | "Fm7"[Ac]4 A2 F2 | "Bb7"[A,D]6 z2 |
+V:2 clef=bass name="Mão esquerda"
+[E,,B,,]8 | [C,G,]4 [C,B,]4 | [F,,E,]8 | [B,,F,]8 |
+V:1
+"Ebmaj7"[B,DG]4 "Bbm7"[A,_DG]2 "Eb7"FG | "Abmaj7"[EGc]6 BA | "Fm7"[CEA]2 G2 "Bb7"[A,DF]2 D2 | "Eb6"[G,CE]6 z2 |]
+V:2
+[E,,B,,]4 [B,,F,]2 [E,,_D,]2 | [A,,E,]8 | [F,,C,]4 [B,,F,]4 | [E,,B,,]6 z2 |]
+
+X:475
+T:Ex. 27.7
+N:Degrau 3. O baixo agora anda por quintas e por semitons.
+N:id c27i
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Balada, 60, com swing" 1/4=60
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+"Ebmaj7"G6 FG | e6 dc & "Am7b5"x4 "D7(b9)"x4 | "Gm7"c4 "C7alt"A2 F2 | D6 z2 & "Fm7"x4 "E7"x4 |
+V:2 clef=bass name="Mão esquerda"
+[E,,B,,]8 | [=A,,G,]4 [D,,C,]4 | [G,,F,]4 [C,B,]4 | [F,,E,]4 [=E,,D,]4 |
+V:1
+G6 FG & "Ebmaj7"x4 "Bbm7"x2 "A7alt"x2 | c6 BA & "Abmaj7"x4 "Gb7(#11)"x4 | "Fm7"A2 G2 "E7(b9)"F2 D2 | "Eb6"E6 z2 |]
+V:2
+[E,,B,,]4 [B,,A,]2 [=A,,G,]2 | [A,,G,]4 [_G,,=E,]4 | [F,,E,]4 [=E,,D,]4 | [E,,B,,]6 z2 |]
+
+X:476
+T:Ex. 27.8
+N:"Quase Meia-Noite" rearmonizada. Compare com o Ex. 27.5: são os mesmos oito compassos e a mesma melodia, nota por nota. Quando estiver firme no andamento, experimente em rubato.
+N:id c27f
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+N:Pedal direito: um por acorde, trocado a cada cifra.
+M:4/4
+L:1/8
+Q:"Balada, 60, com swing" 1/4=60
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+"Ebmaj7"!p![B,DG]6 FG | "Am7b5"!<(![Gce]4 "D7alt"[^Fce]2 dc | "Gm7"[FBc]4 "C7alt"!<)!!mp![=EA]2 F2 | "Fm7"[A,CD]4 "E7"[^G,D]2 z2 |
+V:2 clef=bass name="Mão esquerda"
+[E,,B,,]8 | [=A,,G,]4 [D,,C,]4 | [G,,D,]4 [C,B,]4 | [F,,E,]4 [=E,,D,]4 |
+V:1
+"Ebmaj7"!mf![B,DG]4 "Bbm7"[A,_DG]2 "A7alt"[G,^CF]G | "Abmaj7"!>(![EGc]4 "Gb7(#11)"[=EAc]2 BA | "Fm7"[CEA]2 G2 "E7(b9)"[^G,DF]2 D2 | "Eb6"!>)!!p![G,CE]6 z2 |]
+V:2
+[E,,B,,]4 [B,,F,]2 [=A,,=E,]2 | [A,,E,]4 [_G,,_D,]4 | [F,,C,]4 [=E,,=B,,]4 | [E,,B,,]6 z2 |]
+
+X:477
+T:Ex. 27.9
+N:"Londonderry Air" (tradicional irlandesa), arranjo de balada.
+N:id c27g
+N:Pedal direito: um por acorde, trocado a cada cifra.
+M:4/4
+L:1/8
+Q:"Balada, 58, livre" 1/4=58
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+DEF | "Ebmaj7"!p![B,DG]3 F "Eb7"[B,_DG]cBG | "Abmaj7"[CF]E C2 "Abm6"z [_CE] GA | "Ebmaj7"!<(![DGB]3 c "Cm7"[EB]GEG | "Fm7"[CEF]4 "Bb7"z [A,D] EF |
+V:2 clef=bass name="Mão esquerda"
+z3 | E,,2 [B,,G,]2 E,,2 [B,,G,]2 | A,,2 E,2 A,,2 F,2 | E,,2 [B,,G,]2 C,2 G,2 | F,,2 [C,A,]2 B,,2 A,2 |
+V:1
+"Ebmaj7"!<)!!mp![B,DG]3 F "Eb7"[B,_DG]cBG | "Abmaj7"!>(![CF]EC=B, "D7(b9)"[=A,C]DEF | "Gm7"[B,DG]3 A "C7(b9)"[B,=EG]F_EF | !>)![B,E]4 z B cd & "Fm7"x2 "Bb7"x2 "Eb6"x4 |
+V:2
+E,,2 [B,,G,]2 E,,2 [B,,G,]2 | A,,2 E,2 D,2 C,2 | G,,2 F,2 C,2 =E,2 | F,,2 B,,2 E,,4 |
+V:1
+"Cm7"!mp![GBe]3 d "Bb7"[FAd]cBG | "Eb6"[GB]G [CE]2 "Abmaj7"z B cd | "Cm7"!mf![GBe]3 d "Gm7"[FBd]cBG | "Fm7"[CEF]4 "Bb7"z [AB] BB |
+V:2
+C,2 G,2 B,,2 F,2 | E,,2 [B,,G,]2 A,,2 E,2 | C,2 G,2 G,,2 F,2 | F,,2 [C,A,]2 B,,2 A,2 |
+V:1
+"Eb7"!f![B_dg]3 f "Abmaj7"[Acf]ece | "Gm7"!>(![FB]G E2 "C7(b9)"z =E _EF | "Fm7"[EAG]cBG "Bb7"[DF]ECD | "Eb6"!>)!!p![G,CE]6 z2 |]
+V:2
+E,,2 [B,,G,]2 A,,2 E,2 | G,,2 F,2 C,2 B,2 | F,,2 C,2 B,,2 A,2 | [E,,B,,]6 z2 |]

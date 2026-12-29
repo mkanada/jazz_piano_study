@@ -1,0 +1,278 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 17
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:291
+T:Ex. 17.1
+N:Motivo e transformações: original; repetido; em outra altura; invertido; esticado; encurtado; com final diferente; deslocado meio tempo; com enfeite.
+N:id c17a
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+K:C
+z G Ac- c4 | z G Ac- c4 | z A Bd- d4 |
+z c BG- G4 | G2 A2 c4 | z4 (3GAc z2 |
+z G Ac e4 | z2 GA c4 | z G {/^G}AB c4 |]
+
+X:292
+T:Ex. 17.2
+N:Frases com respiração. Os silêncios têm o mesmo valor das notas.
+N:id c17b
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"Fmaj7"z c AG- G2 E2 | z8 & "Gm7"x4 "C7"x4 | "Fmaj7"z c Af- f2 e2 | z8 & "Cm7"x4 "F7"x4 |
+V:2 clef=bass name="Mão esquerda"
+z8 | z2 [B,DF] z z [B,DE] z2 | z8 | z2 [B,D_E] z z [A,D_E] z2 |
+V:1
+"Bbmaj7"z d fa- a2 f2 | "Bbm7"!^!_d2 z2 "Eb7"z4 | "Am7"ceG=B "D7"A2 ^F2 | "Gm7"GB !^!E2 "C7"z4 |]
+V:2
+z8 | z2 [_A,C_D] z z [G,C_D] z2 | z8 | z2 [B,DF] z z [B,DE] z2 |]
+
+X:293
+T:Ex. 17.3
+N:Só os alvos (3ªs). Decore esta linha.
+N:id c17c
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:Bb
+V:1 clef=treble name="Mão direita"
+"Cm7"e8 | "F7"A8 | "Bbmaj7"d8 | "Ebmaj7"G8 |
+V:2 clef=bass name="Mão esquerda"
+[C,B,]8 | [F,A,]8 | [B,,A,]8 | [E,G,]8 |
+V:1
+"Am7b5"c8 | "D7(b9)"^F8 | "Gm7"B8 | z8 |]
+V:2
+[A,,G,]8 | [D,^F,]8 | [G,,F,]8 | [G,,F,]8 |]
+
+X:294
+T:Ex. 17.4
+N:Os mesmos alvos, agora no fim de frases em colcheias.
+N:id c17d
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:Bb
+V:1 clef=treble name="Mão direita"
+"Cm7"edcB GABG | "F7"Aceg fece | "Bbmaj7"dcBA FGAF | "Ebmaj7"GBdf edBd |
+V:2 clef=bass name="Mão esquerda"
+[C,B,]8 | [F,A,]8 | [B,,A,]8 | [E,G,]8 |
+V:1
+"Am7b5"cBAG EFGE | "D7(b9)"^FAce dcAc | "Gm7"B2 GD- D4 | z8 |]
+V:2
+[A,,G,]8 | [D,^F,]8 | [G,,F,]8 | [G,,F,]8 |]
+
+X:295
+T:Ex. 17.5
+N:Chegar ao mi: por cima (diatônica), por baixo (cromática), cercando (enclosure), cercando com quatro notas.
+N:id c17e
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Cmaj7"F E3 z4 | ^D E3 z4 | F^D E2 z4 | F^FD^D E4 |]
+w: ↓ 3 | ↑ 3 | ↓ ↑ 3 | ↓ * ↑ ↑ 3
+
+X:296
+T:Ex. 17.6
+N:Cercos em 1, 3, 5 e 7 de Cmaj7. O alvo cai sempre no tempo.
+N:id c17f
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+K:C
+"Cmaj7"DB, C2 F^D E2 | A^F G2 c^A B2 | dB c2 z4 |]
+
+X:297
+T:Ex. 17.7, Dó
+N:Cercos sobre a tríade e a sétima, nos 12 tons (m.d.).
+N:id s_c17g_C
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Cmaj7"DB, C2 F^D E2 | A^F G2 c^A B2 |]
+
+X:298
+T:Ex. 17.7, Fá
+N:Cercos sobre a tríade e a sétima, nos 12 tons (m.d.).
+N:id s_c17g_F
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:F
+"Fmaj7"GE F2 B^G A2 | d=B c2 f^d e2 |]
+
+X:299
+T:Ex. 17.7, Si♭
+N:Cercos sobre a tríade e a sétima, nos 12 tons (m.d.).
+N:id s_c17g_Bb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:Bb
+"Bbmaj7"CA, B,2 E^C D2 | G=E F2 B^G A2 |]
+
+X:300
+T:Ex. 17.7, Mi♭
+N:Cercos sobre a tríade e a sétima, nos 12 tons (m.d.).
+N:id s_c17g_Eb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:Eb
+"Ebmaj7"FD E2 A^F G2 | c=A B2 e^c d2 |]
+
+X:301
+T:Ex. 17.7, Lá♭
+N:Cercos sobre a tríade e a sétima, nos 12 tons (m.d.).
+N:id s_c17g_Ab
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:Ab
+"Abmaj7"BG A2 d=B c2 | f=d e2 a^f g2 |]
+
+X:302
+T:Ex. 17.7, Ré♭
+N:Cercos sobre a tríade e a sétima, nos 12 tons (m.d.).
+N:id s_c17g_Db
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:Db
+"Dbmaj7"EC D2 G=E F2 | B=G A2 d=B c2 |]
+
+X:303
+T:Ex. 17.7, Sol♭
+N:Cercos sobre a tríade e a sétima, nos 12 tons (m.d.).
+N:id s_c17g_Gb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:Gb
+"Gbmaj7"AF G2 c=A B2 | e=c d2 g=e f2 |]
+
+X:304
+T:Ex. 17.7, Si
+N:Cercos sobre a tríade e a sétima, nos 12 tons (m.d.).
+N:id s_c17g_B
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:B
+"Bmaj7"CA, B,2 E=D ^D2 | G^E F2 B=A ^A2 |]
+
+X:305
+T:Ex. 17.7, Mi
+N:Cercos sobre a tríade e a sétima, nos 12 tons (m.d.).
+N:id s_c17g_E
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:E
+"Emaj7"FD E2 A=G ^G2 | c^A B2 e=d ^d2 |]
+
+X:306
+T:Ex. 17.7, Lá
+N:Cercos sobre a tríade e a sétima, nos 12 tons (m.d.).
+N:id s_c17g_A
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:A
+"Amaj7"B,G, A,2 D^B, C2 | F^D E2 A=G ^G2 |]
+
+X:307
+T:Ex. 17.7, Ré
+N:Cercos sobre a tríade e a sétima, nos 12 tons (m.d.).
+N:id s_c17g_D
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:D
+"Dmaj7"EC D2 G^E F2 | B^G A2 d^B c2 |]
+
+X:308
+T:Ex. 17.7, Sol
+N:Cercos sobre a tríade e a sétima, nos 12 tons (m.d.).
+N:id s_c17g_G
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:G
+"Gmaj7"AF G2 c^A B2 | e^c d2 g^e f2 |]
+
+X:309
+T:Ex. 17.8
+N:Cachoeira (compassos 1 a 3) e arco (4 a 6) sobre o mesmo ii–V–I.
+N:id c17h
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"Dagf edcA | "G7"BAGF DEFD | "Cmaj7"E4 z4 |
+V:2 clef=bass name="Mão esquerda"
+[F,CE]4 z4 | [F,B,E]4 z4 | [E,B,D]4 z4 |
+V:1
+"Dm7"DFAc egfe | "G7"dBGA FDB,D | "Cmaj7"C4 z4 |]
+V:2
+[F,CE]4 z4 | [F,B,E]4 z4 | [E,B,D]4 z4 |]
+
+X:310
+T:Ex. 17.9
+N:Dois choruses de oito compassos sobre "Uma Página": o primeiro cita a melodia, o segundo se solta.
+N:id c17i
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing médio" 1/4=116
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"F6"z c z A {/_A}=A F3 | "D7"^FA z A- A4 | "Gm7"z B AB G2 D2 | "C7"EG z G- G4 |
+V:2 clef=bass name="Mão esquerda"
+[A,CDG]4 z4 | [^F,CE]4 z4 | [F,B,D]4 z4 | [E,B,D]4 z4 |
+V:1
+"F6"z c dc AGFA | "D7"^FAcd z4 | "Gm7"BAGF "C7"EGBA | "F6"F2 z2 z4 |
+V:2
+[A,CDG]4 z4 | [^F,CE]4 z4 | [F,B,D]4 [E,B,D]4 | [A,CD]4 z4 |
+V:1
+"F6"z c fe dcAG | "D7(b9)"^FAc_e dcBA | "Gm7"Bdfa gfdB | "C7"cBGE DEGB |
+V:2
+z [A,CD]3 z4 | z [^F,C_E]3 z4 | z [F,B,D]3 z4 | z [E,B,D]3 z4 |
+V:1
+"F6"A2 cd f2 d2 | "D7(b9)"_edcA ^F2 A2 | "Gm7"GBdB "C7"AGBE | "F6"!^!F2 z2 z4 |]
+V:2
+z [A,CD]3 z4 | z [^F,C_E]3 z4 | [F,B,D]4 [E,B,D]4 | !^![A,CD]2 z2 z4 |]

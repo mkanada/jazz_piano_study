@@ -1,0 +1,1645 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, apêndice D
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:838
+T:Ex. D.1
+N:Semana 1.
+N:id l13
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+E2 F2 E2 D2 | C4 D4 | E2 F2 G2 A2 | c8 |]
+V:2 clef=bass name="Mão esquerda"
+C,8 | F,,8 | G,,8 | C,8 |]
+
+X:839
+T:Ex. D.2
+N:Semana 2.
+N:id l14
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+G4 A4 | c2 B2 A4 | F4 E4 | C8 |]
+V:2 clef=bass name="Mão esquerda"
+C,8 | A,,8 | F,,4 G,,4 | C,8 |]
+
+X:840
+T:Ex. D.3
+N:Semana 3.
+N:id l15
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+G4 E4 | D2 E2 F4 | G4 A4 | B8 |]
+V:2 clef=bass name="Mão esquerda"
+G,,8 | D,8 | C,8 | G,,8 |]
+
+X:841
+T:Ex. D.4
+N:Semana 4.
+N:id l16
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+A4 c2 B2 | A2 G2 F2 E2 | D4 E2 F2 | E8 |]
+V:2 clef=bass name="Mão esquerda"
+C,8 | D,8 | G,,8 | C,8 |]
+
+X:842
+T:Ex. D.5
+N:Semana 5.
+N:id l17
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+D2 C2 D2 E2 | F4 G4 | A2 B2 c2 B2 | A8 |]
+V:2 clef=bass name="Mão esquerda"
+D,8 | B,,8 | C,8 | F,,8 |]
+
+X:843
+T:Ex. D.6
+N:Semana 6.
+N:id l18
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+D2 C2 D2 E2 | G4 A4 | B2 c2 B2 A2 | G8 |]
+V:2 clef=bass name="Mão esquerda"
+G,,8 | C,8 | D,8 | G,,8 |]
+
+X:844
+T:Ex. D.7
+N:Semana 7.
+N:id l19
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+D4 C4 | D2 E2 F4 | G4 A4 | c8 |]
+V:2 clef=bass name="Mão esquerda"
+F,,8 | D,8 | B,,4 C,4 | F,,8 |]
+
+X:845
+T:Ex. D.8
+N:Semana 8. Posição fixa.
+N:id l1
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+C2 D2 E2 G2 | F2 E2 D4 | E2 F2 G2 E2 | D8 | C2 D2 E2 G2 | F2 E2 D4 | E2 D2 C2 B,2 | C8 |]
+V:2 clef=bass name="Mão esquerda"
+C,8 | G,8 | C,8 | G,8 | C,8 | G,8 | C,4 G,4 | C,8 |]
+
+X:846
+T:Ex. D.9
+N:Semana 9.
+N:id l20
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+E2 D2 E2 F2 | G4 A2 B2 | d2 c2 B2 A2 | G8 |]
+V:2 clef=bass name="Mão esquerda"
+G,,4 D,4 | C,4 G,4 | D,4 A,4 | G,,4 D,4 |]
+
+X:847
+T:Ex. D.10
+N:Semana 10.
+N:id l21
+M:4/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+c4 d2 c2 | A3 G F4 | D4 E2 F2 | A8 |]
+V:2 clef=bass name="Mão esquerda"
+F,,4 C,4 | D,4 A,4 | B,,4 C,4 | F,,4 C,4 |]
+
+X:848
+T:Ex. D.11
+N:Semana 11.
+N:id l22
+M:4/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:D
+V:1 clef=treble name="Mão direita"
+B4 A2 G2 | F3 E C4 | D4 E2 F2 | A6 z2 |]
+V:2 clef=bass name="Mão esquerda"
+D,4 A,4 | A,,4 E,4 | G,,4 D,4 | D,4 A,4 |]
+
+X:849
+T:Ex. D.12
+N:Semana 12.
+N:id l23
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+G2 F2 E4 | D2 C2 D2 F2 | G2 A2 B4 | c6 z2 |]
+V:2 clef=bass name="Mão esquerda"
+C,4 G,4 | D,4 A,4 | G,,4 D,4 | C,4 G,4 |]
+
+X:850
+T:Ex. D.13
+N:Semana 13.
+N:id l24
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Bb
+V:1 clef=treble name="Mão direita"
+G2 A2 B2 c2 | e4 c2 B2 | A2 G2 F2 E2 | D6 z2 |]
+V:2 clef=bass name="Mão esquerda"
+G,,4 D,4 | E,4 B,,4 | F,,4 C,4 | B,,4 F,4 |]
+
+X:851
+T:Ex. D.14
+N:Semana 14.
+N:id l25
+M:4/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+G4 E2 D2 | E3 F G4 | A4 B2 c2 | d8 |]
+V:2 clef=bass name="Mão esquerda"
+G,,4 D,4 | C,4 G,4 | D,4 A,4 | G,,4 D,4 |]
+
+X:852
+T:Ex. D.15
+N:Semana 15.
+N:id l26
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:D
+V:1 clef=treble name="Mão direita"
+B2 A2 B2 c2 | d4 B2 A2 | G2 F2 E2 D2 | F6 z2 |]
+V:2 clef=bass name="Mão esquerda"
+D,4 A,4 | B,,4 F,4 | G,,4 A,,4 | D,4 A,4 |]
+
+X:853
+T:Ex. D.16
+N:Semana 16. Um sustenido na armadura.
+N:id l2
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+G2 B2 d2 B2 | c2 A2 F4 | G2 B2 d2 g2 | f4 d4 |
+V:2 clef=bass name="Mão esquerda"
+G,8 | D,8 | G,8 | D,8 |
+V:1
+e2 c2 A2 c2 | d2 B2 G4 | A2 c2 B2 A2 | G8 |]
+V:2
+C,8 | G,8 | D,8 | G,,8 |]
+
+X:854
+T:Ex. D.17
+N:Semana 17.
+N:id l27
+M:3/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+ED E2 G2 | A2 Bc d2 | ef e2 d2 | c6 |]
+V:2 clef=bass name="Mão esquerda"
+C,6 | F,,6 | G,,6 | C,6 |]
+
+X:855
+T:Ex. D.18
+N:Semana 18.
+N:id l28
+M:3/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+F3 E D2 | F2 G2 AB | d3 c B2 | AG F2 E2 | F6 |]
+V:2 clef=bass name="Mão esquerda"
+F,,6 | D,6 | B,,6 | C,6 | F,,6 |]
+
+X:856
+T:Ex. D.19
+N:Semana 19.
+N:id l29
+M:3/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:Dm
+V:1 clef=treble name="Mão direita"
+F2 E2 DE | GA B2 d2 | e2 d2 ^cd | f6 |]
+V:2 clef=bass name="Mão esquerda"
+D,6 | G,,6 | A,,6 | D,6 |]
+
+X:857
+T:Ex. D.20
+N:Semana 20.
+N:id l30
+M:3/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+GF E2 D2 | E2 FG A2 | Bc B2 A2 | B6 |]
+V:2 clef=bass name="Mão esquerda"
+G,,6 | A,,6 | D,6 | G,,6 |]
+
+X:858
+T:Ex. D.21
+N:Semana 21.
+N:id l31
+M:3/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:Am
+V:1 clef=treble name="Mão direita"
+E2 D2 EF | AB c2 d2 | ^c2 d2 ef | e6 |]
+V:2 clef=bass name="Mão esquerda"
+A,,6 | D,6 | E,,6 | A,,6 |]
+
+X:859
+T:Ex. D.22
+N:Semana 22.
+N:id l32
+M:3/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:Bb
+V:1 clef=treble name="Mão direita"
+B3 c d2 | e2 d2 cB | A3 G F2 | D6 |]
+V:2 clef=bass name="Mão esquerda"
+B,,6 | E,6 | F,,6 | B,,6 |]
+
+X:860
+T:Ex. D.23
+N:Semana 23.
+N:id l33
+M:3/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:Em
+V:1 clef=treble name="Mão direita"
+E2 DE G2 | A4 c2 | ^d2 BA ^G2 | G6 |]
+V:2 clef=bass name="Mão esquerda"
+E,,6 | A,,6 | B,,6 | E,,6 |]
+
+X:861
+T:Ex. D.24
+N:Semana 24. Ternário.
+N:id l3
+M:3/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+A4 G2 | F2 G2 A2 | B4 A2 | G6 |
+V:2 clef=bass name="Mão esquerda"
+F,6 | D,6 | G,6 | C,6 |
+V:1
+c4 B2 | A2 G2 F2 | G2 A2 E2 | F6 |]
+V:2
+A,6 | D,6 | C,6 | F,6 |]
+
+X:862
+T:Ex. D.25
+N:Semana 25.
+N:id l34
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 88" 1/4=88
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"F2 z G z A B2 | "G7"z c d2 z4 | "Cmaj7"e2 z f z e d2 | "C6"e4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[D,F,]8 | [G,,F,]8 | [C,E,]8 | [C,E,]8 |]
+
+X:863
+T:Ex. D.26
+N:Semana 26.
+N:id l35
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 88" 1/4=88
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"Fmaj7"EF z G "D7(b9)"^F2 z2 | "Gm7"z F ED "C7"E2 F2 | "Fmaj7"ED z E "D7(b9)"^F2 z2 |
+V:2 clef=bass name="Mão esquerda"
+[F,,E,]4 [D,^F,]4 | [G,,F,]4 [C,E,]4 | [F,,E,]4 [D,^F,]4 |
+V:1
+"Gm7"G2 z A "C7"z B c2 | "F6"de z f d2 z2 | "F6"c4 z4 |]
+V:2
+[G,,F,]4 [C,E,]4 | [F,,D,]8 | [F,,D,]8 |]
+
+X:864
+T:Ex. D.27
+N:Semana 27.
+N:id l36
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 88" 1/4=88
+%%score {1 | 2}
+K:Bb
+V:1 clef=treble name="Mão direita"
+"Dm7"AB z c d2 z2 | "G7(b9)"z e dc =B2 A2 | "Cm7"GE z D "F7"E2 z2 | "Bb6"F4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[D,F,]8 | [G,,F,]8 | [C,E,]4 [F,,E,]4 | [B,,D,]8 |]
+
+X:865
+T:Ex. D.28
+N:Semana 28.
+N:id l37
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 88" 1/4=88
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+"G7"=F2 z E z D E2 | "Cmaj7"z F G2 z4 | "Am7"A2 z B "D7"z c d2 | "G6"e3 g z4 |]
+V:2 clef=bass name="Mão esquerda"
+[G,,=F,]8 | [C,E,]8 | [A,,G,]4 [D,F,]4 | [G,,E,]8 |]
+
+X:866
+T:Ex. D.29
+N:Semana 29.
+N:id l38
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 88" 1/4=88
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+"F7"c2 z =A z G F2 | "Fm7"z E D2 "Bb7"z4 | "Ebmaj7"E2 z F "Cm7"z G A2 | "Eb6"G4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[F,,E,]8 | [F,,E,]4 [B,,D,]4 | [E,G,]4 [C,B,]4 | [E,C]8 |]
+
+X:867
+T:Ex. D.30
+N:Semana 30.
+N:id l39
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 88" 1/4=88
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"Gm7"z d c2 z4 | "C7"B3 A- AG F2 | "Fmaj7"z E D2 z4 | "F6"C4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[G,,F,]8 | [C,E,]8 | [F,,E,]8 | [F,,D,]8 |]
+
+X:868
+T:Ex. D.31
+N:Semana 31.
+N:id l40
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 88" 1/4=88
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Cmaj7"c3 B- "A7(b9)"BA G2 | "Dm7"AB z c "G7"B2 z2 | "Cmaj7"G3 F- "A7(b9)"FE D2 |
+V:2 clef=bass name="Mão esquerda"
+[C,E,]4 [A,,G,]4 | [D,F,]4 [G,,F,]4 | [C,E,]4 [A,,G,]4 |
+V:1
+"Dm7"z E FG "G7"F2 E2 | "C6"C3 D- DE F2 | "C6"E4 z4 |]
+V:2
+[D,F,]4 [G,,F,]4 | [C,E,]8 | [C,E,]8 |]
+
+X:869
+T:Ex. D.32
+N:Semana 32. Colcheias por grau.
+N:id l4
+M:4/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+EFGA G2 E2 | FEDE F4 | GABc B2 G2 | A4 G4 |
+V:2 clef=bass name="Mão esquerda"
+[C,G,]8 | [D,A,]8 | [E,G,]8 | F,4 G,4 |
+V:1
+cBAG A2 F2 | GFED E4 | DEFA G2 B,2 | C8 |]
+V:2
+A,8 | [C,G,]8 | F,4 G,4 | C,8 |]
+
+X:870
+T:Ex. D.33
+N:Semana 33.
+N:id l41
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 96" 1/4=96
+%%score {1 | 2}
+K:Bb
+V:1 clef=treble name="Mão direita"
+"Cm7"cB A2 z G F2 | "F7"E3 D- D2 E2 | "Bbmaj7"FG A2 z B c2 | "Bb6"d6 z2 |]
+V:2 clef=bass name="Mão esquerda"
+[C,B,]8 | [F,,E,]8 | [B,,D,]8 | [B,,D,]8 |]
+
+X:871
+T:Ex. D.34
+N:Semana 34.
+N:id l42
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 96" 1/4=96
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+"Ebmaj7"z F ED "C7(b9)"=E2 F2 | "Fm7"A2 Bc "Bb7"df g2 | "Ebmaj7"z f ed "C7(b9)"c2 d2 |
+V:2 clef=bass name="Mão esquerda"
+[E,G,]4 [C,B,]4 | [F,,E,]4 [B,,D,]4 | [E,G,]4 [C,B,]4 |
+V:1
+"Fm7"ef g2 "Bb7"z a g2 | "Eb6"z f ed e2 f2 | "Eb6"g6 z2 |]
+V:2
+[F,,E,]4 [B,,D,]4 | [E,G,]8 | [E,G,]8 |]
+
+X:872
+T:Ex. D.35
+N:Semana 35.
+N:id l43
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 96" 1/4=96
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"Am7"G3 F- F2 E2 | "D7(b9)"^FGAB cd e2 | "Gm7"f3 e- "C7"e2 d2 | "F6"c2 z2 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[A,,G,]8 | [D,^F,]8 | [G,,F,]4 [C,E,]4 | [F,,D,]8 |]
+
+X:873
+T:Ex. D.36
+N:Semana 36.
+N:id l44
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 96" 1/4=96
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"C7"z d c_B G2 F2 | "Fmaj7"E2 FG AB c2 | "Dm7"z d ef "G7"g2 f2 | "C6"e2 z2 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[C,_B,]8 | [F,,E,]8 | [D,F,]4 [G,,F,]4 | [C,E,]8 |]
+
+X:874
+T:Ex. D.37
+N:Semana 37.
+N:id l45
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 96" 1/4=96
+%%score {1 | 2}
+K:Ab
+V:1 clef=treble name="Mão direita"
+"Bb7"ABc=d fa g2 | "Bbm7"z f dc "Eb7"B2 A2 | "Abmaj7"GFED "Fm7"EF G2 | "Ab6"A2 z2 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[B,,A,]8 | [B,,A,]4 [E,G,]4 | [A,,G,]4 [F,,E,]4 | [A,,F,]8 |]
+
+X:875
+T:Ex. D.38
+N:Semana 38.
+N:id l46
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 96" 1/4=96
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+"Am7"AG F2 z G A2 | "D7"c3 d- d2 e2 | "Gmaj7"gf e2 z d c2 | "G6"B2 z2 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[A,,G,]8 | [D,F,]8 | [G,,F,]8 | [G,,E,]8 |]
+
+X:876
+T:Ex. D.39
+N:Semana 39.
+N:id l47
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 96" 1/4=96
+%%score {1 | 2}
+K:D
+V:1 clef=treble name="Mão direita"
+"Dmaj7"ABcd "B7(b9)"^de ^d2 | "Em7"z c BA "A7"G2 F2 | "Dmaj7"FEDE "B7(b9)"FE ^D2 |
+V:2 clef=bass name="Mão esquerda"
+[D,F,]4 [B,,A,]4 | [E,,D,]4 [A,,C,]4 | [D,F,]4 [B,,A,]4 |
+V:1
+"Em7"D2 ED "A7"CD E2 | "D6"FGAB AG F2 | "D6"D2 z2 z4 |]
+V:2
+[E,,D,]4 [A,,C,]4 | [D,F,]8 | [D,F,]8 |]
+
+X:877
+T:Ex. D.40
+N:Semana 40. Menor, com dó♯ e pontuadas.
+N:id l5
+M:4/4
+L:1/8
+Q:1/4=92
+%%score {1 | 2}
+K:Dm
+V:1 clef=treble name="Mão direita"
+D3 E F2 A2 | G3 F E4 | F3 G A2 d2 | ^c4 A4 |
+V:2 clef=bass name="Mão esquerda"
+D,4 A,4 | C,4 G,4 | D,4 A,4 | A,,4 E,4 |
+V:1
+B3 A G2 B2 | A3 G F4 | E2 G2 ^C2 E2 | D8 |]
+V:2
+G,,4 D,4 | D,4 A,,4 | A,,4 A,,4 | D,8 |]
+
+X:878
+T:Ex. D.41
+N:Semana 41.
+N:id l48
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 96" 1/4=96
+%%score {1 | 2}
+K:Cm
+V:1 clef=treble name="Mão direita"
+"Dm7b5"A3 G- G2 F2 | "G7(b9)"D2 EF G2 z2 | "Cm6"=A3 B- B2 c2 | "Cm6"e8 |]
+V:2 clef=bass name="Mão esquerda"
+[D,F,]8 | [G,,F,]8 | [C,E,]8 | [C,E,]8 |]
+
+X:879
+T:Ex. D.42
+N:Semana 42.
+N:id l49
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 96" 1/4=96
+%%score {1 | 2}
+K:Gm
+V:1 clef=treble name="Mão direita"
+"Gm7"FG A2 Bc d2 | "Cm7"efed c2 B2 | "Am7b5"AG F2 "D7(b9)"^FG A2 | "Gm6"B8 |]
+V:2 clef=bass name="Mão esquerda"
+[G,,F,]8 | [C,E,]8 | [A,,C,]4 [D,^F,]4 | [G,,=E,]8 |]
+
+X:880
+T:Ex. D.43
+N:Semana 43.
+N:id l50
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 96" 1/4=96
+%%score {1 | 2}
+K:Dm
+V:1 clef=treble name="Mão direita"
+"Dm6"F3 G- G2 A2 | "Em7b5"B2 cd "A7(b9)"e2 z2 | "Dm7"f3 g- "Gm7"g2 f2 | "Dm6"d8 |]
+V:2 clef=bass name="Mão esquerda"
+[D,F,]8 | [E,,D,]4 [A,,^C,]4 | [D,F,]4 [G,,F,]4 | [D,F,]8 |]
+
+X:881
+T:Ex. D.44
+N:Semana 44.
+N:id l51
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 96" 1/4=96
+%%score {1 | 2}
+K:Am
+V:1 clef=treble name="Mão direita"
+"Dm7"AGFE D2 E2 | "G7"z F GA Bc d2 | "Cmaj7"efgf "Fmaj7"e2 d2 |
+V:2 clef=bass name="Mão esquerda"
+[D,F,]8 | [G,,F,]8 | [C,E,]4 [F,,E,]4 |
+V:1
+"E7(b9)"B3 c- c2 B2 | "Am6"AG^FG A2 B2 | "Am6"c6 z2 |]
+V:2
+[E,,D,]8 | [A,,C,]8 | [A,,C,]8 |]
+
+X:882
+T:Ex. D.45
+N:Semana 45.
+N:id l52
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 96" 1/4=96
+%%score {1 | 2}
+K:Fm
+V:1 clef=treble name="Mão direita"
+"Gm7b5"z B AG FG A2 | "C7(b9)"B3 c- c2 d2 | "Fm6"z e fg fe =d2 | "Fm6"c6 z2 |]
+V:2 clef=bass name="Mão esquerda"
+[G,,F,]8 | [C,=E,]8 | [F,,=D,]8 | [F,,=D,]8 |]
+
+X:883
+T:Ex. D.46
+N:Semana 46.
+N:id l53
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 96" 1/4=96
+%%score {1 | 2}
+K:Em
+V:1 clef=treble name="Mão direita"
+"Em7"G3 F- F2 E2 | "Am7"G2 FG A2 z2 | "F#m7b5"c3 d- "B7(b9)"d2 ^d2 | "Em6"e8 |]
+V:2 clef=bass name="Mão esquerda"
+[E,,D,]8 | [A,,C,]8 | [F,,E,]4 [B,,^D,]4 | [E,,^C,]8 |]
+
+X:884
+T:Ex. D.47
+N:Semana 47.
+N:id l54
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 96" 1/4=96
+%%score {1 | 2}
+K:Bm
+V:1 clef=treble name="Mão direita"
+"Bm6"FEDC D2 E2 | "C#m7b5"z F GA "F#7(b9)"^AB c2 | "Bm7"defe "Em7"d2 c2 | "Bm6"B6 z2 |]
+V:2 clef=bass name="Mão esquerda"
+[B,,^G,]8 | [C,B,]4 [F,,E,]4 | [B,,D,]4 [E,,D,]4 | [B,,D,]8 |]
+
+X:885
+T:Ex. D.48
+N:Semana 48. Contratempos.
+N:id l6
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+G2 z A z c A2 | z G E2 z4 | F2 z A z d c2 | z B G2 z4 |
+V:2 clef=bass name="Mão esquerda"
+[C,A,]8 | [C,A,]8 | [D,C]8 | [G,,F,]8 |
+V:1
+c2 z A z G E2 | z A G2 z4 | FEDB, z D F2 | E4 z4 |]
+V:2
+[C,A,]8 | [C,A,]8 | [D,C]4 [G,,F,]4 | [C,A,]4 z4 |]
+
+X:886
+T:Ex. D.49
+N:Semana 49.
+N:id l55
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 104" 1/4=104
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"dcBA FGAB | "G7"z c de fg a2 | "Cmaj7"gfed cBcd | "C6"e3 e- e4 |]
+V:2 clef=bass name="Mão esquerda"
+[F,CE]8 | [F,B,E]8 | [E,B,D]8 | [E,A,D]8 |]
+
+X:887
+T:Ex. D.50
+N:Semana 50.
+N:id l56
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 104" 1/4=104
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"Fmaj7"fgag "D7(b9)"^fgag | "Gm7"z f ga "C7"gf e2 | "Fmaj7"fgab "D7(b9)"ag^fe |
+V:2 clef=bass name="Mão esquerda"
+[E,A,C]4 [^F,C_E]4 | [F,B,D]4 [E,B,D]4 | [E,A,C]4 [^F,C_E]4 |
+V:1
+"Gm7"d2 z e "C7"g2 ab | "F6"agfe dcBA | "F6"c3 A- A4 |]
+V:2
+[F,B,D]4 [E,B,D]4 | [D,A,C]8 | [D,A,C]8 |]
+
+X:888
+T:Ex. D.51
+N:Semana 51.
+N:id l57
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 104" 1/4=104
+%%score {1 | 2}
+K:Bb
+V:1 clef=treble name="Mão direita"
+"Dm7"z2 cd cB A2 | "G7(b9)"GFGA =Bcde | "Cm7"z2 fg "F7"ab a2 | "Bb6"g3 f- f4 |]
+V:2 clef=bass name="Mão esquerda"
+[F,C=E]8 | [F,=B,D]8 | [E,B,D]4 [E,A,D]4 | [D,G,C]8 |]
+
+X:889
+T:Ex. D.52
+N:Semana 52.
+N:id l58
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 104" 1/4=104
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+"Eb7"B2 z c _d2 ef | "Abmaj7"edcB A2 z2 | "Fm7"F2 z G "Bb7"A2 Bc | "Eb6"e3 g- g4 |]
+V:2 clef=bass name="Mão esquerda"
+[G,_DF]8 | [G,CE]8 | [E,A,C]4 [D,A,C]4 | [G,CF]8 |]
+
+X:890
+T:Ex. D.53
+N:Semana 53.
+N:id l59
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 104" 1/4=104
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+"A7"ed^cB ^cdef | "Am7"z g ag "D7"fg a2 | "Gmaj7"gfed "Em7"BAGF | "G6"G3 B- B4 |]
+V:2 clef=bass name="Mão esquerda"
+[G,^CF]8 | [G,CE]4 [F,CE]4 | [F,B,D]4 [D,G,B,]4 | [E,B,D]8 |]
+
+X:891
+T:Ex. D.54
+N:Semana 54.
+N:id l60
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 104" 1/4=104
+%%score {1 | 2}
+K:Ab
+V:1 clef=treble name="Mão direita"
+"Bbm7"z B cd fg a2 | "Eb7"g2 z f e2 dc | "Abmaj7"z B AG AB c2 | "Ab6"e3 c- c4 |]
+V:2 clef=bass name="Mão esquerda"
+[A,DF]8 | [G,DF]8 | [G,CE]8 | [F,CE]8 |]
+
+X:892
+T:Ex. D.55
+N:Semana 55.
+N:id l61
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 104" 1/4=104
+%%score {1 | 2}
+K:D
+V:1 clef=treble name="Mão direita"
+"Dmaj7"z2 cd "B7(b9)"^de f2 | "Em7"gagf "A7"gagf | "Dmaj7"z2 ga "B7(b9)"f^d c2 |
+V:2 clef=bass name="Mão esquerda"
+[F,CE]4 [A,^DF]4 | [G,DF]4 [G,CF]4 | [F,CE]4 [A,^DF]4 |
+V:1
+"Em7"z B AB "A7"cd e2 | "D6"z2 dc BA G2 | "D6"F4 z4 |]
+V:2
+[G,DF]4 [G,CF]4 | [F,B,E]8 | [F,B,E]8 |]
+
+X:893
+T:Ex. D.56
+N:Semana 56. Shells e linha.
+N:id l7
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:Bb
+V:1 clef=treble name="Mão direita"
+"Cm7"EGBd c2 B2 | "F7"Ac z G F4 | "Bbmaj7"DFAc B2 A2 | "G7(b9)"_AF z D =B,4 |
+V:2 clef=bass name="Mão esquerda"
+[C,B,]8 | [F,A,]8 | [B,,A,]8 | [G,,F,]8 |
+V:1
+"Cm7"z C EG B2 G2 | "F7"AGFE C2 A,2 | "Bb6"B,DGF- F4 | z8 |]
+V:2
+[C,B,]8 | [F,,E,]8 | [B,,G,]8 | [B,,G,]8 |]
+
+X:894
+T:Ex. D.57
+N:Semana 57.
+N:id l62
+M:4/4
+L:1/8
+Q:"Bossa, 112, colcheias iguais" 1/4=112
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"Gm7"d3 c- c2 d2 | "C7"e2 fg- g2 f2 | "Fmaj7"e3 d- d2 c2 | "F6"A6 z2 |]
+V:2 clef=bass name="Mão esquerda"
+G,,3 D, D,3 G,, | C,3 G, G,3 C, | F,,3 C, C,3 F,, | F,,3 C, C,3 F,, |]
+
+X:895
+T:Ex. D.58
+N:Semana 58.
+N:id l63
+M:4/4
+L:1/8
+Q:"Bossa, 112, colcheias iguais" 1/4=112
+%%score {1 | 2}
+K:Dm
+V:1 clef=treble name="Mão direita"
+"Dm7"A2 GF- F2 E2 | "Gm7"F G2 A- A2 B2 | "Em7b5"B2 cd- "A7(b9)"d2 e2 | "Dm6"f6 z2 |]
+V:2 clef=bass name="Mão esquerda"
+D,3 A, A,3 D, | G,,3 D, D,3 G,, | E,,3 B,, A,,3 E, | D,3 A, A,3 D, |]
+
+X:896
+T:Ex. D.59
+N:Semana 59.
+N:id l64
+M:4/4
+L:1/8
+Q:"Bossa, 112, colcheias iguais" 1/4=112
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Em7"e2 fg- g2 f2 | "A7(b9)"e d2 ^c- ^c2 B2 | "Dm7"A2 GA- "G7"A2 B2 | "C6"c6 z2 |]
+V:2 clef=bass name="Mão esquerda"
+E,,3 B,, B,,3 E,, | A,,3 E, E,3 A,, | D,3 A, G,,3 D, | C,3 G, G,3 C, |]
+
+X:897
+T:Ex. D.60
+N:Semana 60.
+N:id l65
+M:4/4
+L:1/8
+Q:"Bossa, 112, colcheias iguais" 1/4=112
+%%score {1 | 2}
+K:Bb
+V:1 clef=treble name="Mão direita"
+"Bb7"d3 e- e2 f2 | "Ebmaj7"g2 fd- d2 c2 | "Cm7"B3 A- "F7"A2 G2 | "Bb6"F8 |]
+V:2 clef=bass name="Mão esquerda"
+B,,3 F, F,3 B,, | E,3 B,, B,,3 E, | C,3 G, F,,3 C, | B,,3 F, F,3 B,, |]
+
+X:898
+T:Ex. D.61
+N:Semana 61.
+N:id l66
+M:4/4
+L:1/8
+Q:"Bossa, 112, colcheias iguais" 1/4=112
+%%score {1 | 2}
+K:Am
+V:1 clef=treble name="Mão direita"
+"Bm7b5"B3 c- c4 | "E7(b9)"z d2 e- e2 f2 | "Am6"^f3 g- g4 | "Am6"a8 |]
+V:2 clef=bass name="Mão esquerda"
+B,,3 F, F,3 B,, | E,,3 B,, B,,3 E,, | A,,3 E, E,3 A,, | A,,3 E, E,3 A,, |]
+
+X:899
+T:Ex. D.62
+N:Semana 62.
+N:id l67
+M:4/4
+L:1/8
+Q:"Bossa, 112, colcheias iguais" 1/4=112
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+"Am7"e3 f- f2 g2 | "D7"f2 ed- d2 c2 | "Gmaj7"B3 A- A2 F2 | "G6"G8 |]
+V:2 clef=bass name="Mão esquerda"
+A,,3 E, E,3 A,, | D,3 A, A,3 D, | G,,3 D, D,3 G,, | G,,3 D, D,3 G,, |]
+
+X:900
+T:Ex. D.63
+N:Semana 63.
+N:id l68
+M:4/4
+L:1/8
+Q:"Bossa, 112, colcheias iguais" 1/4=112
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+"Ebmaj7"B3 A- "C7(b9)"A4 | "Fm7"z G2 F- "Bb7"F2 E2 | "Ebmaj7"D3 E- "C7(b9)"E4 |
+V:2 clef=bass name="Mão esquerda"
+E,3 B,, C,3 G, | F,,3 C, B,,3 F, | E,3 B,, C,3 G, |
+V:1
+"Fm7"F3 G- "Bb7"G2 B2 | "Eb6"c3 d- d4 | "Eb6"e8 |]
+V:2
+F,,3 C, B,,3 F, | E,3 B,, B,,3 E, | E,3 B,, B,,3 E, |]
+
+X:901
+T:Ex. D.64
+N:Semana 64. Antecipações com ligadura.
+N:id l8
+M:4/4
+L:1/8
+Q:"Bossa, colcheias iguais" 1/4=126
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+"Fm7"A3 c- c2 e2 | "Bb7"d3 c- c2 G2- | "Ebmaj7"G3 B- B2 d2 | "C7(b9)"_d3 B- B2 =E2 |]
+V:2 clef=bass name="Mão esquerda"
+F,,3 C, C,3 F,, | B,,3 F, F,3 B,, | E,3 B,, B,,3 E, | C,3 G,, G,,3 C, |]
+
+X:902
+T:Ex. D.65
+N:Semana 65.
+N:id l69
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:3/4
+L:1/8
+Q:"Jazz waltz, 126, com swing" 1/4=126
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"Gm7"G4 B2 | "C7"z c de g2 | "Fmaj7"f4 e2 | "F6"f6 |]
+V:2 clef=bass name="Mão esquerda"
+G,,2 [B,F]2 [B,F]2 | C,2 [E,B,]2 [E,B,]2 | F,,2 [A,E]2 [A,E]2 | F,,2 [A,D]2 [A,D]2 |]
+
+X:903
+T:Ex. D.66
+N:Semana 66.
+N:id l70
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:3/4
+L:1/8
+Q:"Jazz waltz, 126, com swing" 1/4=126
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+"Gmaj7"B4 d2 | "E7(b9)"z e fe d2 | "Am7"c4 A2 | "D7"F2 EF A2 |
+V:2 clef=bass name="Mão esquerda"
+G,,2 [B,F]2 [B,F]2 | E,,2 [^G,D]2 [^G,D]2 | A,,2 [CG]2 [CG]2 | D,2 [F,C]2 [F,C]2 |
+V:1
+"Gmaj7"B4 d2 | "E7(b9)"e3 f- f2 | "Am7"g4 e2 | "D7"d3 e f2 |
+V:2
+G,,2 [B,F]2 [B,F]2 | E,,2 [^G,D]2 [^G,D]2 | A,,2 [CG]2 [CG]2 | D,2 [F,C]2 [F,C]2 |
+V:1
+"G6"g4 e2 | "G6"d6 |]
+V:2
+G,,2 [B,E]2 [B,E]2 | G,,2 [B,E]2 [B,E]2 |]
+
+X:904
+T:Ex. D.67
+N:Semana 67.
+N:id l71
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:3/4
+L:1/8
+Q:"Jazz waltz, 126, com swing" 1/4=126
+%%score {1 | 2}
+K:Bb
+V:1 clef=treble name="Mão direita"
+"Dm7"c3 B A2 | "G7(b9)"GF GA =B2 | "Cm7"c3 d e2 | "F7"f4 e2 | "Bb6"d4 z2 |]
+V:2 clef=bass name="Mão esquerda"
+D,2 [F,C]2 [F,C]2 | G,,2 [=B,F]2 [=B,F]2 | C,2 [E,B,]2 [E,B,]2 | F,,2 [A,E]2 [A,E]2 | B,,2 [D,G,]2 [D,G,]2 |]
+
+X:905
+T:Ex. D.68
+N:Semana 68.
+N:id l72
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:3/4
+L:1/8
+Q:"Jazz waltz, 126, com swing" 1/4=126
+%%score {1 | 2}
+K:Em
+V:1 clef=treble name="Mão direita"
+"Am7"z c Bc e2 | "D7"d2 cB c2 | "Gmaj7"z d cB G2 | "Cmaj7"E3 F- F2 |
+V:2 clef=bass name="Mão esquerda"
+A,,2 [CG]2 [CG]2 | D,2 [F,C]2 [F,C]2 | G,,2 [B,F]2 [B,F]2 | C,2 [E,B,]2 [E,B,]2 |
+V:1
+"B7(b9)"z G FE ^D2 | "Em6"E3 D E2 | "Em6"G4 z2 |]
+V:2
+B,,2 [^D,A,]2 [^D,A,]2 | E,,2 [G,^C]2 [G,^C]2 | E,,2 [G,^C]2 [G,^C]2 |]
+
+X:906
+T:Ex. D.69
+N:Semana 69.
+N:id l73
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:3/4
+L:1/8
+Q:"Jazz waltz, 126, com swing" 1/4=126
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+"F7"c4 e2 | "Fm7"z f gf e2 | "Bb7"d4 f2 |
+V:2 clef=bass name="Mão esquerda"
+F,,2 [=A,E]2 [=A,E]2 | F,,2 [A,E]2 [A,E]2 | B,,2 [D,A,]2 [D,A,]2 |
+V:1
+"Ebmaj7"g2 fe d2 | "Cm7"c4 B2 | "Eb6"G6 |]
+V:2
+E,2 [G,D]2 [G,D]2 | C,2 [E,B,]2 [E,B,]2 | E,2 [G,C]2 [G,C]2 |]
+
+X:907
+T:Ex. D.70
+N:Semana 70.
+N:id l74
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:3/4
+L:1/8
+Q:"Jazz waltz, 126, com swing" 1/4=126
+%%score {1 | 2}
+K:Dm
+V:1 clef=treble name="Mão direita"
+"Dm7"d3 c- c2 | "Gm7"B3 A G2 | "Em7b5"B3 c- c2 | "A7(b9)"^cd ef g2 | "Dm6"f4 z2 |]
+V:2 clef=bass name="Mão esquerda"
+D,2 [F,C]2 [F,C]2 | G,,2 [B,F]2 [B,F]2 | E,,2 [G,D]2 [G,D]2 | A,,2 [^CG]2 [^CG]2 | D,2 [F,=B,]2 [F,=B,]2 |]
+
+X:908
+T:Ex. D.71
+N:Semana 71.
+N:id l75
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:3/4
+L:1/8
+Q:"Jazz waltz, 126, com swing" 1/4=126
+%%score {1 | 2}
+K:A
+V:1 clef=treble name="Mão direita"
+"Amaj7"z A Bc e2 | "F#7(b9)"f2 gf e2 | "Bm7"z d cB A2 | "E7"G3 A- A2 |
+V:2 clef=bass name="Mão esquerda"
+A,,2 [CG]2 [CG]2 | F,,2 [^A,E]2 [^A,E]2 | B,,2 [D,A,]2 [D,A,]2 | E,,2 [G,D]2 [G,D]2 |
+V:1
+"Amaj7"z B cd e2 | "F#7(b9)"f3 g f2 | "Bm7"z e dc B2 | "E7"GA Bc d2 |
+V:2
+A,,2 [CG]2 [CG]2 | F,,2 [^A,E]2 [^A,E]2 | B,,2 [D,A,]2 [D,A,]2 | E,,2 [G,D]2 [G,D]2 |
+V:1
+"A6"z c BA c2 | "A6"e6 |]
+V:2
+A,,2 [CF]2 [CF]2 | A,,2 [CF]2 [CF]2 |]
+
+X:909
+T:Ex. D.72
+N:Semana 72. Valsa com acordes.
+N:id l9
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:3/4
+L:1/8
+Q:"Jazz waltz, com swing" 1/4=138
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+"Am7"c3 B A2 | "D7"F4 A2 | "Gmaj7"B3 d G2 | "Em7"F4 E2 |
+V:2 clef=bass name="Mão esquerda"
+A,,2 [G,C]2 [G,C]2 | D,2 [F,C]2 [F,C]2 | G,,2 [F,B,]2 [F,B,]2 | E,2 [G,D]2 [G,D]2 |
+V:1
+"Am7"EG Ac e2 | "D7"d2 c2 A2 | "G6"B6- | B4 z2 |]
+V:2
+A,,2 [G,C]2 [G,C]2 | D,2 [F,C]2 [F,C]2 | G,,2 [E,B,]2 [E,B,]2 | [G,,D,]4 z2 |]
+
+X:910
+T:Ex. D.73
+N:Semana 73.
+N:id l76
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 100" 1/4=100
+%%score {1 | 2}
+K:Ab
+V:1 clef=treble name="Mão direita"
+"Bbm7"A2 Bd fg f2 | "Eb7"e3 d- d2 c2 | "Abmaj7"A2 GF EF G2 | "Ab6"A6 z2 |]
+V:2 clef=bass name="Mão esquerda"
+[A,DF]3 [A,DF] z4 | [G,DF]3 [G,DF] z4 | [G,CE]3 [G,CE] z4 | [F,CE]3 [F,CE] z4 |]
+
+X:911
+T:Ex. D.74
+N:Semana 74.
+N:id l77
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 100" 1/4=100
+%%score {1 | 2}
+K:Db
+V:1 clef=treble name="Mão direita"
+"Dbmaj7"cBcd "Bb7(b9)"=d2 e2 | "Ebm7"z d cd "Ab7"ef g2 | "Dbmaj7"agfe "Bb7(b9)"=d2 c2 |
+V:2 clef=bass name="Mão esquerda"
+[F,CE]2 z2 [A,=DF]2 z2 | [G,DF]2 z2 [G,CF]2 z2 | [F,CE]2 z2 [A,=DF]2 z2 |
+V:1
+"Ebm7"B2 AG "Ab7"AB c2 | "Db6"dedc d2 e2 | "Db6"f6 z2 |]
+V:2
+[G,DF]2 z2 [G,CF]2 z2 | [F,B,E]3 [F,B,E] z4 | [F,B,E]3 [F,B,E] z4 |]
+
+X:912
+T:Ex. D.75
+N:Semana 75.
+N:id l78
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 100" 1/4=100
+%%score {1 | 2}
+K:A
+V:1 clef=treble name="Mão direita"
+"C#m7"GAGF G2 A2 | "F#7(b9)"z ^A B^A cd e2 | "Bm7"fgfe "E7"d2 c2 | "A6"A6 z2 |]
+V:2 clef=bass name="Mão esquerda"
+[E,B,^D]3 [E,B,^D] z4 | [E,^A,C]3 [E,^A,C] z4 | [D,A,C]2 z2 [D,G,C]2 z2 | [F,CE]3 [F,CE] z4 |]
+
+X:913
+T:Ex. D.76
+N:Semana 76.
+N:id l79
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 100" 1/4=100
+%%score {1 | 2}
+K:E
+V:1 clef=treble name="Mão direita"
+"E7"GA B2 z c =d2 | "Amaj7"edcB A2 G2 | "F#m7"FE F2 "B7"z G A2 | "E6"G2 z2 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[=D,G,C]3 [=D,G,C] z4 | [G,CE]3 [G,CE] z4 | [E,A,C]2 z2 [D,A,C]2 z2 | [G,CF]3 [G,CF] z4 |]
+
+X:914
+T:Ex. D.77
+N:Semana 77.
+N:id l80
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 100" 1/4=100
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+"F7"c3 B- B2 =A2 | "Fm7"AG F2 "Bb7"z E F2 | "Ebmaj7"G3 A- "Cm7"A2 B2 | "Eb6"e2 z2 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[E,=A,D]3 [E,=A,D] z4 | [E,A,C]2 z2 [D,A,C]2 z2 | [D,G,B,]2 z2 [E,B,D]2 z2 | [G,CF]3 [G,CF] z4 |]
+
+X:915
+T:Ex. D.78
+N:Semana 78.
+N:id l81
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 100" 1/4=100
+%%score {1 | 2}
+K:Bbm
+V:1 clef=treble name="Mão direita"
+"Bbm7"A3 B- B2 c2 | "Ebm7"de f2 z g a2 | "Cm7b5"g3 f- "F7(b9)"f2 e2 | "Bbm6"d2 z2 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[A,DF]3 [A,DF] z4 | [G,DF]3 [G,DF] z4 | [B,EG]2 z2 [=A,EG]2 z2 | [=G,DF]3 [=G,DF] z4 |]
+
+X:916
+T:Ex. D.79
+N:Semana 79.
+N:id l82
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 100" 1/4=100
+%%score {1 | 2}
+K:F#m
+V:1 clef=treble name="Mão direita"
+"F#m6"z B AG FE F2 | "G#m7b5"G2 AB "C#7(b9)"cd =f2 | "F#m7"z f ge "Bm7"dc B2 | "F#m6"c6 z2 |]
+V:2 clef=bass name="Mão esquerda"
+[^D,A,C]3 [^D,A,C] z4 | [F,B,D]2 z2 [^E,B,D]2 z2 | [E,A,C]2 z2 [D,A,C]2 z2 | [^D,A,C]3 [^D,A,C] z4 |]
+
+X:917
+T:Ex. D.80
+N:Semana 80. ii–Vs em um compasso.
+N:id l10
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"Gm7"Bdfd "C7"ecBG | "Am7"Acec "D7(b9)"_ecA^F | "Gm7"GBdf "C7alt"e_e_dB | "Fmaj7"A3 c !^!e2 z2 |]
+V:2 clef=bass name="Mão esquerda"
+[F,B,D]4 [E,B,D]4 | [G,CE]4 [^F,C_E]4 | [F,B,D]4 [E,_A,B,_E]4 | [E,A,C]8 |]
+
+X:918
+T:Ex. D.81
+N:Semana 81.
+N:id l83
+M:2/4
+L:1/8
+Q:"Choro, 60" 1/4=60
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"c/2Bc/2 de | "G7"z/2 f/2g/2a/2 g/2f/2e/2d/2 | "Cmaj7"c/2BA/2 GF | "C6"EF G2 |]
+V:2 clef=bass name="Mão esquerda"
+D,[F,C] A,[F,C] | G,,[B,F] D,[B,F] | C,[E,B,] G,[E,B,] | C,[E,A,] G,[E,A,] |]
+
+X:919
+T:Ex. D.82
+N:Semana 82.
+N:id l84
+M:2/4
+L:1/8
+Q:"Choro, 60" 1/4=60
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+"Gmaj7"B/2c/2d/2e/2 "E7(b9)"f/2^g/2a/2^g/2 | "Am7"g/2fe/2 "D7"dc | "Gmaj7"B/2A/2B/2c/2 "E7(b9)"B/2A/2^G/2A/2 |
+V:2 clef=bass name="Mão esquerda"
+G,,[B,F] E,,[^G,D] | A,,[CG] D,[F,C] | G,,[B,F] E,,[^G,D] |
+V:1
+"Am7"z/2 B/2c/2d/2 "D7"e/2d/2c/2d/2 | "G6"e/2f/2g/2a/2 g/2f/2e/2d/2 | "G6"ef g2 |]
+V:2
+A,,[CG] D,[F,C] | G,,[B,E] D,[B,E] | G,,[B,E] D,[B,E] |]
+
+X:920
+T:Ex. D.83
+N:Semana 83.
+N:id l85
+M:2/4
+L:1/8
+Q:"Choro, 60" 1/4=60
+%%score {1 | 2}
+K:Am
+V:1 clef=treble name="Mão direita"
+"Am6"e^f/2g/2 a/2g^f/2 | "Bm7b5"f/2e/2d/2c/2 "E7(b9)"B/2^G/2B/2c/2 | "Am7"AB/2c/2 "Dm7"d/2ef/2 | "Am6"^fg a2 |]
+V:2 clef=bass name="Mão esquerda"
+A,,[C^F] E,[C^F] | B,,[D,A,] E,,[^G,D] | A,,[CG] D,[F,C] | A,,[C^F] E,[C^F] |]
+
+X:921
+T:Ex. D.84
+N:Semana 84.
+N:id l86
+M:2/4
+L:1/8
+Q:"Choro, 60" 1/4=60
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"F7"fg/2a/2 g/2f_e/2 | "Bbmaj7"d/2c/2d/2e/2 f/2g/2a/2b/2 | "Gm7"gf/2e/2 "C7"d/2cB/2 | "F6"AG F2 |]
+V:2 clef=bass name="Mão esquerda"
+F,,[A,_E] C,[A,_E] | B,,[D,A,] F,[D,A,] | G,,[B,F] C,[E,B,] | F,,[A,D] C,[A,D] |]
+
+X:922
+T:Ex. D.85
+N:Semana 85.
+N:id l87
+M:2/4
+L:1/8
+Q:"Choro, 60" 1/4=60
+%%score {1 | 2}
+K:Dm
+V:1 clef=treble name="Mão direita"
+"Em7b5"e/2dc/2 BA | "A7(b9)"z/2 G/2F/2E/2 F/2G/2A/2B/2 | "Dm6"=B/2cd/2 ef | "Dm6"a2 z2 |]
+V:2 clef=bass name="Mão esquerda"
+E,,[G,D] B,,[G,D] | A,,[^CG] E,[^CG] | D,[F,=B,] A,[F,=B,] | D,[F,=B,] A,[F,=B,] |]
+
+X:923
+T:Ex. D.86
+N:Semana 86.
+N:id l88
+M:2/4
+L:1/8
+Q:"Choro, 60" 1/4=60
+%%score {1 | 2}
+K:D
+V:1 clef=treble name="Mão direita"
+"Em7"de/2g/2 a/2ba/2 | "A7"g/2f/2e/2f/2 g/2f/2e/2d/2 | "Dmaj7"cB/2A/2 G/2FE/2 | "D6"FG A2 |]
+V:2 clef=bass name="Mão esquerda"
+E,,[G,D] B,,[G,D] | A,,[CG] E,[CG] | D,[F,C] A,[F,C] | D,[F,B,] A,[F,B,] |]
+
+X:924
+T:Ex. D.87
+N:Semana 87.
+N:id l89
+M:2/4
+L:1/8
+Q:"Choro, 60" 1/4=60
+%%score {1 | 2}
+K:Gm
+V:1 clef=treble name="Mão direita"
+"Gm6"z/2 f/2g/2b/2 a/2g/2f/2=e/2 | "Am7b5"e/2dc/2 "D7(b9)"B/2A/2G/2^F/2 | "Gm7"z/2 F/2E/2D/2 "Cm7"E/2F/2G/2A/2 | "Gm6"Bc d2 |]
+V:2 clef=bass name="Mão esquerda"
+G,,[B,=E] D,[B,=E] | A,,[CG] D,[^F,C] | G,,[B,F] C,[E,B,] | G,,[B,=E] D,[B,=E] |]
+
+X:925
+T:Ex. D.88
+N:Semana 88. Síncope característica em maior.
+N:id l11
+M:2/4
+L:1/8
+Q:"Choro" 1/4=72
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"C"E/2Gc/2 ec | "G7"d/2BG/2 FD | "C"z/2 E/2G/2c/2 e/2d/2c/2G/2 | "C7"_B/2c_B/2 GE |
+V:2 clef=bass name="Mão esquerda"
+C,[E,G,C] G,,[E,G,C] | G,,[F,G,B,] D,[F,G,B,] | C,[E,G,C] G,,[E,G,C] | C,[E,G,_B,] E,,[E,G,_B,] |
+V:1
+"F"z/2 F/2A/2c/2 f/2e/2c/2A/2 | "C"G/2ce/2 GE | "D7"^F/2A/2c/2A/2 "G7"B/2G/2=F/2D/2 | "C"CE C z |]
+V:2
+F,,[F,A,C] C,[F,A,C] | G,,[E,G,C] C,[E,G,C] | D,[^F,A,C] G,,[=F,G,B,] | C,G,, C,, z |]
+
+X:926
+T:Ex. D.89
+N:Semana 89.
+N:id l90
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Balada, 66, com swing" 1/4=66
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"d2 ef "Db7"_a2 g2 | "Cmaj7"z f ef g2 f2 | "Fm6"d2 cB "Bb7"_B2 _A2 | "C6"G8 |]
+V:2 clef=bass name="Mão esquerda"
+D,2 [F,C]2 _D,2 [F,_C]2 | C,2 [E,B,]6 | F,,2 [_A,D]2 _B,,2 [D,_A,]2 | C,2 [E,A,]6 |]
+
+X:927
+T:Ex. D.90
+N:Semana 90.
+N:id l91
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Balada, 66, com swing" 1/4=66
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"Fmaj7"FEFG "D7(b9)"A4 | "Gm7"B2 cd "Gb7"e2 _g2 | "Am7"gfed "D7(b9)"c4 |
+V:2 clef=bass name="Mão esquerda"
+F,,2 [A,E]2 D,2 [^F,C]2 | G,,2 [B,F]2 _G,,2 [B,_F]2 | A,,2 [CG]2 D,2 [^F,C]2 |
+V:1
+"Gm7"z B AB "C7"c2 B2 | "F6"AGFE F4 | "F6"A8 |]
+V:2
+G,,2 [B,F]2 C,2 [E,B,]2 | F,,2 [A,D]6 | F,,2 [A,D]6 |]
+
+X:928
+T:Ex. D.91
+N:Semana 91.
+N:id l92
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Balada, 66, com swing" 1/4=66
+%%score {1 | 2}
+K:Bb
+V:1 clef=treble name="Mão direita"
+"Ebmaj7"z G AG "Ebm6"_G2 F2 | "Dm7"D3 E "G7(b9)"F2 G2 | "Cm7"z A Bc "B7"=B2 c2 | "Bb6"d6 z2 |]
+V:2 clef=bass name="Mão esquerda"
+E,2 [G,D]2 E,2 [_G,C]2 | D,2 [F,C]2 G,,2 [=B,F]2 | C,2 [E,B,]2 =B,,2 [E,A,]2 | B,,2 [D,G,]6 |]
+
+X:929
+T:Ex. D.92
+N:Semana 92.
+N:id l93
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Balada, 66, com swing" 1/4=66
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+"Fm7"AGAB "E7"=B4 | "Ebmaj7"B2 GA B2 c2 | "Abm6"=Bcde "Db7"f4 | "Eb6"g6 z2 |]
+V:2 clef=bass name="Mão esquerda"
+F,,2 [A,E]2 =E,,2 [A,D]2 | E,2 [G,D]6 | A,,2 [_CF]2 _D,2 [F,_C]2 | E,2 [G,C]6 |]
+
+X:930
+T:Ex. D.93
+N:Semana 93.
+N:id l94
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Balada, 66, com swing" 1/4=66
+%%score {1 | 2}
+K:Ab
+V:1 clef=treble name="Mão direita"
+"Abmaj7"z d cB "F7(b9)"=A2 G2 | "Bbm7"F3 E "A7"=E2 F2 | "Cm7"z G AB "F7(b9)"c2 d2 |
+V:2 clef=bass name="Mão esquerda"
+A,,2 [CG]2 F,,2 [=A,E]2 | B,,2 [DA]2 =A,,2 [^CG]2 | C,2 [E,B,]2 F,,2 [=A,E]2 |
+V:1
+"Bbm7"d4 "Eb7"ef g2 | "Ab6"z a gf e2 d2 | "Ab6"c6 z2 |]
+V:2
+B,,2 [DA]2 E,2 [G,D]2 | A,,2 [CF]6 | A,,2 [CF]6 |]
+
+X:931
+T:Ex. D.94
+N:Semana 94.
+N:id l95
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Balada, 66, com swing" 1/4=66
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+"Cmaj7"e4 "Cm6"_ed c2 | "Bm7"Bcdc "E7(b9)"B4 | "Am7"A4 "Ab7"_A_G _E2 | "G6"D8 |]
+V:2 clef=bass name="Mão esquerda"
+C,2 [E,B,]2 C,2 [_E,A,]2 | B,,2 [D,A,]2 E,,2 [^G,D]2 | A,,2 [CG]2 _A,,2 [C_G]2 | G,,2 [B,E]6 |]
+
+X:932
+T:Ex. D.95
+N:Semana 95.
+N:id l96
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Balada, 66, com swing" 1/4=66
+%%score {1 | 2}
+K:D
+V:1 clef=treble name="Mão direita"
+"Em7"G2 FE "Eb7"G2 A2 | "Dmaj7"z B cd c2 B2 | "Gm6"_B2 AG "C7"E2 D2 | "D6"F8 |]
+V:2 clef=bass name="Mão esquerda"
+E,,2 [G,D]2 _E,2 [G,_D]2 | D,2 [F,C]6 | G,,2 [_B,E]2 =C,2 [E,_B,]2 | D,2 [F,B,]6 |]
+
+X:933
+T:Ex. D.96
+N:Semana 96. Quatro bemóis, vozes e pedal.
+N:id l12
+M:4/4
+L:1/8
+Q:"Balada" 1/4=62
+%%score {1 | 2}
+K:Ab
+V:1 clef=treble name="Mão direita"
+"Bbm7"d4 [Fc]2 B2 | "Eb7(b9)"[Gd]4 [_FB]4 | "Abmaj7"[EGc]6 B2 | "F7alt"A4 _G4 |
+V:2 clef=bass name="Mão esquerda"
+[B,,A,]8 | [E,D]8 | [A,,E,]8 | !arpeggio![F,,E,=A,]8 |
+V:1
+"Bbm7"[FAd]4 [Fc]2 B2 | "E7"[^G=B]4 "Eb7"[=G_B]4 | "Ab6"[Fc]8 | [EA]8 |]
+V:2
+[B,,A,]8 | [=E,=D]4 [_E,_D]4 | [A,,E,]8 | [A,,E,]8 |]
+
+X:934
+T:Ex. D.97
+N:Semana 97.
+N:id l97
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 88" 1/4=88
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"Gm7"z2 AG Bc d2 | "C7"e2 z f g2 z2 | "Fmaj7"z2 ag fe f2 | "F6"f2 z2 z4 |]
+V:2 clef=bass name="Mão esquerda"
+G,,2 B,,2 D,2 _D,2 | C,2 B,,2 G,,2 _G,,2 | F,,2 A,,2 C,2 _G,,2 | F,,8 |]
+
+X:935
+T:Ex. D.98
+N:Semana 98.
+N:id l98
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 88" 1/4=88
+%%score {1 | 2}
+K:Bb
+V:1 clef=treble name="Mão direita"
+"Bbmaj7"z B AB "G7(b9)"=B2 c2 | "Cm7"B3 A- "F7"A2 z2 | "Bbmaj7"z B cd "G7(b9)"f2 e2 |
+V:2 clef=bass name="Mão esquerda"
+B,,2 _A,,2 G,,2 =B,,2 | C,2 _G,,2 F,,2 _A,,2 | B,,2 ^F,,2 G,,2 =B,,2 |
+V:1
+"Cm7"cBAG "F7"A2 z2 | "Bb6"z B cd f2 g2 | "Bb6"b4 z4 |]
+V:2
+C,2 G,,2 F,,2 =B,,2 | B,,2 G,,2 F,,2 A,,2 | B,,8 |]
+
+X:936
+T:Ex. D.99
+N:Semana 99.
+N:id l99
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 88" 1/4=88
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Em7"BcBA G2 z2 | "A7(b9)"z2 AB ^cd e2 | "Dm7"fgfe "G7"f2 z2 | "C6"g2 z2 z4 |]
+V:2 clef=bass name="Mão esquerda"
+E,,2 G,,2 B,,2 _B,,2 | A,,2 ^C,2 E,2 _E,2 | D,2 _A,,2 G,,2 B,,2 | C,8 |]
+
+X:937
+T:Ex. D.100
+N:Semana 100.
+N:id l100
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 88" 1/4=88
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+"Eb7"e2 z f g2 z2 | "Abmaj7"z a gf e2 d2 | "Fm7"c2 z B "Bb7"A2 z2 | "Eb6"G2 z2 z4 |]
+V:2 clef=bass name="Mão esquerda"
+E,2 _D,2 B,,2 =A,,2 | A,,2 G,,2 E,,2 =E,,2 | F,,2 =A,,2 B,,2 _D,2 | E,8 |]
+
+X:938
+T:Ex. D.101
+N:Semana 101.
+N:id l101
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 88" 1/4=88
+%%score {1 | 2}
+K:Gm
+V:1 clef=treble name="Mão direita"
+"Am7b5"A3 B- B2 z2 | "D7(b9)"cde^f a2 z2 | "Gm6"b3 a- a2 z2 | "Gm6"g4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+A,,2 G,,2 C,2 ^C,2 | D,2 C,2 A,,2 _A,,2 | G,,2 =E,,2 D,,2 ^F,,2 | G,,8 |]
+
+X:939
+T:Ex. D.102
+N:Semana 102.
+N:id l102
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 88" 1/4=88
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+"Am7"A3 G- G2 z2 | "D7"Acde f2 z2 | "Gmaj7"g3 a- a2 z2 | "G6"g2 z2 z4 |]
+V:2 clef=bass name="Mão esquerda"
+A,,2 C,2 E,2 _E,2 | D,2 C,2 A,,2 _A,,2 | G,,2 F,,2 D,,2 =F,,2 | G,,8 |]
+
+X:940
+T:Ex. D.103
+N:Semana 103.
+N:id l103
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 88" 1/4=88
+%%score {1 | 2}
+K:Ab
+V:1 clef=treble name="Mão direita"
+"Abmaj7"gagf "F7(b9)"e2 z2 | "Bbm7"z2 dc "Eb7"BA G2 | "Abmaj7"ABcd "F7(b9)"e2 z2 |
+V:2 clef=bass name="Mão esquerda"
+A,,2 _G,,2 F,,2 =A,,2 | B,,2 D,2 E,2 =A,,2 | A,,2 =E,,2 F,,2 =A,,2 |
+V:1
+"Bbm7"d2 z c "Eb7"B2 z2 | "Ab6"AGAB c2 z2 | "Ab6"e4 z4 |]
+V:2
+B,,2 =E,2 _E,2 B,,2 | A,,2 F,,2 E,,2 G,,2 | A,,8 |]
+
+X:941
+T:Ex. D.104
+N:Semana 104.
+N:id l104
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 88" 1/4=88
+%%score {1 | 2}
+K:Cm
+V:1 clef=treble name="Mão direita"
+"Fm7"A3 G- G2 z2 | "Bb7"ABcd f2 z2 | "Ebmaj7"g3 a- "Abmaj7"a2 z2 |
+V:2 clef=bass name="Mão esquerda"
+F,,2 A,,2 C,2 =B,,2 | B,,2 D,2 F,2 =E,2 | E,2 =A,,2 _A,,2 ^F,,2 |
+V:1
+"G7(b9)"z2 gf dc =B2 | "Cm6"c3 d- d2 z2 | "Cm6"e4 z4 |]
+V:2
+G,,2 =B,,2 D,2 _D,2 | C,2 =A,,2 G,,2 =B,,2 | C,8 |]

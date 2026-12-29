@@ -1,0 +1,439 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 11
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:150
+T:Ex. 11.1
+N:Dó menor harmônica, do grave ao agudo. Ouça o intervalo largo entre lá♭ e si.
+N:id c11a
+M:4/4
+L:1/8
+Q:1/4=92
+K:Cm
+"Dm7b5"CDEF "G7(b9)"GA=Bc | "Cm"=BAGF ED C2 |]
+w: 1 2 b3 4 5 b6 7 1 | * * * * * * *
+
+X:151
+T:Ex. 11.2
+N:Shells no menor. No acorde final, a 6ª (lá natural) é um repouso clássico; a 7ª menor também serve.
+N:id c11b
+M:4/4
+L:1/8
+Q:1/4=100
+K:Cm
+"Dm7b5"[D,C]8 | "G7(b9)"[G,=B,]8 | "Cm6"[C,=A,]8 | [C,=A,]8 |]
+w: 1–b7 | 1–3 | 1–6 | *
+
+X:152
+T:Ex. 11.3
+N:Duas mãos: o ♭5 do ii vira o ♭9 do V e desce para a 5ª do i.
+N:id c11c
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Cm
+V:1 clef=treble name="Mão direita"
+"Dm7b5"[FAc]8 | "G7(b9)"[FA=B]8 | "Cm7"[EGB]8 | [EGB]8 |]
+w: b3–b5–b7 | b7–b9–3 | b3–5–b7 | *
+V:2 clef=bass name="Mão esquerda"
+D,8 | G,,8 | C,8 | C,8 |]
+
+X:153
+T:Ex. 11.4, Dó
+N:ii–V–i menor a duas mãos nos 12 tons.
+N:id s_c11d_C
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Cm
+V:1 clef=treble name="Mão direita"
+"Dm7b5"[FAc]8 | "G7(b9)"[FA=B]8 | "Cm7"[EGB]8 | [EGB]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+D,8 | G,,8 | C,8 | C,4 z4 |]
+
+X:154
+T:Ex. 11.4, Fá
+N:ii–V–i menor a duas mãos nos 12 tons.
+N:id s_c11d_F
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Fm
+V:1 clef=treble name="Mão direita"
+"Gm7b5"[Bdf]8 | "C7(b9)"[Bd=e]8 | "Fm7"[Ace]8 | [Ace]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+G,,8 | C,,8 | F,,8 | F,,4 z4 |]
+
+X:155
+T:Ex. 11.4, Si♭
+N:ii–V–i menor a duas mãos nos 12 tons.
+N:id s_c11d_Bb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Bbm
+V:1 clef=treble name="Mão direita"
+"Cm7b5"[EGB]8 | "F7(b9)"[EG=A]8 | "Bbm7"[DFA]8 | [DFA]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+C,8 | F,,8 | B,,8 | B,,4 z4 |]
+
+X:156
+T:Ex. 11.4, Mi♭
+N:ii–V–i menor a duas mãos nos 12 tons.
+N:id s_c11d_Eb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Ebm
+V:1 clef=treble name="Mão direita"
+"Fm7b5"[Ace]8 | "Bb7(b9)"[Ac=d]8 | "Ebm7"[GBd]8 | [GBd]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+F,8 | B,,8 | E,8 | E,4 z4 |]
+
+X:157
+T:Ex. 11.4, Sol♯
+N:ii–V–i menor a duas mãos nos 12 tons.
+N:id s_c11d_Ab
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:G#m
+V:1 clef=treble name="Mão direita"
+"A#m7b5"[CEG]8 | "D#7(b9)"[CE=G]8 | "G#m7"[B,DF]8 | [B,DF]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+A,,8 | D,,8 | G,,8 | G,,4 z4 |]
+
+X:158
+T:Ex. 11.4, Dó♯
+N:ii–V–i menor a duas mãos nos 12 tons.
+N:id s_c11d_Db
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C#m
+V:1 clef=treble name="Mão direita"
+"D#m7b5"[FAc]8 | "G#7(b9)"[FA^B]8 | "C#m7"[EGB]8 | [EGB]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+D,8 | G,,8 | C,8 | C,4 z4 |]
+
+X:159
+T:Ex. 11.4, Fá♯
+N:ii–V–i menor a duas mãos nos 12 tons.
+N:id s_c11d_Gb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:F#m
+V:1 clef=treble name="Mão direita"
+"G#m7b5"[Bdf]8 | "C#7(b9)"[Bd^e]8 | "F#m7"[Ace]8 | [Ace]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+G,,8 | C,,8 | F,,8 | F,,4 z4 |]
+
+X:160
+T:Ex. 11.4, Si
+N:ii–V–i menor a duas mãos nos 12 tons.
+N:id s_c11d_B
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Bm
+V:1 clef=treble name="Mão direita"
+"C#m7b5"[EGB]8 | "F#7(b9)"[EG^A]8 | "Bm7"[DFA]8 | [DFA]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+C,8 | F,,8 | B,,8 | B,,4 z4 |]
+
+X:161
+T:Ex. 11.4, Mi
+N:ii–V–i menor a duas mãos nos 12 tons.
+N:id s_c11d_E
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Em
+V:1 clef=treble name="Mão direita"
+"F#m7b5"[Ace]8 | "B7(b9)"[Ac^d]8 | "Em7"[GBd]8 | [GBd]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+F,8 | B,,8 | E,8 | E,4 z4 |]
+
+X:162
+T:Ex. 11.4, Lá
+N:ii–V–i menor a duas mãos nos 12 tons.
+N:id s_c11d_A
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Am
+V:1 clef=treble name="Mão direita"
+"Bm7b5"[DFA]8 | "E7(b9)"[DF^G]8 | "Am7"[CEG]8 | [CEG]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+B,,8 | E,,8 | A,,8 | A,,4 z4 |]
+
+X:163
+T:Ex. 11.4, Ré
+N:ii–V–i menor a duas mãos nos 12 tons.
+N:id s_c11d_D
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Dm
+V:1 clef=treble name="Mão direita"
+"Em7b5"[GBd]8 | "A7(b9)"[GB^c]8 | "Dm7"[FAc]8 | [FAc]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+E,8 | A,,8 | D,8 | D,4 z4 |]
+
+X:164
+T:Ex. 11.4, Sol
+N:ii–V–i menor a duas mãos nos 12 tons.
+N:id s_c11d_G
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Gm
+V:1 clef=treble name="Mão direita"
+"Am7b5"[ceg]8 | "D7(b9)"[ce^f]8 | "Gm7"[Bdf]8 | [Bdf]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+A,,8 | D,,8 | G,,8 | G,,4 z4 |]
+
+X:165
+T:Ex. 11.5
+N:Duas frases de quatro compassos em dó menor.
+N:id c11e
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:Cm
+V:1 clef=treble name="Mão direita"
+"Dm7b5"z D FA cAFA | "G7(b9)"=Bdfd AGFD | "Cm6"EG=Ac G2 E2 | C4 z4 |
+V:2 clef=bass name="Mão esquerda"
+[D,C]8 | [G,=B,]8 | [C,=A,]8 | [C,=A,]8 |
+V:1
+"Dm7b5"c=Bcd AFDF | "G7(b9)"=B,DFA GFD=B, | "Cm6"CEG=A G3 D- | D2 C6 |]
+V:2
+[D,C]8 | [G,,F,]8 | [C,=A,]8 | [C,=A,]8 |]
+
+X:166
+T:Ex. 11.6, Dó
+N:Uma frase em menor nos 12 tons.
+N:id s_c11f_C
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:Cm
+V:1 clef=treble name="Mão direita"
+"Dm7b5"FAcA "G7(b9)"=BAFD | "Cm6"E3 G z4 |]
+V:2 clef=bass name="Mão esquerda"
+[D,C]4 [G,=B,]4 | [C,=A,]8 |]
+
+X:167
+T:Ex. 11.6, Fá
+N:Uma frase em menor nos 12 tons.
+N:id s_c11f_F
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:Fm
+V:1 clef=treble name="Mão direita"
+"Gm7b5"Bdfd "C7(b9)"=edBG | "Fm6"A3 c z4 |]
+V:2 clef=bass name="Mão esquerda"
+[G,,F,]4 [C,=E,]4 | [F,,=D,]8 |]
+
+X:168
+T:Ex. 11.6, Si♭
+N:Uma frase em menor nos 12 tons.
+N:id s_c11f_Bb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:Bbm
+V:1 clef=treble name="Mão direita"
+"Cm7b5"EGBG "F7(b9)"=AGEC | "Bbm6"D3 F z4 |]
+V:2 clef=bass name="Mão esquerda"
+[C,B,]4 [F,=A,]4 | [B,,=G,]8 |]
+
+X:169
+T:Ex. 11.6, Mi♭
+N:Uma frase em menor nos 12 tons.
+N:id s_c11f_Eb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:Ebm
+V:1 clef=treble name="Mão direita"
+"Fm7b5"Acec "Bb7(b9)"=dcAF | "Ebm6"G3 B z4 |]
+V:2 clef=bass name="Mão esquerda"
+[F,,E,]4 [B,,=D,]4 | [E,,=C,]8 |]
+
+X:170
+T:Ex. 11.6, Sol♯
+N:Uma frase em menor nos 12 tons.
+N:id s_c11f_Ab
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:G#m
+V:1 clef=treble name="Mão direita"
+"A#m7b5"CEGE "D#7(b9)"=GECA, | "G#m6"B,3 D z4 |]
+V:2 clef=bass name="Mão esquerda"
+[A,,G,]4 [D,=G,]4 | [G,,^E,]8 |]
+
+X:171
+T:Ex. 11.6, Dó♯
+N:Uma frase em menor nos 12 tons.
+N:id s_c11f_Db
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:C#m
+V:1 clef=treble name="Mão direita"
+"D#m7b5"FAcA "G#7(b9)"^BAFD | "C#m6"E3 G z4 |]
+V:2 clef=bass name="Mão esquerda"
+[D,C]4 [G,^B,]4 | [C,^A,]8 |]
+
+X:172
+T:Ex. 11.6, Fá♯
+N:Uma frase em menor nos 12 tons.
+N:id s_c11f_Gb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:F#m
+V:1 clef=treble name="Mão direita"
+"G#m7b5"Bdfd "C#7(b9)"^edBG | "F#m6"A3 c z4 |]
+V:2 clef=bass name="Mão esquerda"
+[G,,F,]4 [C,^E,]4 | [F,,^D,]8 |]
+
+X:173
+T:Ex. 11.6, Si
+N:Uma frase em menor nos 12 tons.
+N:id s_c11f_B
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:Bm
+V:1 clef=treble name="Mão direita"
+"C#m7b5"EGBG "F#7(b9)"^AGEC | "Bm6"D3 F z4 |]
+V:2 clef=bass name="Mão esquerda"
+[C,B,]4 [F,^A,]4 | [B,,^G,]8 |]
+
+X:174
+T:Ex. 11.6, Mi
+N:Uma frase em menor nos 12 tons.
+N:id s_c11f_E
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:Em
+V:1 clef=treble name="Mão direita"
+"F#m7b5"Acec "B7(b9)"^dcAF | "Em6"G3 B z4 |]
+V:2 clef=bass name="Mão esquerda"
+[F,,E,]4 [B,,^D,]4 | [E,,^C,]8 |]
+
+X:175
+T:Ex. 11.6, Lá
+N:Uma frase em menor nos 12 tons.
+N:id s_c11f_A
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:Am
+V:1 clef=treble name="Mão direita"
+"Bm7b5"DFAF "E7(b9)"^GFDB, | "Am6"C3 E z4 |]
+V:2 clef=bass name="Mão esquerda"
+[B,,A,]4 [E,^G,]4 | [A,,^F,]8 |]
+
+X:176
+T:Ex. 11.6, Ré
+N:Uma frase em menor nos 12 tons.
+N:id s_c11f_D
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:Dm
+V:1 clef=treble name="Mão direita"
+"Em7b5"GBdB "A7(b9)"^cBGE | "Dm6"F3 A z4 |]
+V:2 clef=bass name="Mão esquerda"
+[E,,D,]4 [A,,^C,]4 | [D,,=B,,]8 |]
+
+X:177
+T:Ex. 11.6, Sol
+N:Uma frase em menor nos 12 tons.
+N:id s_c11f_G
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+%%score {1 | 2}
+K:Gm
+V:1 clef=treble name="Mão direita"
+"Am7b5"cege "D7(b9)"^fecA | "Gm6"B3 d z4 |]
+V:2 clef=bass name="Mão esquerda"
+[A,,G,]4 [D,^F,]4 | [G,,=E,]8 |]
+
+X:178
+T:Ex. 11.7
+N:"Guarda-chuva", estudo original de 16 compassos: menor, visita o relativo maior e volta.
+N:id c11g
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 108" 1/4=108
+%%score {1 | 2}
+K:Cm
+V:1 clef=treble name="Mão direita"
+|: "Cm6"!mp!G3 E C2 E2 | G=A z G- G4 | "Dm7b5"F3 D A2 F2 | "G7(b9)"=B,4 z D FA |
+V:2 clef=bass name="Mão esquerda"
+|: [C,=A,]8 | [C,=A,]8 | [D,C]8 | [G,,F,]8 |
+V:1
+"Cm6"G3 E C2 E2 | G=A z c- c4 | "Fm7"!mf!c3 A F2 A2 | "Bb7"dcBA F2 D2 |
+V:2
+[C,=A,]8 | [C,=A,]8 | [F,A,]8 | [B,,A,]8 |
+V:1
+"Ebmaj7"G6 Bd | e2 dB G4 | "Dm7b5"FAcA d2 c2 | "G7(b9)"=BAGF D2 =B,2 |
+V:2
+[E,G,]8 | [E,G,]8 | [D,C]8 | [G,,F,]8 |
+V:1
+"Cm6"!>(!CEG=A c2 G2 | "Am7b5"=AGEC G4 | "Dm7b5"FAcA "G7(b9)"=BGFD | "Cm6"!>)!C6 z2 :|
+V:2
+[C,=A,]8 | [=A,,G,]8 | [D,C]4 [G,=B,]4 | [C,=A,]8 :|

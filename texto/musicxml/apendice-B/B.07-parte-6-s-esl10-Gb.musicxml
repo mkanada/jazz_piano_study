@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+<work><work-title>Ex. B.7, parte 6</work-title></work>
+<movement-title>Escalas a partir de Sol♭.</movement-title>
+<identification><source>Piano Jazz do Zero, Ex. B.7</source><miscellaneous><miscellaneous-field name="id">s_esl10_Gb</miscellaneous-field><miscellaneous-field name="aviso-1">Sem compasso: as barras só separam grupos.</miscellaneous-field></miscellaneous></identification>
+<part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list>
+<part id="P1">
+<measure number="1">
+<attributes><divisions>12</divisions><key><fifths>0</fifths><mode>major</mode></key><time print-object="no"><senza-misura/></time><staves>1</staves><clef number="1"><sign>G</sign><line>2</line></clef></attributes>
+<sound tempo="108"></sound>
+<direction placement="above"><direction-type><words font-style="italic">Pentatônica menor</words></direction-type><staff>1</staff></direction>
+<note><pitch><step>G</step><alter>-1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><accidental>flat</accidental><staff>1</staff></note>
+<note><pitch><step>A</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note><pitch><step>C</step><alter>-1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><accidental>flat</accidental><staff>1</staff></note>
+<note><pitch><step>D</step><alter>-1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><accidental>flat</accidental><staff>1</staff></note>
+<note><pitch><step>F</step><alter>-1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><accidental>flat</accidental><staff>1</staff></note>
+<note><pitch><step>G</step><alter>-1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><accidental>flat</accidental><staff>1</staff></note>
+</measure>
+<measure number="2">
+<direction placement="above"><direction-type><words font-style="italic">Blues</words></direction-type><staff>1</staff></direction>
+<note><pitch><step>G</step><alter>-1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><accidental>flat</accidental><staff>1</staff></note>
+<note><pitch><step>A</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note><pitch><step>C</step><alter>-1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><accidental>flat</accidental><staff>1</staff></note>
+<note><pitch><step>C</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><accidental>natural</accidental><staff>1</staff></note>
+<note><pitch><step>D</step><alter>-1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><accidental>flat</accidental><staff>1</staff></note>
+<note><pitch><step>F</step><alter>-1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><accidental>flat</accidental><staff>1</staff></note>
+<note><pitch><step>G</step><alter>-1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><accidental>flat</accidental><staff>1</staff></note>
+</measure>
+</part>
+</score-partwise>

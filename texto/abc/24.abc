@@ -1,0 +1,477 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 24
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:414
+T:Ex. 24.1
+N:A escala de dó (com sol♯/lá♭) harmonizada em posição fechada. A melodia é a nota mais aguda.
+N:id c24a
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"C6"[EGAc]4 "Ddim7"[F_ABd]4 | "C6"[GAce]4 "Ddim7"[_ABdf]4 | "C6"[Aceg]4 "Ddim7"[Bdf_a]4 | "C6"[cega]4 "Ddim7"[df_ab]4 |]
+w: dó ré | mi fá | sol lá♭ | lá si
+
+X:415
+T:Ex. 24.2
+N:Locked hands. Os diminutos são acordes de passagem. A esquerda toca só a nota mais aguda da direita, oitava abaixo.
+N:id c24b
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"C6"[EGAc]2 [F_ABd]2 [G=Ace]4 | [Aceg]2 [GAce]2 [F_ABd]2 [EG=Ac]2 | "Dm7"[FAcd]2 [FGBd]2 "G7"[F_ABd]4 | "C6"[EGAc]8 |]
+V:2 clef=bass name="Mão esquerda"
+C2 D2 E4 | G2 E2 D2 C2 | D2 D2 D4 | C8 |]
+
+X:416
+T:Ex. 24.3
+N:De fechada para drop 2: o lá (segunda voz) desce uma oitava e vai para a esquerda.
+N:id c24c
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"C6"[EGAc]8 | "C6"[EGc]8 |]
+V:2 clef=bass name="Mão esquerda"
+z8 | A,8 |]
+
+X:417
+T:Ex. 24.4
+N:Sexta diminuta em drop 2.
+N:id c24d
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"C6"[EGc]4 "Ddim7"[F_Ad]4 | "C6"[GAe]4 "Ddim7"[_ABf]4 | "C6"[Acg]4 "Ddim7"[Bd_a]4 | "C6"[cea]4 "Ddim7"[dfb]4 |]
+V:2 clef=bass name="Mão esquerda"
+A,4 B,4 | C4 D4 | E4 F4 | G4 _A4 |]
+
+X:418
+T:Ex. 24.5, Dó
+N:Acorde de 6ª e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24e_C
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"C6"[EGc]4 "Ddim7"[F_Ad]4 | "C6"[GAe]4 "Ddim7"[_ABf]4 | "C6"[Acg]8 | [Acg]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+A,4 B,4 | C4 D4 | E8 | E4 z4 |]
+
+X:419
+T:Ex. 24.5, Fá
+N:Acorde de 6ª e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24e_F
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"F6"[Acf]4 "Gdim7"[B_dg]4 | "F6"[cda]4 "Gdim7"[_deb]4 | "F6"[dfc']8 | [dfc']4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+D4 E4 | F4 G4 | A8 | A4 z4 |]
+
+X:420
+T:Ex. 24.5, Si♭
+N:Acorde de 6ª e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24e_Bb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Bb
+V:1 clef=treble name="Mão direita"
+"Bb6"[DFB]4 "Cdim7"[E_Gc]4 | "Bb6"[FGd]4 "Cdim7"[_GAe]4 | "Bb6"[GBf]8 | [GBf]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+G,4 A,4 | B,4 C4 | D8 | D4 z4 |]
+
+X:421
+T:Ex. 24.5, Mi♭
+N:Acorde de 6ª e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24e_Eb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+"Eb6"[GBe]4 "Fdim7"[A_cf]4 | "Eb6"[Bcg]4 "Fdim7"[_cda]4 | "Eb6"[ceb]8 | [ceb]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+C4 D4 | E4 F4 | G8 | G4 z4 |]
+
+X:422
+T:Ex. 24.5, Lá♭
+N:Acorde de 6ª e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24e_Ab
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Ab
+V:1 clef=treble name="Mão direita"
+"Ab6"[CEA]4 "Bbdim7"[D_FB]4 | "Ab6"[EFc]4 "Bbdim7"[_FGd]4 | "Ab6"[FAe]8 | [FAe]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+F,4 G,4 | A,4 B,4 | C8 | C4 z4 |]
+
+X:423
+T:Ex. 24.5, Ré♭
+N:Acorde de 6ª e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24e_Db
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Db
+V:1 clef=treble name="Mão direita"
+"Db6"[FAd]4 "Ebdim7"[G=Ae]4 | "Db6"[ABf]4 "Ebdim7"[=Acg]4 | "Db6"[Bda]8 | [Bda]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+B,4 C4 | D4 E4 | F8 | F4 z4 |]
+
+X:424
+T:Ex. 24.5, Sol♭
+N:Acorde de 6ª e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24e_Gb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Gb
+V:1 clef=treble name="Mão direita"
+"Gb6"[B,DG]4 "Abdim7"[C=DA]4 | "Gb6"[DEB]4 "Abdim7"[=DFc]4 | "Gb6"[EGd]8 | [EGd]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+E4 F4 | G4 A4 | B8 | B4 z4 |]
+
+X:425
+T:Ex. 24.5, Si
+N:Acorde de 6ª e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24e_B
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:B
+V:1 clef=treble name="Mão direita"
+"B6"[DFB]4 "C#dim7"[E=Gc]4 | "B6"[FGd]4 "C#dim7"[=GAe]4 | "B6"[GBf]8 | [GBf]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+G,4 A,4 | B,4 C4 | D8 | D4 z4 |]
+
+X:426
+T:Ex. 24.5, Mi
+N:Acorde de 6ª e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24e_E
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:E
+V:1 clef=treble name="Mão direita"
+"E6"[GBe]4 "F#dim7"[A=cf]4 | "E6"[Bcg]4 "F#dim7"[=cda]4 | "E6"[ceb]8 | [ceb]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+C4 D4 | E4 F4 | G8 | G4 z4 |]
+
+X:427
+T:Ex. 24.5, Lá
+N:Acorde de 6ª e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24e_A
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:A
+V:1 clef=treble name="Mão direita"
+"A6"[CEA]4 "Bdim7"[D=FB]4 | "A6"[EFc]4 "Bdim7"[=FGd]4 | "A6"[FAe]8 | [FAe]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+F,4 G,4 | A,4 B,4 | C8 | C4 z4 |]
+
+X:428
+T:Ex. 24.5, Ré
+N:Acorde de 6ª e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24e_D
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:D
+V:1 clef=treble name="Mão direita"
+"D6"[FAd]4 "Edim7"[G_Be]4 | "D6"[ABf]4 "Edim7"[_Bcg]4 | "D6"[Bda]8 | [Bda]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+B,4 C4 | D4 E4 | F8 | F4 z4 |]
+
+X:429
+T:Ex. 24.5, Sol
+N:Acorde de 6ª e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24e_G
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+"G6"[B,DG]4 "Adim7"[C_EA]4 | "G6"[DEB]4 "Adim7"[_EFc]4 | "G6"[EGd]8 | [EGd]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+E,4 F,4 | G,4 A,4 | B,8 | B,4 z4 |]
+
+X:430
+T:Ex. 24.6
+N:ii–V–I em drop 2: F6, Dm6 (ou A♭m6), G6.
+N:id c24f
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"[FAd]4 [Acf]4 | "G7"[ABf]4 [FAd]4 | "Cmaj7"[GBe]4 [EGd]4 | [DEB]8 |
+V:2 clef=bass name="Mão esquerda"
+C4 D4 | D4 B,4 | D4 B,4 | G,8 |
+V:1
+"Dm7"[cda]4 [Acf]4 | "G7alt"[_A_cf]4 [F_A_e]4 | "Cmaj7"[EGd]4 [DEB]4 | [B,EG]8 |]
+V:2
+F4 D4 | _E4 _C4 | B,4 G,4 | C,8 |]
+
+X:431
+T:Ex. 24.7
+N:Sexta diminuta menor em drop 2. Compare com o Ex. 24.4: só o mi virou mi♭.
+N:id c24i
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Cm
+V:1 clef=treble name="Mão direita"
+"Cm6"[EGc]4 "Ddim7"[FAd]4 | "Cm6"[G=Ae]4 "Ddim7"[_A=Bf]4 | "Cm6"[=Acg]4 "Ddim7"[=Bd_a]4 | "Cm6"[ce=a]4 "Ddim7"[df=b]4 |]
+V:2 clef=bass name="Mão esquerda"
+=A,4 =B,4 | C4 D4 | E4 F4 | G4 A4 |]
+
+X:432
+T:Ex. 24.8, Dó
+N:Acorde de sexta menor e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24j_C
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Cm
+V:1 clef=treble name="Mão direita"
+"Cm6"[EGc]4 "Ddim7"[FAd]4 | "Cm6"[G=Ae]4 "Ddim7"[_A=Bf]4 | "Cm6"[=Acg]8 | [=Acg]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+=A,4 =B,4 | C4 D4 | E8 | E4 z4 |]
+
+X:433
+T:Ex. 24.8, Fá
+N:Acorde de sexta menor e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24j_F
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Fm
+V:1 clef=treble name="Mão direita"
+"Fm6"[Acf]4 "Gdim7"[Bdg]4 | "Fm6"[c=da]4 "Gdim7"[_d=eb]4 | "Fm6"[=dfc']8 | [=dfc']4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+=D4 =E4 | F4 G4 | A8 | A4 z4 |]
+
+X:434
+T:Ex. 24.8, Si♭
+N:Acorde de sexta menor e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24j_Bb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Bbm
+V:1 clef=treble name="Mão direita"
+"Bbm6"[DFB]4 "Cdim7"[EGc]4 | "Bbm6"[F=Gd]4 "Cdim7"[_G=Ae]4 | "Bbm6"[=GBf]8 | [=GBf]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+=G,4 =A,4 | B,4 C4 | D8 | D4 z4 |]
+
+X:435
+T:Ex. 24.8, Mi♭
+N:Acorde de sexta menor e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24j_Eb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Ebm
+V:1 clef=treble name="Mão direita"
+"Ebm6"[GBe]4 "Fdim7"[Acf]4 | "Ebm6"[B=cg]4 "Fdim7"[_c=da]4 | "Ebm6"[=ceb]8 | [=ceb]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+=C4 =D4 | E4 F4 | G8 | G4 z4 |]
+
+X:436
+T:Ex. 24.8, Sol♯
+N:Acorde de sexta menor e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24j_Ab
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:G#m
+V:1 clef=treble name="Mão direita"
+"G#m6"[B,DG]4 "A#dim7"[CEA]4 | "G#m6"[D^EB]4 "A#dim7"[=E=Gc]4 | "G#m6"[^EGd]8 | [^EGd]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+^E,4 =G,4 | G,4 A,4 | B,8 | B,4 z4 |]
+
+X:437
+T:Ex. 24.8, Dó♯
+N:Acorde de sexta menor e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24j_Db
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C#m
+V:1 clef=treble name="Mão direita"
+"C#m6"[EGc]4 "D#dim7"[FAd]4 | "C#m6"[G^Ae]4 "D#dim7"[=A^Bf]4 | "C#m6"[^Acg]8 | [^Acg]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+^A,4 ^B,4 | C4 D4 | E8 | E4 z4 |]
+
+X:438
+T:Ex. 24.8, Fá♯
+N:Acorde de sexta menor e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24j_Gb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:F#m
+V:1 clef=treble name="Mão direita"
+"F#m6"[Acf]4 "G#dim7"[Bdg]4 | "F#m6"[c^da]4 "G#dim7"[=d^eb]4 | "F#m6"[^dfc']8 | [^dfc']4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+^D4 ^E4 | F4 G4 | A8 | A4 z4 |]
+
+X:439
+T:Ex. 24.8, Si
+N:Acorde de sexta menor e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24j_B
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Bm
+V:1 clef=treble name="Mão direita"
+"Bm6"[DFB]4 "C#dim7"[EGc]4 | "Bm6"[F^Gd]4 "C#dim7"[=G^Ae]4 | "Bm6"[^GBf]8 | [^GBf]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+^G,4 ^A,4 | B,4 C4 | D8 | D4 z4 |]
+
+X:440
+T:Ex. 24.8, Mi
+N:Acorde de sexta menor e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24j_E
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Em
+V:1 clef=treble name="Mão direita"
+"Em6"[GBe]4 "F#dim7"[Acf]4 | "Em6"[B^cg]4 "F#dim7"[=c^da]4 | "Em6"[^ceb]8 | [^ceb]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+^C4 ^D4 | E4 F4 | G8 | G4 z4 |]
+
+X:441
+T:Ex. 24.8, Lá
+N:Acorde de sexta menor e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24j_A
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Am
+V:1 clef=treble name="Mão direita"
+"Am6"[CEA]4 "Bdim7"[DFB]4 | "Am6"[E^Fc]4 "Bdim7"[=F^Gd]4 | "Am6"[^FAe]8 | [^FAe]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+^F,4 ^G,4 | A,4 B,4 | C8 | C4 z4 |]
+
+X:442
+T:Ex. 24.8, Ré
+N:Acorde de sexta menor e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24j_D
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Dm
+V:1 clef=treble name="Mão direita"
+"Dm6"[FAd]4 "Edim7"[GBe]4 | "Dm6"[A=Bf]4 "Edim7"[_B^cg]4 | "Dm6"[=Bda]8 | [=Bda]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+=B,4 ^C4 | D4 E4 | F8 | F4 z4 |]
+
+X:443
+T:Ex. 24.8, Sol
+N:Acorde de sexta menor e seu diminuto em drop 2, nos 12 tons.
+N:id s_c24j_G
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Gm
+V:1 clef=treble name="Mão direita"
+"Gm6"[B,DG]4 "Adim7"[CEA]4 | "Gm6"[D=EB]4 "Adim7"[_E^Fc]4 | "Gm6"[=EGd]8 | [=EGd]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+=E4 ^F4 | G4 A4 | B8 | B4 z4 |]
+
+X:444
+T:Ex. 24.9
+N:ii–V–i menor só com sextas menores: Fm6, A♭m6, Cm6. É a mesma forma de mão em três lugares.
+N:id c24k
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Cm
+V:1 clef=treble name="Mão direita"
+"Dm7b5"[FAd]4 [Acf]4 | "G7alt"[A_cf]4 [FAe]4 | "Cm6"[G=Ae]4 [EGc]4 | [G=Ae]8 |]
+V:2 clef=bass name="Mão esquerda"
+C4 D4 | E4 _C4 | C4 =A,4 | C8 |]
+
+X:445
+T:Ex. 24.10
+N:Blocos com oitava e quinta sobre blues em fá. As mãos atacam juntas.
+N:id c24g
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"F7"!^![cgc']2 z !>![Ada] z [cgc'] [Ada]2 | "Bb7"!^![cgc']2 z !>![_Ad_a] z4 | "F7"!^![cgc']2 z !>![Ada] z [Fcf] [Ada]2 | !^![Fcf]2 z2 z4 |]
+V:2 clef=bass name="Mão esquerda"
+!^![_E,G,A,D]2 z [_E,G,A,D] z [_E,G,A,D] [_E,G,A,D]2 | !^![D,G,_A,C]2 z [D,G,_A,C] z4 | !^![_E,G,A,D]2 z [_E,G,A,D] z [_E,G,A,D] [_E,G,A,D]2 | !^![_E,G,A,D]2 z2 z4 |]
+
+X:446
+T:Ex. 24.11
+N:"Uma Página" em drop 2. A melodia longa recebe acorde; a curta anda sozinha.
+N:id c24h
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing médio, 104" 1/4=104
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"F6"!mp![DFc]4 [CDA]2 [A,CF]2 | "D7(b9)"[A,C^F]3 [C-_E-A-] [C_EA]4 | "Gm7"[DFB]4 [B,DG]2 [F,G,D]2 | "C7"[G,B,E]3 [B,-D-G-] [B,DG]4 |
+V:2 clef=bass name="Mão esquerda"
+A,4 F,2 D,2 | _E,3 ^F,- ^F,4 | G,4 F,2 B,,2 | D,3 E,- E,4 |
+V:1
+"F6"!mf![DFc]4 [CDA]2 [A,CF]2 | "D7(b9)"^FAc[^F-A-d-] [^FAd]4 | "Gm7"!>(![DFB]AGF "C7"[G,B,E]2 [B,DG]2 | "F6"!>)![A,CF]6 z2 |]
+V:2
+A,4 F,2 D,2 | z3 C- C4 | G,4 D,2 E,2 | D,6 z2 |]

@@ -1,0 +1,314 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 22
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:375
+T:Ex. 22.1
+N:A mesma volta sem e com dominante secundária. A diferença é uma nota: dó vira dó♯.
+N:id c22a
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Cmaj7"[B,EG]8 | "Am7"[CEG]8 | "Dm7"[CFA]8 | "G7"[B,FA]8 |
+V:2 clef=bass name="Mão esquerda"
+C,8 | A,,8 | D,8 | G,,8 |
+V:1
+"Cmaj7"[B,EG]8 | "A7"[^CEG]8 | "Dm7"[CFA]8 | "G7"[B,FG]8 |]
+V:2
+C,8 | A,,8 | D,8 | G,,8 |]
+
+X:376
+T:Ex. 22.2
+N:Bird blues: a forma de 12 compassos com ii–Vs descendo por tom.
+N:id c22b
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"Fmaj7"[A,CEG]8 | "Em7b5"[G,B,D]4 "A7(b9)"[G,B,^C]4 | "Dm7"[F,A,CE]4 "G7"[F,A,=B,E]4 | "Cm7"[_E,G,B,D]4 "F7"[_E,G,A,D]4 |
+V:2 clef=bass name="Mão esquerda"
+F,,8 | E,,4 A,,4 | D,4 G,,4 | C,4 F,,4 |
+V:1
+"Bb7"[DG_Ac]8 | "Bbm7"[_DF_Ac]4 "Eb7"[_DFGc]4 | "Am7"[CEG=B]8 | "Abm7"[_C_E_GB]4 "Db7"[_C_EFB]4 |
+V:2
+B,,8 | B,,4 _E,4 | A,,8 | _A,,4 _D,4 |
+V:1
+"Gm7"[B,DFA]8 | "C7"[B,DEA]8 | "Fmaj7"[A,CEG]4 "Dm7"[A,CEF]4 | "Gm7"[B,DFA]4 "C7"[B,DEA]4 |]
+V:2
+G,,8 | C,8 | F,,4 D,4 | G,,4 C,4 |]
+
+X:377
+T:Ex. 22.3
+N:Com a troca, o baixo desce por semitom: ré, ré♭, dó. As vozes de cima quase não mudam.
+N:id c22c
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"[Fc]8 | "G7"[FB]8 | "Cmaj7"[EB]8 |
+V:2 clef=bass name="Mão esquerda"
+D,8 | G,,8 | C,8 |
+V:1
+"Dm7"[Fc]8 | "Db7"[F_c]8 | "Cmaj7"[EB]8 |]
+V:2
+D,8 | _D,8 | C,8 |]
+
+X:378
+T:Ex. 22.4, Dó
+N:ii–subV–I nos 12 tons.
+N:id s_c22d_C
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"[FAce]8 | "Db7"[F_B_c_e]8 | "Cmaj7"[EGBd]8 | [EGBd]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+D,8 | _D,8 | C,8 | C,4 z4 |]
+
+X:379
+T:Ex. 22.4, Fá
+N:ii–subV–I nos 12 tons.
+N:id s_c22d_F
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"Gm7"[Bdfa]8 | "Gb7"[B_e_f_a]8 | "Fmaj7"[Aceg]8 | [Aceg]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+G,,8 | _G,,8 | F,,8 | F,,4 z4 |]
+
+X:380
+T:Ex. 22.4, Si♭
+N:ii–subV–I nos 12 tons.
+N:id s_c22d_Bb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Bb
+V:1 clef=treble name="Mão direita"
+"Cm7"[EGBd]8 | "B7"[E_A=A_d]8 | "Bbmaj7"[DFAc]8 | [DFAc]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+C,8 | _C,8 | B,,8 | B,,4 z4 |]
+
+X:381
+T:Ex. 22.4, Mi♭
+N:ii–subV–I nos 12 tons.
+N:id s_c22d_Eb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+"Fm7"[Aceg]8 | "E7"[A_d=d_g]8 | "Ebmaj7"[GBdf]8 | [GBdf]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+F,8 | _F,8 | E,8 | E,4 z4 |]
+
+X:382
+T:Ex. 22.4, Lá♭
+N:ii–subV–I nos 12 tons.
+N:id s_c22d_Ab
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Ab
+V:1 clef=treble name="Mão direita"
+"Bbm7"[DFAc]8 | "A7"[D_G=G_c]8 | "Abmaj7"[CEGB]8 | [CEGB]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+B,,8 | =A,,8 | A,,8 | A,,4 z4 |]
+
+X:383
+T:Ex. 22.4, Ré♭
+N:ii–subV–I nos 12 tons.
+N:id s_c22d_Db
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Db
+V:1 clef=treble name="Mão direita"
+"Ebm7"[GBdf]8 | "D7"[G_c=c_f]8 | "Dbmaj7"[FAce]8 | [FAce]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+E,8 | =D,8 | D,8 | D,4 z4 |]
+
+X:384
+T:Ex. 22.4, Sol♭
+N:ii–subV–I nos 12 tons.
+N:id s_c22d_Gb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Gb
+V:1 clef=treble name="Mão direita"
+"Abm7"[cegb]8 | "G7"[c_f=f=a]8 | "Gbmaj7"[Bdfa]8 | [Bdfa]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+A,,8 | =G,,8 | G,,8 | G,,4 z4 |]
+
+X:385
+T:Ex. 22.4, Si
+N:ii–subV–I nos 12 tons.
+N:id s_c22d_B
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:B
+V:1 clef=treble name="Mão direita"
+"C#m7"[EGBd]8 | "C7"[E=A_B=d]8 | "Bmaj7"[DFAc]8 | [DFAc]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+C,8 | =C,8 | B,,8 | B,,4 z4 |]
+
+X:386
+T:Ex. 22.4, Mi
+N:ii–subV–I nos 12 tons.
+N:id s_c22d_E
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:E
+V:1 clef=treble name="Mão direita"
+"F#m7"[Aceg]8 | "F7"[A=d_e=g]8 | "Emaj7"[GBdf]8 | [GBdf]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+F,,8 | =F,,8 | E,,8 | E,,4 z4 |]
+
+X:387
+T:Ex. 22.4, Lá
+N:ii–subV–I nos 12 tons.
+N:id s_c22d_A
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:A
+V:1 clef=treble name="Mão direita"
+"Bm7"[DFAc]8 | "Bb7"[D=G_A=c]8 | "Amaj7"[CEGB]8 | [CEGB]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+B,,8 | _B,,8 | A,,8 | A,,4 z4 |]
+
+X:388
+T:Ex. 22.4, Ré
+N:ii–subV–I nos 12 tons.
+N:id s_c22d_D
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:D
+V:1 clef=treble name="Mão direita"
+"Em7"[GBdf]8 | "Eb7"[G=c_d=f]8 | "Dmaj7"[FAce]8 | [FAce]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+E,8 | _E,8 | D,8 | D,4 z4 |]
+
+X:389
+T:Ex. 22.4, Sol
+N:ii–subV–I nos 12 tons.
+N:id s_c22d_G
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+"Am7"[CEGB]8 | "Ab7"[C=F_G_B]8 | "Gmaj7"[B,DFA]8 | [B,DFA]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+A,,8 | _A,,8 | G,,8 | G,,4 z4 |]
+
+X:390
+T:Ex. 22.5
+N:Diminutos ascendentes entre I, ii e iii.
+N:id c22e
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Cmaj7"[EGB]4 "C#dim7"[EG_B]4 | "Dm7"[FAc]4 "D#dim7"[^FAc]4 | "Em7"[GBd]4 "A7"[GB^c]4 | "Dm7"[FAc]4 "G7"[FAB]4 |]
+V:2 clef=bass name="Mão esquerda"
+C,4 ^C,4 | D,4 ^D,4 | E,4 A,,4 | D,4 G,,4 |]
+
+X:391
+T:Ex. 22.6
+N:O diminuto descendente, comum na bossa nova.
+N:id c22f
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Em7"[DGB]8 | "Ebdim7"[C_GA]8 | "Dm7"[CFA]8 | "G7"[B,FA]8 |]
+V:2 clef=bass name="Mão esquerda"
+E,8 | _E,8 | D,8 | G,,8 |]
+
+X:392
+T:Ex. 22.7
+N:Oito compassos com empréstimos: a queda fá maior–fá menor, o A♭maj7 emprestado de dó menor e, por fim, o ♭II (D♭maj7).
+N:id c22g
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing lento" 1/4=76
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Fmaj7"A2 c2 e4 | "Fm7"_e3 d "Bb7"c2 _A2 | "Em7"B4 "A7"_B2 A2 | "Dm7"A3 G "G7"F2 D2 |
+V:2 clef=bass name="Mão esquerda"
+[F,A,CE]8 | [F,_A,C]4 [D,_A,C]4 | [D,G,B,]4 [^C,G,B,]4 | [C,F,A,]4 [B,,F,A,]4 |
+V:1
+"Cmaj7"E6 G2 | "Abmaj7"c3 _B G2 _E2 | "Dbmaj7"F6 _A2 | "Cmaj7"G8 |]
+V:2
+[C,E,B,]8 | !arpeggio![_A,,G,C]8 | [_D,F,C]8 | [C,E,B,]8 |]
+
+X:393
+T:Ex. 22.8
+N:Ciclo de terças maiores: dó, lá♭, mi, dó.
+N:id c22h
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Cmaj7"[Beg]4 "Eb7"[_dg_b]4 | "Abmaj7"[c_eg]4 "B7"[^dab]4 | "Emaj7"[^d^gb]4 "G7"[=dfb]4 | "Cmaj7"[egb]8 |]
+V:2 clef=bass name="Mão esquerda"
+C,4 _E,4 | _A,,4 B,,4 | E,4 G,,4 | C,8 |]
+
+X:394
+T:Ex. 22.9
+N:"Avenida" rearmonizada. A melodia é, nota por nota, a do Ex. 10.11; só mudou o caminho entre os alvos.
+N:id c22i
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing médio, 116" 1/4=116
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"Fmaj7"A2 cA z G F2 | "Gm7"BAGF "Gb7(b9)"EG B2 | "Fmaj7"A4 "G7sus4"z c df | "Cm7"_edcB "B7(b9)"Ac _e2 |
+V:2 clef=bass name="Mão esquerda"
+[F,,E,]8 | [G,,F,]4 [_G,,E,]4 | [F,,E,]4 [G,,F,]4 | [C,B,]4 [=B,,A,]4 |
+V:1
+"Bbmaj7"d4 z f dB | "Bbm7"_dB_AF "A7(b9)"GB _d2 | "Am7"cAGE "Ab7(b9)"^FA c2 | "Gm7"BAGF "Gb7alt"ED C2 |]
+V:2
+[B,,A,]8 | [B,,_A,]4 [=A,,G,]4 | [A,,G,]4 [_A,,_G,]4 | [G,,F,]4 [_G,,E,]4 |]

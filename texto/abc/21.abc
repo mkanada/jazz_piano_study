@@ -1,0 +1,85 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 21
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:370
+T:Ex. 21.1
+N:Parte A com shells. Dois acordes por compasso: pense em blocos, não em acordes.
+N:id c21a
+M:4/4
+L:1/8
+Q:"Swing rápido" 1/4=168
+K:Bb
+"Bb6"[B,,G,]4 "G7"[G,,F,]4 | "Cm7"[C,E,]4 "F7"[F,,E,]4 | "Dm7"[D,C]4 "G7"[G,,F,]4 | "Cm7"[C,E,]4 "F7"[F,,E,]4 |
+"Bb7"[B,,_A,]8 | "Eb6"[E,C]4 "Edim7"[=E,_D]4 | "Bb6"[B,,G,]4 "G7"[G,,F,]4 | "Cm7"[C,E,]4 "F7"[F,,E,]4 |]
+
+X:371
+T:Ex. 21.2
+N:A ponte com rootless.
+N:id c21b
+M:4/4
+L:1/8
+Q:"Swing rápido" 1/4=168
+K:Bb
+"D7"[^F,=B,C=E]8 | [^F,=B,C=E]8 | "G7"[F,A,=B,=E]8 | [F,A,=B,=E]8 |
+"C7"[=E,A,B,D]8 | [=E,A,B,D]8 | "F7"[E,G,A,D]8 | [E,G,A,D]8 |]
+
+X:372
+T:Ex. 21.3
+N:Um A pelos três métodos: compassos 1–2 no centro tonal, 3–4 nota a nota, 5–6 nos dois lugares.
+N:id c21c
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 120 a 200" 1/4=160
+%%score {1 | 2}
+K:Bb
+V:1 clef=treble name="Mão direita"
+"Bb6"z F GB "G7"dBGF | "Cm7"c2 BG- "F7"G2 F2 | "Dm7"FAcA "G7"=BGFD | "Cm7"EGBG "F7"AFEC |
+V:2 clef=bass name="Mão esquerda"
+[D,G,C]4 [F,=B,=E]4 | [E,B,D]4 [E,A,D]4 | [F,C=E]4 [F,=B,=E]4 | [E,B,D]4 [E,A,D]4 |
+V:1
+"Bb7"DF_Ac B_AFD | "Eb6"GBeB "Edim7"GB_dB | "Bb6"dBFD "G7"=B,DF_A | "Cm7"GECE "F7"!^!A2 z2 |]
+V:2
+[D,_A,C]8 | [G,CE]4 [G,B,_D]4 | [D,G,C]4 [G,,F,]4 | [E,B,D]4 [E,A,D]4 |]
+
+X:373
+T:Ex. 21.4
+N:Quatro turnarounds em dó, dois compassos cada. Toque em círculo até o ouvido adivinhar o próximo.
+N:id c21d
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Cmaj7"[EBd]4 "Am7"[CGB]4 | "Dm7"[CFA]4 "G7"[B,FA]4 | "Cmaj7"[B,EG]4 "C#dim7"[_B,EG]4 | "Dm7"[CFA]4 "D#dim7"[C^FA]4 |
+V:2 clef=bass name="Mão esquerda"
+C,4 A,,4 | D,4 G,,4 | C,4 ^C,4 | D,4 ^D,4 |
+V:1
+"Em7"[DGB]4 "Eb7"[_DG_B]4 | "Dm7"[CFA]4 "Db7"[B,F_A]4 | "Cmaj7"[B,EG]4 "Ebmaj7"[DG_B]4 | "Abmaj7"[CG_B]4 "Dbmaj7"[CF_A]4 |]
+V:2
+E,4 _E,4 | D,4 _D,4 | C,4 _E,4 | _A,,4 _D,4 |]
+
+X:374
+T:Ex. 21.5
+N:"Ritmo Eu Tenho", contrafact original de 32 compassos sobre rhythm changes.
+N:id c21e
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing rápido, 160" 1/4=160
+K:Bb
+[P:A]"Bb6"!mf!Bd z !>!f "G7"z d BG | "Cm7"!^!c2 z !>!A "F7"z4 | "Dm7"FAc!>!d "G7"z =B GF | "Cm7"!^!G2 z !>!A "F7"z4 |
+"Bb7"B_AB!>!d z c B_A | "Eb6"GBc!>!B "Edim7"z G B2 | "Bb6"dB z !>!G "G7"z =B df | "Cm7"ec z !>!A "F7"z4 |
+[P:A]"Bb6"Bd z !>!f "G7"z d BG | "Cm7"!^!c2 z !>!A "F7"z4 | "Dm7"FAc!>!d "G7"z =B GF | "Cm7"!^!G2 z !>!A "F7"z4 |
+"Bb7"B_AB!>!d z c B_A | "Eb6"GBc!>!B "Edim7"z G B2 | "Cm7"GBdc "F7"AGFA | "Bb6"!^!B2 z2 z4 |
+[P:B]"D7"!f!^f3 =e dcA^F | A2 c6 | "G7"f3 =e d=BGF | A2 =B6 |
+"C7"=e3 d cBG=E | G2 B6 | "F7"edcB AGFE | DCEG !^!A2 z2 |
+[P:A]"Bb6"!mf!Bd z !>!f "G7"z d BG | "Cm7"!^!c2 z !>!A "F7"z4 | "Dm7"FAc!>!d "G7"z =B GF | "Cm7"!^!G2 z !>!A "F7"z4 |
+"Bb7"B_AB!>!d z c B_A | "Eb6"GBc!>!B "Edim7"z G B2 | "Cm7"GBdc "F7"AGFA | "Bb6"!^!B2 z2 z4 |]

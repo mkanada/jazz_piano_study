@@ -1,0 +1,217 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 4
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:33
+T:Ex. 4.1
+N:Intervalos a partir do dó. Toque, cante a nota de cima, confira.
+N:id c4a
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+[CD]4 [C_E]4 | [CE]4 [CF]4 | [C^F]4 [CG]4 | [CA]4 [C_B]4 |]
+w: 2 b3 | 3 4 | #4 5 | 6 b7
+
+X:34
+T:Ex. 4.2
+N:As quatro tríades sobre dó. Do primeiro ao terceiro, só uma nota muda por vez.
+N:id c4b
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"C"[CEG]8 | "Cm"[C_EG]8 | "Cdim"[C_E_G]8 | "C+"[CE^G]8 |]
+w: 1–3–5 | 1–b3–5 | 1–b3–b5 | 1–3–#5
+
+X:35
+T:Ex. 4.3, parte 1
+N:Tríades maiores nos 12 tons: fundamental, 1ª inversão, 2ª inversão, fundamental uma oitava acima.
+N:id s_trimaior_0
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"C"!1!!3!!5![CEG]2 !1!!2!!5![EGc]2 !1!!3!!5![Gce]2 !1!!3!!5![ceg]2 | "F"!1!!3!!5![FAc]2 !1!!2!!5![Acf]2 !1!!3!!5![cfa]2 !1!!3!!5![fac']2 | "Bb"!1!!3!!5![_B,DF]2 !1!!2!!5![DF_B]2 !1!!3!!5![F_Bd]2 !1!!3!!5![_Bdf]2 |]
+V:2 clef=bass name="Mão esquerda"
+!5!!3!!1![C,E,G,]2 !5!!3!!1![E,G,C]2 !5!!2!!1![G,CE]2 !5!!3!!1![CEG]2 | !5!!3!!1![F,A,C]2 !5!!3!!1![A,CF]2 !5!!2!!1![CFA]2 !5!!3!!1![FAc]2 | !5!!3!!1![_B,,D,F,]2 !5!!3!!1![D,F,_B,]2 !5!!2!!1![F,_B,D]2 !5!!3!!1![_B,DF]2 |]
+
+X:36
+T:Ex. 4.3, parte 2
+N:Tríades maiores nos 12 tons: fundamental, 1ª inversão, 2ª inversão, fundamental uma oitava acima.
+N:id s_trimaior_3
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Eb"!1!!3!!5![_EG_B]2 !1!!2!!5![G_B_e]2 !1!!3!!5![_B_eg]2 !1!!3!!5![_eg_b]2 | "Ab"!1!!3!!5![_A,C_E]2 !1!!2!!5![C_E_A]2 !1!!3!!5![_E_Ac]2 !1!!3!!5![_Ac_e]2 | "Db"!1!!3!!5![_DF_A]2 !1!!2!!5![F_A_d]2 !1!!3!!5![_A_df]2 !1!!3!!5![_df_a]2 |]
+V:2 clef=bass name="Mão esquerda"
+!5!!3!!1![_E,G,_B,]2 !5!!3!!1![G,_B,_E]2 !5!!2!!1![_B,_EG]2 !5!!3!!1![_EG_B]2 | !5!!3!!1![_A,,C,_E,]2 !5!!3!!1![C,_E,_A,]2 !5!!2!!1![_E,_A,C]2 !5!!3!!1![_A,C_E]2 | !5!!3!!1![_D,F,_A,]2 !5!!3!!1![F,_A,_D]2 !5!!2!!1![_A,_DF]2 !5!!3!!1![_DF_A]2 |]
+
+X:37
+T:Ex. 4.3, parte 3
+N:Tríades maiores nos 12 tons: fundamental, 1ª inversão, 2ª inversão, fundamental uma oitava acima.
+N:id s_trimaior_6
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Gb"!1!!3!!5![_G_B_d]2 !1!!2!!5![_B_d_g]2 !1!!3!!5![_d_g_b]2 !1!!3!!5![_g_b_d']2 | "B"!1!!3!!5![B,^D^F]2 !1!!2!!5![^D^FB]2 !1!!3!!5![^FB^d]2 !1!!3!!5![B^d^f]2 | "E"!1!!3!!5![E^GB]2 !1!!2!!5![^GBe]2 !1!!3!!5![Be^g]2 !1!!3!!5![e^gb]2 |]
+V:2 clef=bass name="Mão esquerda"
+!5!!3!!1![_G,_B,_D]2 !5!!3!!1![_B,_D_G]2 !5!!2!!1![_D_G_B]2 !5!!3!!1![_G_B_d]2 | !5!!3!!1![B,,^D,^F,]2 !5!!3!!1![^D,^F,B,]2 !5!!2!!1![^F,B,^D]2 !5!!3!!1![B,^D^F]2 | !5!!3!!1![E,^G,B,]2 !5!!3!!1![^G,B,E]2 !5!!2!!1![B,E^G]2 !5!!3!!1![E^GB]2 |]
+
+X:38
+T:Ex. 4.3, parte 4
+N:Tríades maiores nos 12 tons: fundamental, 1ª inversão, 2ª inversão, fundamental uma oitava acima.
+N:id s_trimaior_9
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"A"!1!!3!!5![A,^CE]2 !1!!2!!5![^CEA]2 !1!!3!!5![EA^c]2 !1!!3!!5![A^ce]2 | "D"!1!!3!!5![D^FA]2 !1!!2!!5![^FAd]2 !1!!3!!5![Ad^f]2 !1!!3!!5![d^fa]2 | "G"!1!!3!!5![GBd]2 !1!!2!!5![Bdg]2 !1!!3!!5![dgb]2 !1!!3!!5![gbd']2 |]
+V:2 clef=bass name="Mão esquerda"
+!5!!3!!1![A,,^C,E,]2 !5!!3!!1![^C,E,A,]2 !5!!2!!1![E,A,^C]2 !5!!3!!1![A,^CE]2 | !5!!3!!1![D,^F,A,]2 !5!!3!!1![^F,A,D]2 !5!!2!!1![A,D^F]2 !5!!3!!1![D^FA]2 | !5!!3!!1![G,B,D]2 !5!!3!!1![B,DG]2 !5!!2!!1![DGB]2 !5!!3!!1![GBd]2 |]
+
+X:39
+T:Ex. 4.4, parte 1
+N:Tríades menores nos 12 tons: fundamental, 1ª inversão, 2ª inversão, fundamental uma oitava acima.
+N:id s_trimenor_0
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Cm"!1!!3!!5![C_EG]2 !1!!2!!5![_EGc]2 !1!!3!!5![Gc_e]2 !1!!3!!5![c_eg]2 | "Fm"!1!!3!!5![F_Ac]2 !1!!2!!5![_Acf]2 !1!!3!!5![cf_a]2 !1!!3!!5![f_ac']2 | "Bbm"!1!!3!!5![_B,_DF]2 !1!!2!!5![_DF_B]2 !1!!3!!5![F_B_d]2 !1!!3!!5![_B_df]2 |]
+V:2 clef=bass name="Mão esquerda"
+!5!!3!!1![C,_E,G,]2 !5!!3!!1![_E,G,C]2 !5!!2!!1![G,C_E]2 !5!!3!!1![C_EG]2 | !5!!3!!1![F,_A,C]2 !5!!3!!1![_A,CF]2 !5!!2!!1![CF_A]2 !5!!3!!1![F_Ac]2 | !5!!3!!1![_B,,_D,F,]2 !5!!3!!1![_D,F,_B,]2 !5!!2!!1![F,_B,_D]2 !5!!3!!1![_B,_DF]2 |]
+
+X:40
+T:Ex. 4.4, parte 2
+N:Tríades menores nos 12 tons: fundamental, 1ª inversão, 2ª inversão, fundamental uma oitava acima.
+N:id s_trimenor_3
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Ebm"!1!!3!!5![_E_G_B]2 !1!!2!!5![_G_B_e]2 !1!!3!!5![_B_e_g]2 !1!!3!!5![_e_g_b]2 | "G#m"!1!!3!!5![^GB^d]2 !1!!2!!5![B^d^g]2 !1!!3!!5![^d^gb]2 !1!!3!!5![^gb^d']2 | "C#m"!1!!3!!5![^CE^G]2 !1!!2!!5![E^G^c]2 !1!!3!!5![^G^ce]2 !1!!3!!5![^ce^g]2 |]
+V:2 clef=bass name="Mão esquerda"
+!5!!3!!1![_E,_G,_B,]2 !5!!3!!1![_G,_B,_E]2 !5!!2!!1![_B,_E_G]2 !5!!3!!1![_E_G_B]2 | !5!!3!!1![^G,B,^D]2 !5!!3!!1![B,^D^G]2 !5!!2!!1![^D^GB]2 !5!!3!!1![^GB^d]2 | !5!!3!!1![^C,E,^G,]2 !5!!3!!1![E,^G,^C]2 !5!!2!!1![^G,^CE]2 !5!!3!!1![^CE^G]2 |]
+
+X:41
+T:Ex. 4.4, parte 3
+N:Tríades menores nos 12 tons: fundamental, 1ª inversão, 2ª inversão, fundamental uma oitava acima.
+N:id s_trimenor_6
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"F#m"!1!!3!!5![^FA^c]2 !1!!2!!5![A^c^f]2 !1!!3!!5![^c^fa]2 !1!!3!!5![^fa^c']2 | "Bm"!1!!3!!5![B,D^F]2 !1!!2!!5![D^FB]2 !1!!3!!5![^FBd]2 !1!!3!!5![Bd^f]2 | "Em"!1!!3!!5![EGB]2 !1!!2!!5![GBe]2 !1!!3!!5![Beg]2 !1!!3!!5![egb]2 |]
+V:2 clef=bass name="Mão esquerda"
+!5!!3!!1![^F,A,^C]2 !5!!3!!1![A,^C^F]2 !5!!2!!1![^C^FA]2 !5!!3!!1![^FA^c]2 | !5!!3!!1![B,,D,^F,]2 !5!!3!!1![D,^F,B,]2 !5!!2!!1![^F,B,D]2 !5!!3!!1![B,D^F]2 | !5!!3!!1![E,G,B,]2 !5!!3!!1![G,B,E]2 !5!!2!!1![B,EG]2 !5!!3!!1![EGB]2 |]
+
+X:42
+T:Ex. 4.4, parte 4
+N:Tríades menores nos 12 tons: fundamental, 1ª inversão, 2ª inversão, fundamental uma oitava acima.
+N:id s_trimenor_9
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Am"!1!!3!!5![A,CE]2 !1!!2!!5![CEA]2 !1!!3!!5![EAc]2 !1!!3!!5![Ace]2 | "Dm"!1!!3!!5![DFA]2 !1!!2!!5![FAd]2 !1!!3!!5![Adf]2 !1!!3!!5![dfa]2 | "Gm"!1!!3!!5![G_Bd]2 !1!!2!!5![_Bdg]2 !1!!3!!5![dg_b]2 !1!!3!!5![g_bd']2 |]
+V:2 clef=bass name="Mão esquerda"
+!5!!3!!1![A,,C,E,]2 !5!!3!!1![C,E,A,]2 !5!!2!!1![E,A,C]2 !5!!3!!1![A,CE]2 | !5!!3!!1![D,F,A,]2 !5!!3!!1![F,A,D]2 !5!!2!!1![A,DF]2 !5!!3!!1![DFA]2 | !5!!3!!1![G,_B,D]2 !5!!3!!1![_B,DG]2 !5!!2!!1![DG_B]2 !5!!3!!1![G_Bd]2 |]
+
+X:43
+T:Ex. 4.5
+N:Tudo em posição fundamental: a mão pula, o som pula.
+N:id c4c
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"C"[CEG]8 | "F"[FAc]8 | "G"[GBd]8 | "C"[CEG]8 |]
+V:2 clef=bass name="Mão esquerda"
+C,8 | F,8 | G,8 | C,8 |]
+
+X:44
+T:Ex. 4.6
+N:Com inversões: a mão quase não sai do lugar. Isso é condução de vozes.
+N:id c4d
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"C"[CEG]8 | "F"[CFA]8 | "G"[B,DG]8 | "C"[CEG]8 |]
+V:2 clef=bass name="Mão esquerda"
+C,8 | F,,8 | G,,8 | C,8 |]
+
+X:45
+T:Ex. 4.7
+N:Campo harmônico de dó maior, em tríades.
+N:id c4e
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"C"[CEG]8 | "Dm"[DFA]8 | "Em"[EGB]8 | "F"[FAc]8 | "G"[GBd]8 | "Am"[Ace]8 | "Bdim"[Bdf]8 |]
+w: I | ii | iii | IV | V | vi | vii°
+
+X:46
+T:Ex. 4.8
+N:Estudo de tríades. A esquerda faz o baixo, a direita conduz as vozes.
+N:id c4f
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"C"[CEG]4 [CEG]4 | "Am"[CEA]4 [CEA]4 | "F"[CFA]4 [CFA]4 | "G"[B,DG]4 [B,DG]4 |
+V:2 clef=bass name="Mão esquerda"
+C,8 | A,,8 | F,,8 | G,,8 |
+V:1
+"C"[CEG]2 z2 [CEG]2 z2 | "Am"[CEA]2 z2 [CEA]2 z2 | "Dm"[DFA]4 "G"[B,DG]4 | "C"[CEG]8 |]
+V:2
+C,4 G,,4 | A,,4 E,4 | D,4 G,,4 | C,8 |]
+
+X:47
+T:Ex. 4.9
+N:O mesmo estudo em fá. Compare: os números não mudaram (I, vi, IV, V, ii).
+N:id c4g
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"F"[A,CF]4 [A,CF]4 | "Dm"[A,DF]4 [A,DF]4 | "Bb"[B,DF]4 [B,DF]4 | "C"[G,CE]4 [G,CE]4 |
+V:2 clef=bass name="Mão esquerda"
+F,,8 | D,8 | B,,8 | C,8 |
+V:1
+"F"[A,CF]2 z2 [A,CF]2 z2 | "Dm"[A,DF]2 z2 [A,DF]2 z2 | "Gm"[B,DG]4 "C"[G,CE]4 | "F"[A,CF]8 |]
+V:2
+F,,4 C,4 | D,4 A,,4 | G,,4 C,4 | F,,8 |]

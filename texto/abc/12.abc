@@ -1,0 +1,380 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 12
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:179
+T:Ex. 12.1
+N:Blues básico em fá com shells. Decore: é a forma que se chama em toda jam.
+N:id c12a
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+K:F
+"F7"[F,,_E,]8 | "Bb7"[B,,D,]8 | "F7"[F,,_E,]8 | [F,,_E,]8 |
+"Bb7"[B,,D,]8 | [B,,D,]8 | "F7"[F,,_E,]8 | [F,,_E,]8 |
+"C7"[C,E,]8 | "Bb7"[B,,D,]8 | "F7"[F,,_E,]8 | "C7"[C,E,]8 |]
+
+X:180
+T:Ex. 12.2
+N:Blues de jazz em fá, com voicing de duas mãos.
+N:id c12b
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"F7"[A,_EG]8 | "Bb7"[_A,DG]8 | "F7"[A,_EG]8 | "Cm7"[B,_EG]4 "F7"[A,_EG]4 |
+V:2 clef=bass name="Mão esquerda"
+F,,8 | B,,8 | F,,8 | C,4 F,,4 |
+V:1
+"Bb7"[_A,DG]8 | "Bdim7"[_A,DF]8 | "F7"[A,_EG]8 | "Am7b5"[G,C_E]4 "D7(b9)"[^F,C_E]4 |
+V:2
+B,,8 | =B,,8 | F,,8 | A,,4 D,4 |
+V:1
+"Gm7"[F,B,D]8 | "C7"[E,B,D]8 | "F7"[A,_EG]4 "D7(b9)"[^F,C_E]4 | "Gm7"[F,B,D]4 "C7"[E,B,D]4 |]
+V:2
+G,,8 | C,8 | F,,4 D,4 | G,,4 C,4 |]
+
+X:181
+T:Ex. 12.3
+N:Escala de blues de fá. Um dedilhado possível para a direita.
+N:id c12c
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:F
+"F7"!1!F!2!_A!3!B!4!=B !1!c!2!_e !3!f2 | f_ec=B _B_A F2 | z _A B=B c_A F2 |]
+w: 1 b3 4 b5 5 b7 1 | 1 b7 5 b5 4 b3 1 | b3 4 b5 5 b3 1
+
+X:182
+T:Ex. 12.4, Dó
+N:Escalas de blues nos 12 tons, subindo e descendo.
+N:id s_c12d_C
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"C7"C_EF_G =G_Bc_B | G_GF_E C4 |]
+
+X:183
+T:Ex. 12.4, Fá
+N:Escalas de blues nos 12 tons, subindo e descendo.
+N:id s_c12d_F
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"F7"F_A_B_c =c_ef_e | c_c_B_A F4 |]
+
+X:184
+T:Ex. 12.4, Si♭
+N:Escalas de blues nos 12 tons, subindo e descendo.
+N:id s_c12d_Bb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Bb7"_B,_D_E_F =F_A_B_A | F_F_E_D _B,4 |]
+
+X:185
+T:Ex. 12.4, Mi♭
+N:Escalas de blues nos 12 tons, subindo e descendo.
+N:id s_c12d_Eb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Eb7"_E_G_A=A _B_d_e_d | _BA_A_G _E4 |]
+
+X:186
+T:Ex. 12.4, Sol♯
+N:Escalas de blues nos 12 tons, subindo e descendo.
+N:id s_c12d_Gs
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"G#7"^GB^cd ^d^f^g^f | ^d=d^cB ^G4 |]
+
+X:187
+T:Ex. 12.4, Dó♯
+N:Escalas de blues nos 12 tons, subindo e descendo.
+N:id s_c12d_Cs
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"C#7"^CE^FG ^GB^cB | ^G=G^FE ^C4 |]
+
+X:188
+T:Ex. 12.4, Fá♯
+N:Escalas de blues nos 12 tons, subindo e descendo.
+N:id s_c12d_Fs
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"F#7"^FABc ^ce^fe | ^c=cBA ^F4 |]
+
+X:189
+T:Ex. 12.4, Si
+N:Escalas de blues nos 12 tons, subindo e descendo.
+N:id s_c12d_B
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"B7"B,DEF ^FABA | ^F=FED B,4 |]
+
+X:190
+T:Ex. 12.4, Mi
+N:Escalas de blues nos 12 tons, subindo e descendo.
+N:id s_c12d_E
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"E7"EGA_B =Bded | B_BAG E4 |]
+
+X:191
+T:Ex. 12.4, Lá
+N:Escalas de blues nos 12 tons, subindo e descendo.
+N:id s_c12d_A
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"A7"A,CD_E =EGAG | E_EDC A,4 |]
+
+X:192
+T:Ex. 12.4, Ré
+N:Escalas de blues nos 12 tons, subindo e descendo.
+N:id s_c12d_D
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"D7"DFG_A =Acdc | A_AGF D4 |]
+
+X:193
+T:Ex. 12.4, Sol
+N:Escalas de blues nos 12 tons, subindo e descendo.
+N:id s_c12d_G
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"G7"G_Bc_d =dfgf | d_dc_B G4 |]
+
+X:194
+T:Ex. 12.5
+N:O escorregão (crushed note): dedo 2 ou 3 desliza da preta para a branca.
+N:id c12e
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"F7"{/_A2}=A2 c{/_A}!>!=A z F3 | {/_A3}=Acdc {/_A}=A2 F2 | "Bb7"Bdfd _A2 B2 | "F7"{/_A2}=AFCF- F4 |]
+V:2 clef=bass name="Mão esquerda"
+[F,,_E,]8 | [F,,_E,]8 | [B,,D,]8 | [F,,_E,]8 |]
+
+X:195
+T:Ex. 12.6, Dó
+N:Escala de blues maior em seis tons.
+N:id s_c12f_C
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"C7"CD_E=E GAcA | GE_ED C4 |]
+
+X:196
+T:Ex. 12.6, Fá
+N:Escala de blues maior em seis tons.
+N:id s_c12f_F
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"F7"FG_A=A cdfd | cA_AG F4 |]
+
+X:197
+T:Ex. 12.6, Si♭
+N:Escala de blues maior em seis tons.
+N:id s_c12f_Bb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Bb7"_B,C_D=D FG_BG | FD_DC _B,4 |]
+
+X:198
+T:Ex. 12.6, Mi♭
+N:Escala de blues maior em seis tons.
+N:id s_c12f_Eb
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Eb7"_EF_G=G _Bc_ec | _BG_GF _E4 |]
+
+X:199
+T:Ex. 12.6, Lá♭
+N:Escala de blues maior em seis tons.
+N:id s_c12f_Ab
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Ab7"_A_B_c=c _ef_af | _ec_c_B _A4 |]
+
+X:200
+T:Ex. 12.6, Ré♭
+N:Escala de blues maior em seis tons.
+N:id s_c12f_Db
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=92
+K:C
+"Db7"_D_E_F=F _A_B_d_B | _AF_F_E _D4 |]
+
+X:201
+T:Ex. 12.7
+N:Um chorus com três notas, em pergunta e resposta.
+N:id c12g
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"F7"z F _AB- B2 _AF | "Bb7"z8 | "F7"z F _AB- B2 F2 | z8 |
+V:2 clef=bass name="Mão esquerda"
+[F,,_E,]8 | [B,,D,]8 | [F,,_E,]8 | [F,,_E,]8 |
+V:1
+"Bb7"z F _AB- B2 _AF | z8 | "F7"z B _AF- F4 | z8 |
+V:2
+[B,,D,]8 | [B,,D,]8 | [F,,_E,]8 | [F,,_E,]8 |
+V:1
+"C7"B2 _AF z B _AF | "Bb7"z2 _AB z _A F2 | "F7"!^!F2 z2 z4 | z8 |]
+V:2
+[C,E,]8 | [B,,D,]8 | [F,,_E,]8 | [F,,_E,]8 |]
+
+X:202
+T:Ex. 12.8
+N:Um chorus que "canta as mudanças".
+N:id c12h
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"F7"Ac_ec A2 F2 | "Bb7"dB_AF D2 z2 | "F7"z A c_e dcAG | "Cm7"BG_EG "F7"Ac _e2 |
+V:2 clef=bass name="Mão esquerda"
+[F,,_E,]8 | [B,,D,]8 | [F,,_E,]8 | [C,B,]4 [F,,_E,]4 |
+V:1
+"Bb7"dfdB _A2 F2 | "Bdim7"DF_A=B d2 =B2 | "F7"cAFA G2 F2 | "Am7b5"_EGBA "D7(b9)"^FAc_e |
+V:2
+[B,,D,]8 | [=B,,_A,]8 | [F,,_E,]8 | [A,,G,]4 [D,^F,]4 |
+V:1
+"Gm7"dBGB A2 G2 | "C7"EGBd c2 B2 | "F7"Ac F2 "D7"^FA c2 | "Gm7"BGDF "C7"!^!E2 z2 |]
+V:2
+[G,,F,]8 | [C,E,]8 | [F,,_E,]4 [D,^F,]4 | [G,,F,]4 [C,E,]4 |]
+
+X:203
+T:Ex. 12.9
+N:"Pão na Chapa", tema original de blues em riff.
+N:id c12i
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+|: "F7"!f!z2 c!>!A z F _A=A | "Bb7"z2 c!>!_A z F _AB | "F7"z2 c!>!A z F _A=A | !^!F2 z2 z4 |
+V:2 clef=bass name="Mão esquerda"
+|: [F,,_E,]8 | [B,,D,]8 | [F,,_E,]8 | [F,,_E,]8 |
+V:1
+"Bb7"!mf!z2 c!>!_A z F _AB | z2 c!>!_A z F _AB | "F7"z2 c!>!A z F _A=A | "D7(b9)"^F3 A c2 _e2 |
+V:2
+[B,,D,]8 | [B,,D,]8 | [F,,_E,]8 | [D,^F,]8 |
+V:1
+"Gm7"!f!dB z G B2 d2 | "C7"cB z G E2 G2 | "F7"FA z !>!c "D7"z4 | "Gm7"z2 DF "C7"!^!E2 z2 :|
+V:2
+[G,,F,]8 | [C,E,]8 | [F,,_E,]4 [D,^F,]4 | [G,,F,]4 [C,E,]4 :|
+
+X:204
+T:Ex. 12.10
+N:Shuffle: quinta e sexta em semínimas ou colcheias com swing.
+N:id c12j
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Shuffle" 1/4=108
+K:C
+"C7"[C,G,][C,G,][C,A,][C,A,] [C,G,][C,G,][C,A,][C,A,] | [C,G,][C,G,][C,A,][C,A,] [C,G,][C,G,][C,A,][C,A,] | "F7"[F,,C,][F,,C,][F,,D,][F,,D,] [F,,C,][F,,C,][F,,D,][F,,D,] | [F,,C,][F,,C,][F,,D,][F,,D,] [F,,C,][F,,C,][F,,D,][F,,D,] |]
+
+X:205
+T:Ex. 12.11
+N:Boogie: arpejo com sexta e sétima.
+N:id c12k
+M:4/4
+L:1/8
+Q:"Boogie-woogie" 1/4=132
+K:C
+"C7"C,,2 E,,2 G,,2 A,,2 | _B,,2 A,,2 G,,2 E,,2 | "F7"F,,2 A,,2 C,2 D,2 | _E,2 D,2 C,2 A,,2 |]
+
+X:206
+T:Ex. 12.12
+N:Blues em dó menor com uma melodia possível.
+N:id c12l
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing lento" 1/4=76
+%%score {1 | 2}
+K:Cm
+V:1 clef=treble name="Mão direita"
+"Cm7"z G Bc- c4 | "Fm7"z A ce- e4 | "Cm7"z G Bc ecBG | C6 z2 |
+V:2 clef=bass name="Mão esquerda"
+[C,B,]8 | [F,A,]8 | [C,B,]8 | [C,B,]8 |
+V:1
+"Fm7"z A ce fecA | F4 z4 | "Cm7"z E GB c2 B2 | G6 z2 |
+V:2
+[F,A,]8 | [F,A,]8 | [C,B,]8 | [C,B,]8 |
+V:1
+"Ab7"_G2 Ac e2 c2 | "G7(b9)"=BAFD G4 | "Cm7"CEGB- B2 G2 | "G7(b9)"z D FA !^!G2 z2 |]
+V:2
+[A,,_G,]8 | [G,,F,]8 | [C,E,]8 | [G,,F,]8 |]

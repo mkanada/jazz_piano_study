@@ -1,0 +1,97 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 8
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:79
+T:Ex. 8.1
+N:Ragtime: baixo no 1 e 3, acorde no 2 e 4, direita sincopada.
+N:id c8a
+M:4/4
+L:1/8
+Q:"Ragtime, colcheias iguais" 1/4=76
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"C"ec e2 ge c2 | "A7"^cA ^c2 e^c A2 | "D7"^FA d2 cA ^F2 | "G7"GBdf- f4 |]
+V:2 clef=bass name="Mão esquerda"
+C,2 [E,G,C]2 G,,2 [E,G,C]2 | A,,2 [E,G,^C]2 E,,2 [E,G,^C]2 | D,2 [^F,A,C]2 A,,2 [^F,A,C]2 | G,,2 [F,G,B,]2 D,2 [F,G,B,]2 |]
+
+X:80
+T:Ex. 8.2
+N:Stride: saltos maiores na esquerda, direita em oitavas, terças e tercinas.
+N:id c8b
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Stride, com swing" 1/4=96
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"C6"[Ge]2 (3[Ge][Af][Ge] [Cc]2 E2 | "A7"[G^c]2 (3[A^c][Bd][A^c] G4 | "D7"[^Fd]2 (3[^Fd][Ge][^Fd] A2 c2 | "G7"Bdfd g4 |]
+V:2 clef=bass name="Mão esquerda"
+[C,,C,]2 [E,A,C]2 G,,2 [E,A,C]2 | A,,2 [E,G,^C]2 E,,2 [E,G,^C]2 | [D,,D,]2 [^F,A,C]2 A,,2 [^F,A,C]2 | G,,2 [F,G,B,]2 D,,2 [F,G,B,]2 |]
+
+X:81
+T:Ex. 8.3
+N:Swing à maneira econômica: poucas notas, muito espaço.
+N:id c8c
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"C6"z4 z g !^!e2 | "A7"z8 | "D7"z2 d!>!^f z a !^!^f2 | "G7"z4 z2 (3dfg |]
+V:2 clef=bass name="Mão esquerda"
+[E,A,C]2 [E,A,C]2 [E,A,C]2 [E,A,C]2 | [E,G,^C]2 [E,G,^C]2 [E,G,^C]2 [E,G,^C]2 | [^F,A,C]2 [^F,A,C]2 [^F,A,C]2 [^F,A,C]2 | [F,G,B,]2 [F,G,B,]2 [F,G,B,]2 [F,G,B,]2 |]
+
+X:82
+T:Ex. 8.4
+N:Bebop: linha contínua na direita, shells na esquerda.
+N:id c8d
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Bebop, rápido, com swing" 1/4=176
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Cmaj7"z G Bd cBAG | "A7(b9)"_BAGE ^CEG_B | "D7"A^FDE ^FAce | "G7(b9)"dB_AG FD !^!B,2 |]
+V:2 clef=bass name="Mão esquerda"
+[C,B,]6 z2 | [A,,G,]4 z4 | [D,C]6 z2 | [G,,F,]4 z4 |]
+
+X:83
+T:Ex. 8.5
+N:Trio moderno: esquerda sem fundamental, contracantando com a direita.
+N:id c8e
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Trio moderno, com swing" 1/4=116
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Cmaj7"z2 e2 dB G2 | "A7alt"z _B c_e f4 | "Dm7"z2 ec A2 G2 | "G7(13)"AB e2- e4 |]
+V:2 clef=bass name="Mão esquerda"
+[E,G,B,D]6 [E,G,B,D]2 | !arpeggio![^C,G,=CF]6 z2 | [F,A,CE]6 [F,A,CE]2 | [F,A,B,E]8 |]
+
+X:84
+T:Ex. 8.6
+N:Modal: um acorde só, quartas paralelas, quinta no grave.
+N:id c8f
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Modal, com swing" 1/4=126
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"A2 cd- d4 | GAcd fd c2 | A4 z G Ac | d8 |]
+V:2 clef=bass name="Mão esquerda"
+[D,,A,,]4 [D,G,C]3 [E,-A,-D-] | [E,A,D]8 | [D,,A,,]4 [F,B,E]3 [E,-A,-D-] | [E,A,D]8 |]

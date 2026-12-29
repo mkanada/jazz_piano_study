@@ -1,0 +1,224 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 29
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:483
+T:Ex. 29.1
+N:"When the Saints Go Marching In" (tradicional), arranjo em dois choruses.
+N:id c29a
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing, 126" 1/4=126
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+!1!F2 A2 B2 | [P:A]"F6"!mf!c8 | z2 F2 A2 B2 | c8 | z2 F2 A2 B2 |
+V:2 clef=bass name="Mão esquerda"
+z6 | !5!!1![F,,D,]4 !2!C,4 | [F,,D,]4 C,4 | [F,,D,]4 C,4 | [F,,D,]4 C,4 |
+V:1
+!5!c4 A4 | "Dm7"F4 A4 | "G7"G8 | "C7"z2 A2 A2 G2 |
+V:2
+[F,,D,]4 !1!E,4 | D,4 A,,4 | [G,,F,]4 !2!D,4 | !2!C,4 G,,4 |
+V:1
+"F6"!<(!!1!F6 F2 | "F7"A4 c4 | "Bb6"c2 B6 | "Bbm6"z4 !3!A2 B2 |
+V:2
+[F,,D,]4 C,4 | [F,,_E,]4 !3!A,,4 | [B,,G,]4 !3!D,4 | [B,,G,]4 !4!_D,4 |
+V:1
+"F6"!<)!!f!!5!c4 A4 | "Gm7"F4 "C7"G4 | "F6"!>(!F8 | "C7"!>)!z2 F2 !2!A2 B2 |
+V:2
+[C,A,]4 !5!F,,4 | [G,,F,]4 [C,B,]4 | [F,,D,]4 C,4 | [C,B,]4 !5!G,,4 |
+V:1
+[P:B]"F6"!mf!!4!cAcd- d2 c2 | z !1!F {/!2!_A}=AB !4!=B c3 | "F6"!2!cdfd- d2 c2 | "F7"z !1!F AB =B2 !5!d2 |
+V:2
+!5!F,,2 A,,2 C,2 A,,2 | F,,2 G,,2 A,,2 !2!C,2 | !1!F,2 !2!D,2 C,2 !4!A,,2 | !5!F,,2 !4!A,,2 !2!_E,2 !1!=E,2 |
+V:1
+"Bb6"!5!dc z !3!A B2 G2 | "Bdim7"F_A=B!4!d !5!f2 !4!d2 | "F6"c!2!AG!3!A "D7(b9)"!2!^F!3!A!4!c!5!_e | "Gm7"dB!1!A!2!G "C7"!1!E!2!GBA |
+V:2
+B,,2 D,2 !1!F,2 !4!B,,2 | !3!=B,,2 !2!D,2 !1!F,2 !2!_A,2 | !1!A,2 !2!F,2 !1!D,2 !5!^F,,2 | G,,2 B,,2 C,2 !5!E,,2 |
+V:1
+"F7"!f!!1!F3 A- A2 !3!c2 | _edcA !1!F2 A2 | "Bb7"dB z _A- _A2 !1!F2 | "Bdim7"!5!d!4!=B_A!2!F !1!D2 !2!F2 |
+V:2
+F,,2 A,,2 !1!C,2 !2!_E,2 | F,2 _E,2 !3!C,2 A,,2 | B,,2 D,2 F,2 B,,2 | =B,,2 D,2 _A,,2 =B,,2 |
+V:1
+"F6"!4!c2 Ac "D7(b9)"_e!4!cA!2!^F | "Gm7"!1!GBd!4!B "C7"!3!G!2!ED!2!E | "F6"!<(!!^!!1!F2 z !4!c !^!d2 z2 | !^!!1!!2!!5![FAd]2 z2 !<)!z4 |]
+V:2
+C,2 A,,2 D,2 ^F,,2 | G,,2 B,,2 C,2 E,,2 | F,,2 !1!C,2 !4!F,,2 z2 | !^![F,,C,]2 z2 z4 |]
+
+X:484
+T:Ex. 29.2
+N:"Blues do Fim da Tarde", original.
+N:id c29b
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Shuffle lento, 84" 1/4=84
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+[P:Tema]"C7"!mp!z !4!G {/_E}=EG A2 G2- | "F7"G2 _E!1!C- C4 | "C7"z !4!G {/_E}=E!3!G _B2 A2 | G4 z4 |
+V:2 clef=bass name="Mão esquerda"
+!5!!1![C,_B,]4 !5!G,,4 | [F,,_E,]4 !2!C,4 | [C,_B,]4 G,,4 | [C,_B,]4 !5!_B,,4 |
+V:1
+"F7"z !3!A {/^G}!2!A!3!c _e2 d2 | "F#dim7"c!1!A!3!^F_E- _E4 | "C7"z G {/_E}=EG !5!c2 !3!_B2 | "A7(b9)"A2 !1!G!3!E !2!^C4 |
+V:2
+[A,,_E,]4 !5!F,,4 | [^F,,_E,]4 !3!A,,4 | [C,_B,]4 G,,4 | [A,,G,]4 !3!^C,4 |
+V:1
+"Dm7"!mf!!1!F!2!AcA d2 c2 | "G7"BA!1!G!3!F !2!D2 !3!F2 | "C7"{/_E2}=EG z c "A7(b9)"_B!1!G=E!2!^C | "Dm7"!1!D!2!FAF "G7"!^!G2 z2 |
+V:2
+[D,C]4 !5!A,,4 | [G,,F,]4 !3!B,,4 | [C,_B,]4 [A,,G,]4 | [D,C]4 [G,,F,]4 |
+V:1
+[P:Solo]"C7"!mf!z2 !3!!5![gc']2 (3!3!!5![g_b]!3!g!2!_e !1!c2 | (3"F7"_ef_e c2 z !1!A !2!c2 | "C7"{/!3!_e2}=e!2!c!1!GA c!3!AG!1!=E | "Gm7"z !2!_B !3!df "C7"e!3!c_B!1!G |
+V:2
+!4!C,2 E,2 !1!G,2 !2!_G,2 | !1!F,2 _E,2 !3!C,2 A,,2 | !2!C,2 _B,,2 G,,2 A,,2 | G,,2 !4!_B,,2 C,2 !2!E,2 |
+V:1
+"F7"!2!A!1!c!2!_ef _gf_e!1!c | "F#dim7"!2!A2 c_e z !2!^F !3!A!4!c | (3"C7"G!2!_Bc (3_e!4!c_B !2!G2 =E2 | "Em7b5"!2!G!3!_Bd_B "A7(b9)"^c_BGE |
+V:2
+F,2 _E,2 C,2 !4!A,,2 | !5!^F,,2 !4!A,,2 !3!C,2 !2!_E,2 | !1!E,2 !2!C,2 !4!G,,2 F,,2 | !5!E,,2 !2!G,,2 !1!A,,2 !4!^C,2 |
+V:1
+"Dm7"!f!!2!FEF!3!A c!5!edc | "G7(b9)"!2!_A!1!B!2!d!3!f _a2 !4!f2 | "C7"{/!>(!_e2}!4!=ec!1!G!2!=E "F7"!1!FAc_e | "C7"!>)!!^!c2 z !>!!1!!3!!5![E_Bd] !1!!2!!5![EAd]4 |]
+V:2
+D,2 !2!F,2 !1!A,2 !2!_A,2 | !1!G,2 F,2 !3!D,2 B,,2 | C,2 E,2 F,2 !2!^F,2 | !^!G,2 z2 [C,,G,,]4 |]
+
+X:485
+T:Ex. 29.3
+N:"Amazing Grace" (tradicional), arranjo gospel.
+N:id c29c
+M:3/4
+L:1/8
+Q:"Gospel, 76" 1/4=76
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+!1!C2 | "F"!p!!1!!2!!4![A,CF]4 !5!AF | "F7"!1!!2!!5![C_EA]4 !4!G2 | "Bb"!1!!3!!5![B,DF]4 !3!D2 | "F"!1!!2![A,C]4 !2!C2 |
+V:2 clef=bass name="Mão esquerda"
+z2 | !5!F,,2 !2!C,2 !1!E,2 | !2!_E,2 !3!C,2 A,,2 | !5!B,,2 !2!F,2 !1!B,2 | !5!A,,2 C,2 E,2 |
+V:1
+"Dm7"!<(!!1!!2!!4![A,CF]4 AF | "G7"!1!!3!!5![=B,FA]4 G2 | "C7sus4"!1!!4!!5![FBc]6 | "C7"!1!!4!!5![EBc]4 !3!A2 |
+V:2
+D,2 A,,2 C,2 | =B,,2 !5!G,,2 D,2 | !5!C,2 !2!G,2 !1!B,2 | !2!C,2 B,,2 G,,2 |
+V:1
+"F"!<)!!mf!!1!!3!!5![FAc]3 A cA | "F7"!1!!2!!4![C_EF]4 C2 | "Bb"!1!!3![B,D]3 !5!F FD | "F/C"[A,C]4 C2 |
+V:2
+!5!F,,2 C,2 !1!F,2 | _E,2 C,2 A,,2 | B,,2 D,2 F,2 | !5!C,2 F,2 !1!A,2 |
+V:1
+"F"!>(!!1!!2!!4![A,CF]4 "D7(b9)"AF | "Gm7"!1!!3!!5![B,FA]4 "C7"!1!!3!!5![B,EG]2 | "F"!1!!2!!4![A,CF]4 "Bb"!1!!3!!5![B,DF]2 | "F"!>)!!p![A,CF]6 |]
+V:2
+!5!F,,2 A,,2 !1!D,2 | !4!G,,2 !1!D,2 C,2 | !5!F,,2 C,2 B,,2 | !5!!1![F,,C,]6 |]
+
+X:486
+T:Ex. 29.4
+N:"The Entertainer" (Scott Joplin, 1902), primeira parte, simplificada.
+N:id c29d
+M:4/4
+L:1/8
+Q:"Não rápido, 88 a 120" 1/4=104
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+!1!D!2!^D | |: "C"!mf!!1!E !5!c2 !1!E "C7"c2 Ec- | "F"c4- "C6"c!2!cd!4!^d | "C"!1!!5![Ge]!3!cd[G-e-] "G7"[Ge]!3!B [Fd]2 | "C"!2!!5![E-c-]4 [Ec]2 D^D |
+V:2 clef=bass name="Mão esquerda"
+z2 | |: !5!C,2 !2!!1![E,G,]2 !5!_B,,2 [E,G,]2 | !5!A,,2 !2!!1![F,A,]2 !3!E,2 !2!!1![G,A,]2 | !5!G,,2 [E,G,]2 G,,2 !2!!1![F,G,]2 | C,2 [E,G,]2 G,,2 z2 |
+V:1
+"C"!1!E c2 E "C7"c2 Ec- | "F"c4- c2 !4!AG | "D7"^F!3!A!4!c!5!e- edc!2!A | "G7"!1!!3!!5![FBd]6 !1!D^D |
+V:2
+!5!C,2 [E,G,]2 _B,,2 [E,G,]2 | A,,2 [F,A,]2 !5!F,,2 [F,A,]2 | !5!D,2 !3!!2!!1![^F,A,C]2 A,,2 [^F,A,C]2 | G,,2 [F,G,]2 !5!A,,2 B,,2 |
+V:1
+"C"!p!!1!E c2 E "C7"c2 Ec- | "F"c4- "C6"ccd^d | "C"[Ge]cd[G-e-] "G7"[Ge]B [Fd]2 | "C"[E-c-]4 [Ec]2 !1!cd |
+V:2
+C,2 !2!!1![E,G,]2 _B,,2 [E,G,]2 | A,,2 [F,A,]2 E,2 [G,A,]2 | G,,2 [E,G,]2 G,,2 [F,G,]2 | C,2 [E,G,]2 G,,2 z2 |
+V:1
+"C"!f!!3!ecde- "C7"ecdc | "F"ecde- "Fm6"ecdc | "C"[Ge]cd[G-e-] "G7"[Ge]B [Fd]2 | "C"[Ec]6 z2 :|
+V:2
+C,2 [E,G,]2 _B,,2 [E,G,]2 | A,,2 [F,A,]2 !5!_A,,2 !2!!1![F,_A,]2 | !5!G,,2 [E,G,]2 G,,2 [F,G,]2 | !1!C,2 !2!G,,2 !5!C,,2 z2 :|
+
+X:487
+T:Ex. 29.5
+N:"Greensleeves" (tradicional inglesa), jazz waltz em mi menor.
+N:id c29e
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:3/4
+L:1/8
+Q:"Jazz waltz, 144, com swing" 1/4=144
+%%score {1 | 2}
+K:Em
+V:1 clef=treble name="Mão direita"
+!1!E2 | [P:A]"Em7"!p!!2!G4 A2 | "A7"B3 ^c B2 | "Dmaj7"A4 !2!F2 | "Bm7"!1!D3 E F2 |
+V:2 clef=bass name="Mão esquerda"
+z2 | !5!E,,2 z !5!!3!!1![G,B,D]3 | !5!A,,2 z !4!!2!!1![G,B,^C]3 | !5!D,,2 z !5!!3!!1![F,A,^C]3 | !5!B,,2 z !5!!3!!1![F,A,D]3 |
+V:1
+"Cmaj7"!5!G4 E2 | "Am7"E3 ^D E2 | "B7(b9)"F4 ^D2 | !1!B,4 !1!E2 |
+V:2
+!5!C,2 z !2!!1![G,B,]3 | A,,2 z !2!!1![G,C]3 | B,,2 .!2!!1![A,C]2 .[A,C]2 | !1!B,,2 !3!F,,2 ^D,,2 |
+V:1
+"Em7"!mp!!2!G4 A2 | "A7"B3 ^c B2 | "Dmaj7"A4 F2 | "Bm7"D3 E F2 |
+V:2
+!5!E,,2 z [G,B,D]3 | A,,2 z [G,B,^C]3 | D,,2 z [F,A,^C]3 | B,,2 z !2!!1![F,A,]3 |
+V:1
+"Cmaj7"!4!G3 F !1!E2 | "B7(b9)"!3!^D3 ^C !3!^D2 | "Em7"!1!E6 | "A7"E4 z2 |
+V:2
+C,2 z [G,B,]3 | B,,2 .[A,C]2 .[A,C]2 | E,,2 z !5!!2!!1![D,G,B,]3 | !5!A,,2 z !5!!2!!1![^C,G,B,]3 |
+V:1
+[P:B]"Gmaj7"!mf!!1!!2!!5![GBd]6 | !5!d3 ^c B2 | "Dmaj7"!2!!4![FA]4 !2!F2 | "Bm7"D3 E F2 |
+V:2
+!5!G,,2 .!2!!1![F,B,]2 .[F,B,]2 | G,,2 z [F,B,]3 | !5!D,2 .!1!^C2 .^C2 | !5!B,,2 z [F,A,]3 |
+V:1
+"Cmaj7"!3!!5![EG]4 !3!E2 | "Am7"E3 ^D E2 | "B7sus4"!3!!4![EF]4 !2!^D2 | "B7(b9)"B,6 |
+V:2
+C,2 .[G,B,]2 .!2!!1![G,B,]2 | A,,2 z [G,C]3 | B,,2 .!1!A,2 .A,2 | !1!B,,2 A,,2 !5!F,,2 |
+V:1
+"Gmaj7"!p!!1!!2!!5![GBd]6 | "Em7"d3 ^c B2 | "Dmaj7"[FA]4 F2 | "Bm7"D3 E F2 |
+V:2
+!5!G,,2 .[F,B,]2 .[F,B,]2 | !5!E,,2 z !3!!1![G,D]3 | D,2 .^C2 .^C2 | B,,2 z [F,A,]3 |
+V:1
+"Cmaj7"!>(!!4!G3 F E2 | "B7(b9)"^D3 ^C ^D2 | "Em7"E6 | "A7"!>)!!1!!4![B,E]4 z2 |]
+V:2
+C,2 z [G,B,]3 | B,,2 z [A,C]3 | E,,2 z !2!!1![D,G,]3 | !5!A,,2 !3!!1![^C,G,]4 |]
+
+X:488
+T:Ex. 29.6
+N:"Última Rodada", original para piano solo.
+N:id c29f
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing médio, 108" 1/4=108
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+|: [P:A]"Ebmaj7"!mf!!1!G3 B- B2 d2 | "C7(b9)"!4!_d!3!B z !2!G !1!=E2 !2!G2 | "Fm7"A3 !4!c- c2 !5!e2 | "Bb7"dc z !2!A !1!F2 !2!A2 |
+V:2 clef=bass name="Mão esquerda"
+|: !5!!1![E,D]3 [E,D] z4 | [C,B,]3 [C,B,] z4 | [F,E]3 [F,E] z4 | [B,,A,]3 [B,,A,] z4 |
+V:1
+"Gm7"!3!B!4!d!5!f!4!d "Gbdim7"c!1!=A!3!_G!2!E | "Fm7"!3!A2 c2 "E7"=B!3!^G ^F2 | [1 "Ebmaj7"G4 "C7"=E2 !4!B2 | "Fm7"AG!1!F!3!E "Bb7"!^!D2 z2 :|
+V:2
+[G,,F,]4 [_G,,E,]4 | [F,,E,]4 [=E,,D,]4 | [1 [E,,B,,]4 [C,B,]4 | [F,,E,]4 [B,,A,]4 :|
+V:1
+[2 "Ebmaj7"!3!E6 z2 | z !1!G !2!Bd !^!e2 z2 |
+V:2
+[2 !1!E,2 D,2 C,2 B,,2 | [E,,B,,]4 z4 |
+V:1
+[P:B]"Bbm7"!mp!!1!!2!!5![FA_d]3 !4!c- c2 A2 | "Eb7"!1!!2!!3![FGB]3 c _d2 B2 | "Abmaj7"!1!!2!!5![EGc]3 B- B2 G2 | !1!!3!!5![CEG]4 z !2!G AB |
+V:2
+!3!B,,2 !2!_D,2 !1!F,2 =E,2 | !1!E,2 _D,2 !3!B,,2 =A,,2 | !5!A,,2 C,2 !2!E,2 !1!G,2 | !2!A,2 !1!G,2 !2!E,2 !3!C,2 |
+V:1
+"Am7b5"!<(!!1!!2!!5![EGc]3 !3!B =A2 !1!G2 | "D7(b9)"!2!^F!3!=A!4!ce d2 c2 | "Gm7"B!3!dfd "C7(b9)"!3!_d!2!B!1!G!2!=E | "Fm7"!<)!!3!Acec "Bb7"d!2!A F2 |
+V:2
+=A,,2 C,2 E,2 !1!=E,2 | D,2 C,2 !4!=A,,2 !5!^F,,2 | G,,2 B,,2 !1!C,2 !2!=E,2 | F,2 E,2 B,,2 D,2 |
+V:1
+[P:A]"Ebmaj7"!f!!1!!3![DG]3 !2!!4![G-B-] [GB]2 !5!d2 | "C7(b9)"_dB z !1!!2![=EG] !1!=E2 G2 | "Fm7"!1!!3![EA]3 !2!!4![A-c-] [Ac]2 !5!e2 | "Bb7"dc z !1!!4![DA] !2!F2 A2 |
+V:2
+[E,B,]3 [E,B,] z4 | [C,B,]3 [C,B,] z4 | [F,,C,]3 [F,,C,] z4 | [B,,A,]3 [B,,A,] z4 |
+V:1
+"Gm7"!1!!2!!4![FBd]!4!dfd "Gbdim7"!1!!3!!5![E=Ac]!3!=A_G!1!E | "Fm7"!3!A2 c2 "E7"!3!!4![^G=B]^G !2!^F2 | "Gm7"!1!GBdf "C7alt"=e_dBA | "Fm7"A2 e2 "E7"d!1!=B!3!^G^F |
+V:2
+[G,,F,]4 [_G,,E,]4 | [F,,E,]4 [=E,,D,]4 | [G,,F,]4 [C,B,]4 | [F,,E,]4 [=E,,D,]4 |
+V:1
+"Eb6"!>(!!^!!1!!3!!5![Gce]2 z2 z !2!b c'e' | !>)!!1!!2!!5![FBg]8 |]
+V:2
+!^![E,,B,,]2 z2 z4 | [E,,B,,]8 |]

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+<work><work-title>Ex. 2.2</work-title></work>
+<movement-title>Clave de fá: do sol grave ao dó central.</movement-title>
+<identification><source>Piano Jazz do Zero, Ex. 2.2</source><miscellaneous><miscellaneous-field name="id">c2b</miscellaneous-field><miscellaneous-field name="aviso-1">Sem compasso: as barras só separam grupos.</miscellaneous-field></miscellaneous></identification>
+<part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list>
+<part id="P1">
+<measure number="1">
+<attributes><divisions>12</divisions><key><fifths>0</fifths><mode>major</mode></key><time print-object="no"><senza-misura/></time><staves>1</staves><clef number="1"><sign>F</sign><line>4</line></clef></attributes>
+<sound tempo="108"></sound>
+<note><pitch><step>G</step><octave>2</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>sol</text></lyric></note>
+<note><pitch><step>A</step><octave>2</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>lá</text></lyric></note>
+<note><pitch><step>B</step><octave>2</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>si</text></lyric></note>
+<note><pitch><step>C</step><octave>3</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>dó</text></lyric></note>
+<note><pitch><step>D</step><octave>3</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>ré</text></lyric></note>
+<note><pitch><step>E</step><octave>3</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>mi</text></lyric></note>
+<note><pitch><step>F</step><octave>3</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>fá</text></lyric></note>
+<note><pitch><step>G</step><octave>3</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>sol</text></lyric></note>
+<note><pitch><step>A</step><octave>3</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>lá</text></lyric></note>
+<note><pitch><step>B</step><octave>3</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>si</text></lyric></note>
+<note><pitch><step>C</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>dó</text></lyric></note>
+<barline location="right"><bar-style>light-heavy</bar-style></barline>
+</measure>
+</part>
+</score-partwise>

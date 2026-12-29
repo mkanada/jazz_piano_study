@@ -1,0 +1,96 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 13
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:207
+T:Ex. 13.1
+N:Lead sheet: os oito primeiros compassos de "Uma Página", tema original para este capítulo.
+N:id c13a
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing médio" 1/4=116
+K:F
+"F6"c4 A2 F2 | "D7"^F3 A- A4 | "Gm7"B4 G2 D2 | "C7"E3 G- G4 |
+"F6"c4 A2 F2 | "D7"^FAcd- d4 | "Gm7"BAGF "C7"E2 G2 | F6 z2 & "F6"x4 "C7"x4 |]
+
+X:208
+T:Ex. 13.2
+N:"Uma Página", versão 1.
+N:id c13b
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing médio" 1/4=116
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"F6"c4 A2 F2 | "D7"^F3 A- A4 | "Gm7"B4 G2 D2 | "C7"E3 G- G4 |
+V:2 clef=bass name="Mão esquerda"
+[F,,D,]8 | [D,C]8 | [G,,F,]8 | [C,B,]8 |
+V:1
+"F6"c4 A2 F2 | "D7"^FAcd- d4 | "Gm7"BAGF "C7"E2 G2 | "F6"F6 z2 |]
+V:2
+[F,,D,]8 | [D,C]8 | [G,,F,]4 [C,B,]4 | [F,,D,]8 |]
+
+X:209
+T:Ex. 13.3
+N:Versão 2. Só acrescente notas embaixo das melodias longas; nas curtas, deixe-as sozinhas.
+N:id c13c
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing médio" 1/4=116
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"F6"[DAc]4 A2 F2 | "D7"[C^F]3 [^F-A-] [^FA]4 | "Gm7"[DFB]4 G2 D2 | "C7"[B,E]3 [B,-E-G-] [B,EG]4 |
+V:2 clef=bass name="Mão esquerda"
+F,,4 C,4 | D,4 A,,4 | G,,4 D,4 | C,4 G,,4 |
+V:1
+"F6"[DAc]4 A2 F2 | "D7"^FAc[C-^F-d-] [C^Fd]4 | "Gm7"[DFB]AGF "C7"[B,E]2 G2 | "F6"[CDF]6 z2 |]
+V:2
+F,,4 C,4 | D,4 A,,4 | G,,4 C,4 | F,,6 z2 |]
+
+X:210
+T:Ex. 13.4
+N:Versão 3. A melodia foi deslocada no tempo; as alturas são as mesmas.
+N:id c13d
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing médio" 1/4=116
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"F6"z c3 AF z ^F- | "D7"^F A2 A z4 | "Gm7"z B2 G z D2 E- | "C7"E G3 z4 |
+V:2 clef=bass name="Mão esquerda"
+[F,,D,]4 z4 | z2 [D,C]2 z [D,C] z2 | [G,,F,]4 z4 | z3 [C,B,] z [C,B,]3 |
+V:1
+"F6"cc z A z F3 | "D7"^FAcd z2 cB- | "Gm7"BAGF "C7"EG z F- | "F6"F2 z2 z4 |]
+V:2
+[F,,D,]4 z4 | z4 [D,C]2 z2 | [G,,F,]4 [C,B,]4 | z2 [F,,D,][C,A,] [F,D]4 |]
+
+X:211
+T:Ex. 13.5
+N:"Uma Página" em mi♭. Tente chegar aqui sozinho antes de olhar.
+N:id c13e
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing médio" 1/4=116
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+"Eb6"B4 G2 E2 | "C7"=E3 G- G4 | "Fm7"A4 F2 C2 | "Bb7"D3 F- F4 |
+V:2 clef=bass name="Mão esquerda"
+[E,C]8 | [C,B,]8 | [F,A,]8 | [B,,A,]8 |
+V:1
+"Eb6"B4 G2 E2 | "C7"=EGBc- c4 | "Fm7"AGFE "Bb7"D2 F2 | "Eb6"E6 z2 |]
+V:2
+[E,C]8 | [C,B,]8 | [F,A,]4 [B,,A,]4 | [E,C]8 |]

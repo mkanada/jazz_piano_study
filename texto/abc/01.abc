@@ -1,0 +1,56 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 1
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:1
+T:Ex. 1.1
+N:Cinco dedos, mão direita. Os números são os dedos.
+N:id c1a
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+!1!C2 !2!D2 !3!E2 !4!F2 | !5!G4 G4 | !5!G2 !4!F2 !3!E2 !2!D2 | !1!C8 |]
+
+X:2
+T:Ex. 1.2
+N:Cinco dedos, mão esquerda. O mínimo começa no dó abaixo do central.
+N:id c1b
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+!5!C,2 !4!D,2 !3!E,2 !2!F,2 | !1!G,4 G,4 | !1!G,2 !2!F,2 !3!E,2 !4!D,2 | !5!C,8 |]
+
+X:3
+T:Ex. 1.3
+N:Mãos juntas em movimento contrário. Os mesmos dedos ao mesmo tempo: é mais fácil do que parece.
+N:id c1c
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+!1!c2 !2!d2 !3!e2 !4!f2 | !5!g8 | g2 f2 e2 d2 | c8 |]
+V:2 clef=bass name="Mão esquerda"
+!1!C2 !2!B,2 !3!A,2 !4!G,2 | !5!F,8 | F,2 G,2 A,2 B,2 | C8 |]
+
+X:4
+T:Ex. 1.4
+N:Mãos juntas em movimento paralelo. Os dedos agora são diferentes: vá devagar.
+N:id c1d
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+!1!C2 !2!D2 !3!E2 !4!F2 | !5!G8 | G2 F2 E2 D2 | C8 |]
+V:2 clef=bass name="Mão esquerda"
+!5!C,2 !4!D,2 !3!E,2 !2!F,2 | !1!G,8 | G,2 F,2 E,2 D,2 | C,8 |]

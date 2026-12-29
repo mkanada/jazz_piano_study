@@ -1,0 +1,273 @@
+%abc-2.1
+%%encoding utf-8
+% Piano Jazz do Zero, capítulo 19
+%
+% Como ler: V:1 é a mão direita (clave de sol), V:2 a esquerda (clave de fá). As cifras vão entre aspas, em inglês: "Dm7", "G7(b9)".
+% Todo acidente que difere da armadura está escrito na própria nota, mesmo que se repita no compasso.
+% !1! a !5! são dedos (em acordes, do grave ao agudo). A linha w: traz graus ou rótulos impressos sob as notas; * = nota sem rótulo.
+% Depois de &, uma voz de pausas invisíveis (x) só carrega cifras que mudam no meio de uma nota longa.
+
+X:343
+T:Ex. 19.1
+N:Quatro ritmos básicos, dois compassos cada: (1) Charleston; (2) Charleston invertido, no "1 e" e no 3; (3) "2 e" e "4 e", à maneira de Red Garland; (4) semínimas leves, à maneira do violão de Freddie Green.
+N:id c19a
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+N:As notas em si4 com !style=rhythm! (cabeça em barra) são só ritmo, sem altura definida.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+K:C
+"Dm7"!style=rhythm!B3 !style=rhythm!B z4 | "G7"!style=rhythm!B3 !style=rhythm!B z4 |
+"Dm7"z !style=rhythm!B3 !style=rhythm!B2 z2 | "G7"z !style=rhythm!B3 !style=rhythm!B2 z2 |
+"Dm7"z3 !style=rhythm!B z3 !style=rhythm!B | "G7"z3 !style=rhythm!B z3 !style=rhythm!B |
+"Dm7".!style=rhythm!B2 .!style=rhythm!B2 .!style=rhythm!B2 .!style=rhythm!B2 | "G7".!style=rhythm!B2 .!style=rhythm!B2 .!style=rhythm!B2 .!style=rhythm!B2 |]
+
+X:344
+T:Ex. 19.2
+N:Quatro ritmos de dois compassos: (5) Charleston deslocado; (6) pergunta e resposta; (7) antecipações; (8) longo e curto.
+N:id c19b
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+N:As notas em si4 com !style=rhythm! (cabeça em barra) são só ritmo, sem altura definida.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+K:C
+"Dm7"z2 !style=rhythm!B3 !style=rhythm!B z2 | "G7"z4 !style=rhythm!B3 !style=rhythm!B |
+"Dm7"!style=rhythm!B!style=rhythm!B z2 z4 | "G7"z3 !style=rhythm!B z !style=rhythm!B z2 |
+"Dm7"z4 z3 !style=rhythm!B- | "G7"!style=rhythm!B4 z3 !style=rhythm!B |
+"Dm7"!style=rhythm!B6 z .!style=rhythm!B | "G7"z2 .!style=rhythm!B2 z4 |]
+
+X:345
+T:Ex. 19.3
+N:Quatro e cinco vozes. O espaço entre as mãos deixa o som aberto.
+N:id c19c
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"[EAd]8 | "G7"[EAd]8 | "Cmaj7"[DGc]8 | "A7alt"[Fcf]8 |]
+w: 9–5–1 | 13–9–5 | 9–5–1 | b13–#9–b13
+V:2 clef=bass name="Mão esquerda"
+[F,C]8 | [F,B,]8 | [E,B,]8 | [G,^C]8 |]
+
+X:346
+T:Ex. 19.4
+N:As notas-guia invertidas: 7ª embaixo no ii e no I, 3ª embaixo nos dominantes.
+N:id c19d
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"[EAc]8 | "G7"[EAd]8 | "Cmaj7"[DGB]8 | "A7alt"[F_Bc]8 |]
+V:2 clef=bass name="Mão esquerda"
+[C,F,]8 | [B,,F,]8 | [B,,E,]8 | [^C,G,]8 |]
+
+X:347
+T:Ex. 19.5, Dó
+N:Voicing de cinco vozes nos 12 tons.
+N:id s_c19e_C
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"[EAd]8 | "G7"[EAd]8 | "Cmaj7"[DGc]8 | [DGc]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[F,C]8 | [F,B,]8 | [E,B,]8 | [E,B,]4 z4 |]
+
+X:348
+T:Ex. 19.5, Fá
+N:Voicing de cinco vozes nos 12 tons.
+N:id s_c19e_F
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"Gm7"[Adg]8 | "C7"[Adg]8 | "Fmaj7"[Gcf]8 | [Gcf]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[B,F]8 | [B,E]8 | [A,E]8 | [A,E]4 z4 |]
+
+X:349
+T:Ex. 19.5, Si♭
+N:Voicing de cinco vozes nos 12 tons.
+N:id s_c19e_Bb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Bb
+V:1 clef=treble name="Mão direita"
+"Cm7"[DGc]8 | "F7"[DGc]8 | "Bbmaj7"[CFB]8 | [CFB]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[E,B,]8 | [E,A,]8 | [D,A,]8 | [D,A,]4 z4 |]
+
+X:350
+T:Ex. 19.5, Mi♭
+N:Voicing de cinco vozes nos 12 tons.
+N:id s_c19e_Eb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble name="Mão direita"
+"Fm7"[Gcf]8 | "Bb7"[Gcf]8 | "Ebmaj7"[FBe]8 | [FBe]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[A,E]8 | [A,D]8 | [G,D]8 | [G,D]4 z4 |]
+
+X:351
+T:Ex. 19.5, Lá♭
+N:Voicing de cinco vozes nos 12 tons.
+N:id s_c19e_Ab
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Ab
+V:1 clef=treble name="Mão direita"
+"Bbm7"[cfb]8 | "Eb7"[cfb]8 | "Abmaj7"[Bea]8 | [Bea]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[D,A,]8 | [D,G,]8 | [C,G,]8 | [C,G,]4 z4 |]
+
+X:352
+T:Ex. 19.5, Ré♭
+N:Voicing de cinco vozes nos 12 tons.
+N:id s_c19e_Db
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Db
+V:1 clef=treble name="Mão direita"
+"Ebm7"[FBe]8 | "Ab7"[FBe]8 | "Dbmaj7"[EAd]8 | [EAd]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[G,D]8 | [G,C]8 | [F,C]8 | [F,C]4 z4 |]
+
+X:353
+T:Ex. 19.5, Sol♭
+N:Voicing de cinco vozes nos 12 tons.
+N:id s_c19e_Gb
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:Gb
+V:1 clef=treble name="Mão direita"
+"Abm7"[Bea]8 | "Db7"[Bea]8 | "Gbmaj7"[Adg]8 | [Adg]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[CG]8 | [CF]8 | [B,F]8 | [B,F]4 z4 |]
+
+X:354
+T:Ex. 19.5, Si
+N:Voicing de cinco vozes nos 12 tons.
+N:id s_c19e_B
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:B
+V:1 clef=treble name="Mão direita"
+"C#m7"[DGc]8 | "F#7"[DGc]8 | "Bmaj7"[CFB]8 | [CFB]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[E,B,]8 | [E,A,]8 | [D,A,]8 | [D,A,]4 z4 |]
+
+X:355
+T:Ex. 19.5, Mi
+N:Voicing de cinco vozes nos 12 tons.
+N:id s_c19e_E
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:E
+V:1 clef=treble name="Mão direita"
+"F#m7"[Gcf]8 | "B7"[Gcf]8 | "Emaj7"[FBe]8 | [FBe]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[A,E]8 | [A,D]8 | [G,D]8 | [G,D]4 z4 |]
+
+X:356
+T:Ex. 19.5, Lá
+N:Voicing de cinco vozes nos 12 tons.
+N:id s_c19e_A
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:A
+V:1 clef=treble name="Mão direita"
+"Bm7"[CFB]8 | "E7"[CFB]8 | "Amaj7"[B,EA]8 | [B,EA]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[D,A,]8 | [D,G,]8 | [C,G,]8 | [C,G,]4 z4 |]
+
+X:357
+T:Ex. 19.5, Ré
+N:Voicing de cinco vozes nos 12 tons.
+N:id s_c19e_D
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:D
+V:1 clef=treble name="Mão direita"
+"Em7"[FBe]8 | "A7"[FBe]8 | "Dmaj7"[EAd]8 | [EAd]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[G,D]8 | [G,C]8 | [F,C]8 | [F,C]4 z4 |]
+
+X:358
+T:Ex. 19.5, Sol
+N:Voicing de cinco vozes nos 12 tons.
+N:id s_c19e_G
+M:4/4
+L:1/8
+Q:1/4=100
+%%score {1 | 2}
+K:G
+V:1 clef=treble name="Mão direita"
+"Am7"[Bea]8 | "D7"[Bea]8 | "Gmaj7"[Adg]8 | [Adg]4 z4 |]
+V:2 clef=bass name="Mão esquerda"
+[C,G,]8 | [C,F,]8 | [B,,F,]8 | [B,,F,]4 z4 |]
+
+X:359
+T:Ex. 19.6
+N:Comping de blues com linha condutora na voz superior: ré, dó, ré, mi♭...
+N:id c19f
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:F
+V:1 clef=treble name="Mão direita"
+"F7"[Gd]3 [Gd] z4 | "Bb7"z2 [Gc]2 z [Gc] z2 | "F7"[Ad]3 [Gd] z4 | z [A_e]3 z4 |
+V:2 clef=bass name="Mão esquerda"
+[_E,A,]3 [_E,A,] z4 | z2 [D,_A,]2 z [D,_A,] z2 | [_E,A,]3 [_E,A,] z4 | z [_E,A,]3 z4 |
+V:1
+"Bb7"[_Af]3 [_Af] z4 | "Bdim7"z2 [_Af]2 z [_Af] z2 | "F7"[A_e]3 [G-d-] [Gd]4 | "D7alt"z3 [Fc] z3 [Fc] |
+V:2
+[D,_A,]3 [D,_A,] z4 | z2 [D,_A,]2 z [D,_A,] z2 | [_E,A,]3 [_E,-A,-] [_E,A,]4 | z3 [^F,C] z3 [^F,C] |
+V:1
+"Gm7"[Bd]3 [Ad] z4 | "C7"z2 [Bd][Ad] z4 | "F7"[Gc]3 [F-c-] "D7alt"[Fc]4 | "Gm7"z2 [FB]2 "C7"z [EA] z2 |]
+V:2
+[F,B,]3 [F,B,] z4 | z2 [E,B,][E,B,] z4 | [_E,A,]3 [^F,-C-] [^F,C]4 | z2 [F,B,]2 z [E,B,] z2 |]
+
+X:360
+T:Ex. 19.7
+N:A esquerda responde onde a direita respira.
+N:id c19g
+N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
+M:4/4
+L:1/8
+Q:"Swing" 1/4=116
+%%score {1 | 2}
+K:C
+V:1 clef=treble name="Mão direita"
+"Dm7"z F Ac !^!e2 z2 | "G7"z2 z d BG !^!F2 | "Cmaj7"z4 z E GB | !^!d2 z2 z4 |]
+V:2 clef=bass name="Mão esquerda"
+z4 z [F,A,CE]3 | !^![F,A,B,E]2 z2 z4 | z [E,G,B,D] z2 z4 | z [E,G,B,D]3 !^![E,G,B,D]2 z2 |]

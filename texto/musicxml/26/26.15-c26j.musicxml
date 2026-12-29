@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+<work><work-title>Ex. 26.15</work-title></work>
+<movement-title>Clave de son 2–3 (primeiro o lado de duas batidas).</movement-title>
+<identification><source>Piano Jazz do Zero, Ex. 26.15</source><miscellaneous><miscellaneous-field name="id">c26j</miscellaneous-field><miscellaneous-field name="aviso-1">As notas em si4 com cabeça em barra são só ritmo, sem altura definida.</miscellaneous-field></miscellaneous></identification>
+<part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list>
+<part id="P1">
+<measure number="1">
+<attributes><divisions>12</divisions><key><fifths>0</fifths><mode>major</mode></key><time><beats>4</beats><beat-type>4</beat-type></time><staves>1</staves><clef number="1"><sign>G</sign><line>2</line></clef></attributes>
+<sound tempo="92"></sound>
+<note><rest/><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note><unpitched><display-step>B</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>quarter</type><notehead>slash</notehead><staff>1</staff></note>
+<note><unpitched><display-step>B</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>quarter</type><notehead>slash</notehead><staff>1</staff></note>
+<note><rest/><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+</measure>
+<measure number="2">
+<note><unpitched><display-step>B</display-step><display-octave>4</display-octave></unpitched><duration>18</duration><voice>1</voice><type>quarter</type><dot/><notehead>slash</notehead><staff>1</staff></note>
+<note><unpitched><display-step>B</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>eighth</type><notehead>slash</notehead><staff>1</staff></note>
+<note><rest/><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note><unpitched><display-step>B</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>quarter</type><notehead>slash</notehead><staff>1</staff></note>
+<barline location="right"><bar-style>light-heavy</bar-style></barline>
+</measure>
+</part>
+</score-partwise>
