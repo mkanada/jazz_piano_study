@@ -20,8 +20,8 @@ Cantores e sopristas respiram; pianistas esquecem. Toque frases de dois compasso
 
 @@p c17b bpl=4 key=F tempo="Swing" h="Fmaj7 | Gm7 C7 | Fmaj7 | Cm7 F7 | Bbmaj7 | Bbm7 Eb7 | Am7 D7 | Gm7 C7"
 c: Frases com respiração. Os silêncios têm o mesmo valor das notas.
-t: r/8 c5 a4 g4~ g4/4 e4 | r/1 | r/8 c5 a4 f5~ f5/4 e5 | r/1 | r/8 d5 f5 a5~ a5/4 f5 | db5/4^ r r/2 | c5/8 e5 g4 b4 a4/4 f#4 | g4/8 bb4 e4/4^ r/2
-b: r/1 | r/4 bb3+d4+f4/8 r r bb3+d4+e4 r/4 | r/1 | r/4 bb3+d4+eb4/8 r r a3+d4+eb4 r/4 | r/1 | r/4 ab3+c4+db4/8 r r g3+c4+db4 r/4 | r/1 | r/4 bb3+d4+f4/8 r r bb3+d4+e4 r/4
+t: r/8 c5 a4 g4~ g4/4 e4 | d4/8 f4 a4 bb4 g4/4 e4 | r/1 | r/1 | r/8 d5 f5 a5~ a5/4 f5 | db5/4^ r g4/4^ r | r/1 | r/1
+b: r/1 | r/1 | r/4 a3+c4+e4/8 r r a3+c4+e4 r/4 | r/4 bb3+d4+eb4/8 r r a3+d4+eb4 r/4 | r/1 | r/1 | r/4 g3+c4+e4/8 r r f#3+c4+e4 r/4 | r/4 bb3+d4+f4/8 r r bb3+d4+e4 r/4
 @@
 
 == Notas-alvo

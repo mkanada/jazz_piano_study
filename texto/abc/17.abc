@@ -31,13 +31,13 @@ Q:"Swing" 1/4=116
 %%score {1 | 2}
 K:F
 V:1 clef=treble name="Mão direita"
-"Fmaj7"z c AG- G2 E2 | z8 & "Gm7"x4 "C7"x4 | "Fmaj7"z c Af- f2 e2 | z8 & "Cm7"x4 "F7"x4 |
+"Fmaj7"z c AG- G2 E2 | "Gm7"DFAB "C7"G2 E2 | "Fmaj7"z8 | z8 & "Cm7"x4 "F7"x4 |
 V:2 clef=bass name="Mão esquerda"
-z8 | z2 [B,DF] z z [B,DE] z2 | z8 | z2 [B,D_E] z z [A,D_E] z2 |
+z8 | z8 | z2 [A,CE] z z [A,CE] z2 | z2 [B,D_E] z z [A,D_E] z2 |
 V:1
-"Bbmaj7"z d fa- a2 f2 | "Bbm7"!^!_d2 z2 "Eb7"z4 | "Am7"ceG=B "D7"A2 ^F2 | "Gm7"GB !^!E2 "C7"z4 |]
+"Bbmaj7"z d fa- a2 f2 | "Bbm7"!^!_d2 z2 "Eb7"!^!G2 z2 | z8 & "Am7"x4 "D7"x4 | z8 & "Gm7"x4 "C7"x4 |]
 V:2
-z8 | z2 [_A,C_D] z z [G,C_D] z2 | z8 | z2 [B,DF] z z [B,DE] z2 |]
+z8 | z8 | z2 [G,CE] z z [^F,CE] z2 | z2 [B,DF] z z [B,DE] z2 |]
 
 X:293
 T:Ex. 17.3
