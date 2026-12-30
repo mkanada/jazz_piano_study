@@ -1,0 +1,51 @@
+# Pendentes do curso, caps. 1 a 13 (JZ16).
+# Uma linha por critério sem exercício: "criterio | exercício do método | passo que libera | por quê".
+5.1 | J20, J27 | JZ26, JZ30 | nada cobra a melodia de cor junto com dois padrões: faltam o ostinato e o tipo performance
+6.3 | J16 | JZ28 | o play-score cobra cada nota na hora escrita; antecipar conta como erro
+8.1 | J40, J38 | JZ35, JZ37 | nenhum exercício toca um estilo do cap. 8 e pergunta qual é (o listen-groove só tem levadas de base)
+10.3 | J34 | JZ23, JZ24 | o echo só usa frases sorteadas ou das bibliotecas do app; não há frase do aluno
+13.1 | J27 | JZ30 | a partitura não some (curtain só esconde o que já passou), e os temas de 32 compassos são dos caps. 21 e 25
+13.3 | J30 | JZ34 | os graus com fundamentais e shells estão no curso; falta a melodia em outro tom (níveis c e d)
+
+# Critérios no curso que o app só aproxima.
+aprox. 8.2 | J24 | JZ17, JZ19 | o "where" pergunta o compasso num blues de 12; não há chorus de 32 nem "volta no ponto"
+aprox. 9.3 | J27 | JZ30 | tempo real com metrônomo: não confere o andamento final nem toca sem retorno
+aprox. 12.1 | J24 | JZ19 | o app mede os acordes, não "perder a forma"; a pergunta completa
+aprox. 12.3 | J27 | JZ30 | a grade some, mas o retorno de cada nota continua na tela
+aprox. 13.2 | J29 | JZ28, JZ31 | a partitura é a do capítulo (não é nunca vista), sem relógio; o play-lead-sheet não aceita molde de shell (a v1 usa block, o acorde inteiro)
+
+# Partes de exercícios que já existem e ficaram de fora.
+J01 | variante "todas as oitavas" em 5 s | sem passo no plano | o find-key aceita qualquer oitava ou uma só, não cobra todas
+J01 | c e d em duas listas fixas cada, sem sorteio | sem passo no plano | o sorteio do find-key só tira notas naturais, e a lista fixa sai sempre na mesma ordem
+J02 | força absoluta de cada volume | sem passo no plano | o medidor cobra a ordem (cada trecho mais forte que o anterior), não um valor
+J03 | leituras l13 a l104, uma por dia, uma vez só | decisão em aberto, com o autor | o play-score as toca, mas nada impede repetir; seriam 92 exercícios no cap. 2
+J04 | 11.1, explicar a ♭9 | sem passo no plano | nenhum tópico do theory-quiz pergunta isso; fica a autoavaliação
+J04 | só o 3º, 5º e 7º graus; só o ii e o V | sem passo no plano | o theory-quiz não filtra graus
+J04 | cartões lentos voltam mais vezes; o acorde soando no retorno | sem passo no plano | não foi feito (notas do JZ12)
+J05 | pintar os tempos fora do acorde no bebop | JZ38 | cap. 18
+J07 | iiø–V–i sem molde de voicing | sem passo no plano | o voicing do método (c11c) muda a cada acorde
+J07 | seis tons sorteados nos shells | sem passo no plano | keys só sorteia entre os doze
+J12 | prova de balada a 60 com c27e | JZ38 | cap. 27
+J13 | comparar a razão entre 80, 120 e 160 | sem passo no plano | cada andamento se mede sozinho (auto ± 6)
+J13 | c18i | JZ38 | cap. 18
+J15 | ritmos de c19a e c19b; modo "de cor" | JZ26, JZ38 | cap. 19, e não há modo "de cor"
+J28 | camada só de ritmo da direita; baixar 10% após dois erros no mesmo lugar; relógio de 45 minutos | sem passo no plano | a cadeia hand: sequence não tem camada de ritmo, o tempo-ladder baixa por rodada reprovada, e não há relógio
+J29 | versão 3 | JZ28, JZ31 | pede ritmo próprio e a regra dos buracos
+J38 | as seis tensões, ♭9 contra ♯9, cantar as notas-guia tocando e calando | JZ35 | o listen-chord não tem as tensões
+
+# Exercícios do método que entram depois (todos os capítulos).
+J09 | pronto no app | JZ38 | cap. 25
+J10 | JZ27 | JZ38 | caps. 18 e 24
+J14 | JZ34 | JZ38 |
+J17, J18 | JZ25 | JZ38 |
+J19 | JZ31 | JZ38 |
+J20 | JZ26 | JZ38 | no cap. 5 só a variante "fale"
+J21, J22 | JZ25, JZ26 | JZ38 |
+J23 | JZ32 | JZ38 |
+J25 | JZ18 | JZ38 |
+J26 | JZ32 | JZ38 |
+J31 | pronto no app (JZ13, JZ13b) | JZ38 | cap. 27
+J32 | JZ33 | JZ38 |
+J35, J36, J37 | JZ20, JZ21, JZ22 | JZ38 |
+J39 | JZ36 | JZ38 |
+J40 | JZ37 | JZ38 |
