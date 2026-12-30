@@ -213,7 +213,7 @@ V:2 clef=bass name="Mão esquerda"
 
 X:289
 T:Ex. 16.7
-N:Uma ideia dentro, a mesma meio tom acima, e a volta.
+N:Uma ideia dentro (compassos 1 e 2), a mesma meio tom acima (3 e 4), e a volta (5 e 6).
 N:id c16g
 N:No áudio as colcheias soam com swing; aqui estão escritas iguais.
 M:4/4
@@ -222,9 +222,17 @@ Q:"Modal, com swing" 1/4=126
 %%score {1 | 2}
 K:C
 V:1 clef=treble name="Mão direita"
-"Dm7"dcAG A2 c2 | _e_d_B_A _B2 _d2 | dcAG F2 G2 | D8 |]
+"Dm7"dcAG A2 c2 | dfdc A2 G2 |
 V:2 clef=bass name="Mão esquerda"
-[D,,A,,]8 | [D,,A,,]8 | [D,,A,,]8 | [D,,A,,]8 |]
+[D,,A,,]8 | [D,,A,,]8 |
+V:1
+_e_d_B_A _B2 _d2 | _e_g_e_d _B2 _A2 |
+V:2
+[D,,A,,]8 | [D,,A,,]8 |
+V:1
+dcAG F2 G2 | D8 |]
+V:2
+[D,,A,,]8 | [D,,A,,]8 |]
 
 X:290
 T:Ex. 16.8

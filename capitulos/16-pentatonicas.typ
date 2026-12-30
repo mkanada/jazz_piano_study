@@ -66,10 +66,10 @@ b: d2+a2/1 | d2+a2 | d2+a2 | d2+a2
 
 "Tocar fora" (_outside_) é deslocar a frase meio tom e *trazê-la de volta*. O retorno é o que dá sentido à saída.
 
-@@p c16g bpl=4 key=C tempo="Modal" h="Dm7 | % | % | %"
-c: Uma ideia dentro, a mesma meio tom acima, e a volta.
-t: d5/8 c5 a4 g4 a4/4 c5 | eb5/8 db5 bb4 ab4 bb4/4 db5 | d5/8 c5 a4 g4 f4/4 g4 | d4/1
-b: d2+a2/1 | d2+a2 | d2+a2 | d2+a2
+@@p c16g bpl=2 key=C tempo="Modal" h="Dm7 | % | % | % | % | %"
+c: Uma ideia dentro (compassos 1 e 2), a mesma meio tom acima (3 e 4), e a volta (5 e 6).
+t: d5/8 c5 a4 g4 a4/4 c5 | d5/8 f5 d5 c5 a4/4 g4 | eb5/8 db5 bb4 ab4 bb4/4 db5 | eb5/8 gb5 eb5 db5 bb4/4 ab4 | d5/8 c5 a4 g4 f4/4 g4 | d4/1
+b: d2+a2/1 | d2+a2 | d2+a2 | d2+a2 | d2+a2 | d2+a2
 @@
 
 #erro[Sair sem ter ideia. Se a frase "dentro" não é clara, a frase "fora" soa como engano. Primeiro convença o ouvinte da ideia; depois a desloque.]
